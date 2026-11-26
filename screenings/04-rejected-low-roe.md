@@ -4743,11 +4743,28 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 245. ICF - Công ty Cổ phần Đầu tư Thương mại Thủy Sản
-- **Mã cổ phiếu:** `ICF` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nông nghiệp
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-5.9%, -1.1%, 0.3%, 0.3%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `ICF` (Sàn UPCOM — 223/265 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Thực phẩm / Chế biến thủy sản đông lạnh xuất khẩu (Shrimp One, Saigon Pacific, Leader Fish) & nông sản (khoai lang Nhật, đậu nành); nhà máy 6.500 tấn/năm
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Chế biến thủy sản.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. 2023 – 2024 lãi 0,3 / 0,3 tỷ VNĐ, 2025 lỗ -2,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ. Chế biến thủy sản xuất khẩu, P/B ~0,25 < 0,5.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+- **Số liệu tài chính & Chuỗi ROE 5 năm liên tục (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | Tồn kho |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 82,4 | 18,8% | -0,9 | 85,6 | -1,1% | 149,1 |
+  | 2022 | 61,2 | 21,3% | -0,9 | 84,7 | -1,1% | 140,7 |
+  | 2023 | 48,9 | 24,6% | 0,3 | 85,0 | 0,3% | 135,8 |
+  | 2024 | 45,4 | 24,2% | 0,3 | 85,3 | 0,3% | 131,3 |
+  | 2025 | 43,0 | 26,7% | -2,5 | 82,8 | -3,0% | 133,4 |
+
+- **Lý do loại trừ cốt lõi:**
+  - **ROE quanh 0% suốt 2021 – 2025:** Doanh thu giảm liên tục từ 118,6 (2019) xuống 43,0 tỷ VNĐ (2025); lỗ lũy kế -90,7 tỷ VNĐ trên vốn điều lệ 128,1 tỷ VNĐ.
+  - **Tồn kho bất thường:** 133,4 tỷ VNĐ (~74% tổng tài sản), gấp ~3 lần doanh thu năm — rủi ro hàng tồn đọng chưa trích lập đủ dự phòng.
+  - Định giá: Giá 1.600 VNĐ/cp, vốn hóa ~20 tỷ VNĐ, P/B ~0,25x (BVPS ~6.460 VNĐ/cp cuối 2025).
+- **Ngày Phân Tích:** 26/11/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

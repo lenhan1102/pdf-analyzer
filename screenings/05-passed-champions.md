@@ -13744,3 +13744,78 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Quy mô nhỏ, doanh thu đi ngang và mảng chứng từ giấy suy giảm:** Doanh thu 80 – 94 tỷ VNĐ/năm, giảm dần từ 2022; hóa đơn điện tử và vé điện tử thay thế dần chứng từ in. Năm 2025 chi đầu tư TSCĐ 38,0 tỷ VNĐ (~1/3 vốn CSH, gấp 13 lần năm trước) — chưa xác minh dự án. Cổ phiếu gần như không có thanh khoản, giá tham chiếu chỉ mang tính danh nghĩa.
 - **Hành động tiếp theo:** Xác minh khoản đầu tư TSCĐ 38 tỷ VNĐ năm 2025 và cơ cấu doanh thu theo mảng.
 - **Ngày tốt nghiệp phễu:** 2026-11-20
+
+---
+
+### 427. IDP - Công ty cổ phần Sữa Quốc tế Lof
+- **Mã cổ phiếu:** `IDP` (Sàn UPCOM — 116/265 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Hàng tiêu dùng / Sữa nước, sữa chua (thương hiệu Ba Vì, LiF, LiF Kun)
+- **Hoạt động kinh doanh chính:** Thành lập 2004; nhà máy tại KCN Bàu Bàng mở rộng (TP.HCM) và Ba Vì (Hà Nội); nguồn sữa tươi chủ yếu từ hộ nông dân chăn nuôi bò sữa tại Ba Vì; 3.398 lao động.
+- **Luận điểm cốt lõi:**
+  - **ROE rất cao 2021 – 2024:** 77,9% / 51,8% / 37,9% / 27,0%; năm 2025 giảm còn 5,2%.
+  - **Thương hiệu tăng trưởng nhanh:** Doanh thu tăng từ 1.861,4 (2019) lên 7.658,2 tỷ VNĐ (2024); biên gộp ổn định 37% – 43%.
+  - **Phục hồi mạnh 2026:** 9T/2026 doanh thu 6.127,1 tỷ VNĐ (+10%), biên gộp 39,9%, LNST công ty mẹ 703,0 tỷ VNĐ (cùng kỳ lỗ -62,7 tỷ VNĐ).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý hợp nhất qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cty mẹ | Vốn CSH cty mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 4.827,1 | 43,2% | 822,8 | 1.320,8 | **77,9%** | 746,1 |
+  | 2022 | 6.086,5 | 38,8% | 810,5 | 1.807,1 | **51,8%** | 628,4 |
+  | 2023 | 6.654,7 | 40,7% | 924,4 | 3.064,9 | **37,9%** | 1.637,6 |
+  | 2024 | 7.658,2 | 40,8% | 875,3 | 3.423,2 | **27,0%** | -63,3 |
+  | 2025 | 7.432,6 | 36,6% | 175,3 | 3.289,2 | 5,2% | 308,6 |
+  | 9T/2026 | 6.127,1 | 39,9% | 703,0 | 3.224,7 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~17,1x** (LNST công ty mẹ 4 quý Q4/2025 – Q3/2026: 941,0 tỷ VNĐ; EPS ~15.230 VNĐ/cp)
+  - **P/B:** **~5,0x** (Giá 260.000 VNĐ/cp ngày 26/11/2026 so với BVPS ~52.180 VNĐ/cp tại 30/09/2026); vốn hóa ~16.070 tỷ VNĐ.
+  - **Vốn điều lệ:** **618,0 tỷ VNĐ** (61,8 triệu cp); vay ngắn hạn 1.570,6 + dài hạn 2.014,1 tỷ VNĐ (30/09/2026).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất sữa và sản phẩm từ sữa.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST công ty mẹ 2023 – 2025 lần lượt 924,4 / 875,3 / 175,3 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Hàng tiêu dùng có thương hiệu, biên gộp ~40%.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 27% bốn năm 2021 – 2024.
+- **Điểm mạnh đặc biệt:** (1) Thương hiệu Ba Vì, LiF tăng trưởng nhanh; (2) Biên gộp ~40%; (3) Lợi nhuận phục hồi mạnh 2026.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Đòn bẩy tăng nhanh và định giá cao:** Vay nợ tăng từ 776 tỷ VNĐ (2023) lên ~3.585 tỷ VNĐ (30/09/2026, ~1,1 lần vốn CSH công ty mẹ) để tài trợ capex 603,6 / 767,2 / 1.137,8 tỷ VNĐ (2023 – 2025); chi phí lãi vay quý tăng từ 18,8 (Q1/2025) lên 61,7 tỷ VNĐ (Q3/2026). Năm 2025 lỗ Q2 – Q3 do doanh thu Q3 giảm 21% trong khi chi phí bán hàng tăng 39% (giải trình BCTC hợp nhất Q3/2025) — cho thấy cạnh tranh ngành sữa gay gắt. P/B ~5x, P/E ~17x không còn rẻ; thanh khoản thấp.
+  - CFO 2024 âm -63,3 tỷ VNĐ, phải thu tăng lên ~1.179 tỷ VNĐ; chi cổ tức tiền mặt lớn (265 – 522 tỷ VNĐ/năm) trong khi vay tăng.
+- **Hành động tiếp theo:** Theo dõi hiệu quả các dự án capex và lộ trình giảm nợ; xác nhận tính bền vững của biên gộp 2026.
+- **Ngày tốt nghiệp phễu:** 2026-11-26
+
+---
+
+### 428. IFS - Công ty Cổ phần Thực phẩm Quốc tế
+- **Mã cổ phiếu:** `IFS` (Sàn UPCOM — 217/265 phiên có khớp lệnh, khối lượng nhỏ)
+- **Ngành nghề niêm yết:** Hàng tiêu dùng / Nước giải khát đóng chai (Wonderfarm: trà bí đao, nước yến, nhân sâm, nước dừa)
+- **Hoạt động kinh doanh chính:** Thành lập 1991 (Interfood); hệ thống phân phối 63 tỉnh thành với 150 đại lý, ~93.000 điểm bán lẻ và toàn bộ kênh siêu thị; 928 lao động.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5/5 năm:** 12,6% / 13,7% / 17,0% / 14,0% / 11,7% (2021 – 2025).
+  - **Không vay nợ, chi trả gần 100% lợi nhuận:** Cổ tức tiền mặt 155,1 / 209,1 / 172,9 tỷ VNĐ (2023 – 2025), bằng ~100% LNST năm trước.
+  - **Đà 2026 tích cực:** 9T/2026 doanh thu +9%, biên gộp 35,2% (cùng kỳ 31,5%), LNST 147,7 tỷ VNĐ (+20%).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.229,2 | 37,3% | 125,6 | 1.063,1 | **12,6%** | 206,6 |
+  | 2022 | 1.712,7 | 32,8% | 155,6 | 1.202,2 | **13,7%** | 84,9 |
+  | 2023 | 1.868,3 | 35,9% | 208,6 | 1.255,6 | **17,0%** | 85,1 |
+  | 2024 | 1.973,2 | 34,3% | 172,9 | 1.219,4 | **14,0%** | 235,9 |
+  | 2025 | 2.005,1 | 31,7% | 140,7 | 1.187,3 | **11,7%** | 117,3 |
+  | 9T/2026 | 1.625,5 | 35,2% | 147,7 | 1.194,2 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~8,9x** (LNST 4 quý Q4/2025 – Q3/2026: 165,8 tỷ VNĐ; EPS ~1.900 VNĐ/cp)
+  - **P/B:** **~1,24x** (Giá 17.000 VNĐ/cp ngày 26/11/2026 so với BVPS ~13.700 VNĐ/cp tại 30/09/2026); vốn hóa ~1.481 tỷ VNĐ.
+  - **Vốn điều lệ:** **871,4 tỷ VNĐ** (87,14 triệu cp); không vay nợ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất nước giải khát.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 208,6 / 172,9 / 140,7 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Thương hiệu Wonderfarm, phân phối toàn quốc, biên gộp 32% – 37%.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5/5 năm.
+- **Điểm mạnh đặc biệt:** (1) Thương hiệu nước giải khát lâu năm; (2) Không vay nợ; (3) Chính sách chi trả cổ tức ~100% lợi nhuận.
+- **Rủi ro cần theo dõi:**
+  - > [!NOTE]
+    > **Cổ đông chi phối nắm gần như toàn bộ, thanh khoản thấp:** Interfood thuộc tập đoàn Kirin (Nhật Bản) — tỷ lệ sở hữu cụ thể chưa xác minh trong đợt này; tỷ lệ cổ phiếu tự do chuyển nhượng rất nhỏ. ROE 2025 giảm còn 11,7% do biên gộp thu hẹp; phải thu tăng từ 48,4 lên 118,3 tỷ VNĐ (2025), capex tăng lên 88,0 tỷ VNĐ. Vốn CSH (~1.190 tỷ VNĐ) chỉ cao hơn vốn điều lệ ~36% do từng lỗ lũy kế -289,6 tỷ VNĐ (2019), đã xóa hết năm 2021.
+- **Hành động tiếp theo:** Xác minh cơ cấu cổ đông (Kirin) và kế hoạch đầu tư 2026.
+- **Ngày tốt nghiệp phễu:** 2026-11-26

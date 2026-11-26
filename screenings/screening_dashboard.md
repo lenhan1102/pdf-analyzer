@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,062 / 1,641** mã (**64.72%** — Đã rà soát chi tiết đến mã `ICC`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,067 / 1,641** mã (**65.02%** — Đã rà soát chi tiết đến mã `IFS`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **428** mã (26.08%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **36** mã (2.19%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **29** mã (1.77%)
@@ -1109,6 +1109,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1060 | **IBC** | Công ty Cổ phần Đầu tư Apax Holdings | Giáo dục (đã hủy ĐKGD) | ✅ Pass | ⚠️ Không có BCTC 2023-2025 (2022 lỗ -86.8 tỷ) | ✅ Pass | ❌ Loại (ROE 2021 12.9% từ doanh thu tài chính một lần) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1061 | **IBD** | Công ty Cổ phần In Tổng hợp Bình Dương | In offset & bao bì giấy | ✅ Pass | ✅ Pass (LNST 10.2 / 16.8 / 8.5 tỷ) | ✅ Pass (Ngoại lệ P/B 0.39 < 0.5) | ✅ Pass (ROE 2021, 2023, 2024 >= 10%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1062 | **ICC** | CTCP Xây dựng Công nghiệp | Nhà thầu xây dựng | ❌ Loại (Nhà thầu xây dựng công nghiệp & dân dụng) | - | - | - | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1063 | **ICF** | Công ty Cổ phần Đầu tư Thương mại Thủy Sản | Chế biến thủy sản | ✅ Pass | ✅ Pass (LNST 0.3 / 0.3 / -2.5 tỷ) | ✅ Pass (Ngoại lệ P/B 0.25 < 0.5) | ❌ Loại (ROE 2021-2025 -3.0% đến 0.3%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1064 | **ICI** | Công ty Cổ phần Đầu tư và Xây dựng Công nghiệp | Xây lắp dân dụng - công nghiệp | ❌ Loại (Nhà thầu xây lắp >80% doanh thu) | - | - | - | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1065 | **ICN** | Công ty cổ phần Đầu tư Xây dựng Dầu khí IDICO | BĐS nhà ở, xây lắp & KCN | ❌ Loại (BĐS nhà ở + xây dựng ~65% doanh thu) | - | - | - | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1066 | **IDP** | Công ty cổ phần Sữa Quốc tế Lof | Sữa nước & sữa chua | ✅ Pass | ✅ Pass (LNST 924.4 / 875.3 / 175.3 tỷ) | ✅ Pass (Thương hiệu Ba Vì, LiF, biên gộp ~40%) | ✅ Pass (ROE 2021-2024 >= 27%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1067 | **IFS** | Công ty Cổ phần Thực phẩm Quốc tế | Nước giải khát | ✅ Pass | ✅ Pass (LNST 208.6 / 172.9 / 140.7 tỷ) | ✅ Pass (Thương hiệu Wonderfarm) | ✅ Pass (ROE 5/5 năm >= 10%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 

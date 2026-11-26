@@ -3193,20 +3193,25 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 285. ICI - Công ty Cổ phần Đầu tư và Xây dựng Công nghiệp
-- **Mã cổ phiếu:** `ICI` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `ICI` (Sàn UPCOM — 47/265 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây dựng / Xây lắp công trình dân dụng – công nghiệp (Hà Nội) & kinh doanh BĐS
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu xây lắp ngoài VTNL:** Tiền thân là Công ty Xây lắp thuộc Bộ Công nghiệp nhẹ (1968); xây lắp chiếm hơn 80% doanh thu (công trình ĐH Bách khoa, ĐH Giao thông vận tải…), phần còn lại là BĐS nhà ở.
+  - **Biên mỏng, lợi nhuận gần 0:** Biên gộp 4% – 6% (2023 – 2025); LNST chỉ 0,0 – 0,5 tỷ VNĐ/năm, ROE 2021 – 2025 dưới 1,2%. Phải thu 100,5 tỷ VNĐ (~59% tổng tài sản).
+  - Định giá: Giá 9.000 VNĐ/cp (thanh khoản thấp), vốn hóa ~36 tỷ VNĐ, P/B ~0,72x (BVPS ~12.430 VNĐ/cp cuối 2025).
+- **Ngày Phân Tích:** 26/11/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
 ### 286. ICN - Công ty cổ phần Đầu tư Xây dựng Dầu khí IDICO
-- **Mã cổ phiếu:** `ICN` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `ICN` (Sàn UPCOM — 258/265 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Bất động sản & Xây dựng / BĐS nhà ở (KĐT Bắc Châu Giang), xây lắp hạ tầng, cho thuê hạ tầng KCN Mỹ Xuân B1 (thuộc Tổng công ty IDICO)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **BĐS dân dụng & xây lắp chiếm đa số:** Theo thuyết minh 25.1 BCTC kiểm toán 2025, doanh thu 2025 gồm kinh doanh BĐS **198,8 tỷ VNĐ (44%)**, hợp đồng xây dựng **95,1 tỷ VNĐ (21%)**, cho thuê hạ tầng KCN Mỹ Xuân B1 ghi nhận một lần 97,2 + phân bổ 56,8 tỷ VNĐ (34%). Năm 2024 tỷ trọng tương tự (BĐS 38%, xây dựng 25%, KCN 34%). Mảng KCN chỉ là thiểu số, nên không áp dụng tiền lệ BĐS KCN (KBC, NTC, SZL, TIP, LHG).
+  - **Lợi nhuận phụ thuộc ghi nhận một lần:** LNST 2025 giảm 33% (161,5 so với 242,6 tỷ VNĐ) do giảm doanh thu cho thuê hạ tầng KCN ghi nhận một lần và giảm doanh thu dự án nhà ở Bắc Châu Giang (giải trình số 186/CT-TCKT ngày 27/03/2026); 9T/2026 LNST chỉ 31,5 tỷ VNĐ.
+  - Số liệu tham khảo: ROE 2021 – 2025 lần lượt 34,9% / 146,9% / 21,7% / 71,2% / 34,6% — nếu xét tiếp sẽ qua B4; chi cổ tức tiền mặt rất lớn (202,2 tỷ VNĐ năm 2023).
+  - Định giá: Giá 23.900 VNĐ/cp, vốn hóa ~731 tỷ VNĐ, P/B ~1,58x (BVPS ~15.140 VNĐ/cp tại 30/09/2026), P/E ~15,6x (LNST 4 quý 46,8 tỷ VNĐ).
+- **Ngày Phân Tích:** 26/11/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
