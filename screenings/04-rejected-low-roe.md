@@ -4768,21 +4768,30 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 246. ILA - Công ty Cổ phần ILA
-- **Mã cổ phiếu:** `ILA` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nông nghiệp
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (5.7%, 5.7%, 2.7%, -1.0%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 247. ILS - Công ty Cổ phần Đầu tư Thương mại và Dịch vụ Quốc tế
-- **Mã cổ phiếu:** `ILS` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-0.8%, 0.9%, 4.0%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `ILS` (Sàn UPCOM — 257/265 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Logistics / Cảng cạn ICD Mỹ Đình, kho bãi, vận tải đa phương thức, cung ứng – quản lý lao động (tiền thân là Trạm tiếp nhận lao động đi nước ngoài, 1980)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Dịch vụ logistics, cảng cạn.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST công ty mẹ 2023 – 2025 lần lượt 3,1 / 14,1 / 15,6 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Hạ tầng cảng cạn có vị trí đặc thù (ICD lớn nhất miền Bắc, được chuyển cửa khẩu hàng nhập khẩu).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+- **Số liệu tài chính & Chuỗi ROE 5 năm liên tục (Tỷ VNĐ — nguồn: BCTC năm & quý hợp nhất qua VNDirect Finfo; ROE trên vốn CSH công ty mẹ):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cty mẹ | Vốn CSH cty mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 282,6 | 13,3% | -20,2 | 302,5 | -6,5% | -16,5 |
+  | 2022 | 247,5 | 12,7% | -20,7 | 281,8 | -7,1% | 19,2 |
+  | 2023 | 180,8 | 16,8% | 3,1 | 285,9 | 1,1% | 5,7 |
+  | 2024 | 185,4 | 16,2% | 14,1 | 299,5 | 4,8% | 73,9 |
+  | 2025 | 222,9 | 16,5% | 15,6 | 314,9 | 5,1% | 31,3 |
+  | 9T/2026 | 329,3 | — | 41,5 | — | — | — |
+
+- **Lý do loại trừ cốt lõi:**
+  - **ROE dưới 10% cả 5 năm:** Lỗ 2021 – 2022 do chi phí quản lý lớn (39,8 – 42,5 tỷ VNĐ); năm 2023 có lãi nhờ thu nhập khác 38,0 tỷ VNĐ, năm 2024 nhờ doanh thu tài chính 19,0 tỷ VNĐ. Lỗ lũy kế -46,6 tỷ VNĐ trên vốn điều lệ 360 tỷ VNĐ.
+  - **Ghi nhận:** 9T/2026 LNST công ty mẹ 41,5 tỷ VNĐ (Q1/2026 có doanh thu tài chính 16,6 tỷ VNĐ) — nếu năm 2026 đạt ROE ≥ 10% từ hoạt động cốt lõi thì cần xem xét lại ở kỳ sàng lọc sau.
+  - Định giá: Giá 18.000 VNĐ/cp, vốn hóa ~648 tỷ VNĐ, P/B ~2,06x (BVPS ~8.750 VNĐ/cp cuối 2025), P/E ~12,3x (LNST công ty mẹ 4 quý Q4/2025 – Q3/2026: 52,6 tỷ VNĐ).
+- **Ngày Phân Tích:** 26/11/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

@@ -13819,3 +13819,113 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Cổ đông chi phối nắm gần như toàn bộ, thanh khoản thấp:** Interfood thuộc tập đoàn Kirin (Nhật Bản) — tỷ lệ sở hữu cụ thể chưa xác minh trong đợt này; tỷ lệ cổ phiếu tự do chuyển nhượng rất nhỏ. ROE 2025 giảm còn 11,7% do biên gộp thu hẹp; phải thu tăng từ 48,4 lên 118,3 tỷ VNĐ (2025), capex tăng lên 88,0 tỷ VNĐ. Vốn CSH (~1.190 tỷ VNĐ) chỉ cao hơn vốn điều lệ ~36% do từng lỗ lũy kế -289,6 tỷ VNĐ (2019), đã xóa hết năm 2021.
 - **Hành động tiếp theo:** Xác minh cơ cấu cổ đông (Kirin) và kế hoạch đầu tư 2026.
 - **Ngày tốt nghiệp phễu:** 2026-11-26
+
+---
+
+### 429. IHK - Công ty Cổ phần In Hàng không
+- **Mã cổ phiếu:** `IHK` (Đã **hủy đăng ký giao dịch trên UPCoM từ 22/05/2026**, phiên cuối 21/05/2026 — Thông báo 1912/TB-SGDHN ngày 05/05/2026, do công ty bị hủy tư cách công ty đại chúng theo công văn 3310/UBCK-GSĐC ngày 23/04/2026; trước đó bị đưa vào diện cảnh báo từ 13/04/2026 vì vốn điều lệ đã góp không đáp ứng điều kiện công ty đại chúng theo Luật Chứng khoán sửa đổi 56/2024/QH15)
+- **Ngành nghề niêm yết:** Hàng tiêu dùng / In ấn (in Offset, in Flexo) — tiền thân là Công ty In Hàng không thuộc Tổng công ty Hàng không Việt Nam
+- **Hoạt động kinh doanh chính:** Cổ phần hóa năm 2005; cung cấp sản phẩm in Offset và Flexo trên dây chuyền nhập khẩu từ Đức, Nhật Bản, Hàn Quốc; 184 lao động. Vốn điều lệ 21,4 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% hai năm 2022 – 2023 từ hoạt động cốt lõi:** 15,6% / 16,5% (lợi nhuận thuần từ HĐKD 3,4 / 4,9 tỷ VNĐ, không có khoản lãi bất thường).
+  - **Bảng cân đối sạch:** Không vay nợ cuối 2025; tiền và tiền gửi có kỳ hạn 15,3 tỷ VNĐ (~46% tổng tài sản).
+  - **Kiểm toán chấp nhận toàn phần:** BCTC 2025 được AASC kiểm toán với ý kiến chấp nhận toàn phần (báo cáo số 240326.013/BCTC.KT6 ngày 24/03/2026).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; BCTC kiểm toán 2025):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 83,0 | 5,8% | -4,6 | 21,8 | -18,5% | 2,3 |
+  | 2022 | 147,5 | 12,1% | 3,7 | 25,5 | **15,6%** | 11,9 |
+  | 2023 | 153,7 | 14,1% | 4,6 | 30,0 | **16,5%** | 8,6 |
+  | 2024 | 93,0 | 10,9% | -2,7 | 24,1 | -9,9% | -5,0 |
+  | 2025 | 81,5 | 12,4% | -1,1 | 23,1 | -4,5% | 3,8 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **Không xác định** (lỗ 2024 – 2025; EPS 2025 ~-500 VNĐ/cp)
+  - **P/B:** **~0,81x** (Giá cuối 8.700 VNĐ/cp phiên 21/05/2026 so với BVPS ~10.790 VNĐ/cp cuối 2025); vốn hóa ~18,6 tỷ VNĐ.
+  - **Vốn điều lệ:** **21,4 tỷ VNĐ** (2,14 triệu cp); không vay nợ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: In ấn bao bì, ấn phẩm.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 4,6 / -2,7 / -1,1 tỷ VNĐ (không lỗ cả 3 năm).
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: In ấn — nhất quán tiền lệ INN, IBD.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2022 – 2023 lần lượt 15,6% / 16,5%.
+- **Điểm mạnh đặc biệt:** (1) Không vay nợ, tiền mặt ~46% tổng tài sản; (2) Kiểm toán chấp nhận toàn phần; (3) Định giá dưới giá trị sổ sách.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Không còn giao dịch tập trung & kinh doanh suy giảm:** Cổ phiếu đã hủy đăng ký giao dịch từ 22/05/2026 (vốn điều lệ 21,4 tỷ VNĐ dưới ngưỡng công ty đại chúng), nhà đầu tư chỉ còn giao dịch thỏa thuận ngoài sàn. Doanh thu giảm từ 227,8 (2019) xuống 81,5 tỷ VNĐ (2025), lỗ hai năm liên tiếp 2024 – 2025. Mã chỉ đạt chuẩn phễu theo số liệu lịch sử; giá trị đầu tư thực tế rất hạn chế.
+- **Hành động tiếp theo:** Không theo dõi tiếp trừ khi công ty đăng ký giao dịch trở lại.
+- **Ngày tốt nghiệp phễu:** 2026-11-26
+
+---
+
+### 430. ILC - Công ty Cổ phần Hợp tác Lao động với Nước ngoài
+- **Mã cổ phiếu:** `ILC` (Sàn UPCOM — 149/265 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Dịch vụ / Cung ứng – cho thuê thuyền viên cho chủ tàu nước ngoài (INLACO Hải Phòng); trước đây có đội tàu vận tải biển
+- **Hoạt động kinh doanh chính:** Theo Báo cáo thường niên 2025, hoạt động cho thuê thuyền viên giữ vai trò chủ lực (công ty con CTCP Cung ứng nhân lực Inlaco, sở hữu 98%, doanh thu 111,1 tỷ VNĐ); năm 2025 bắt đầu cung ứng vật liệu và thi công hạ tầng. Tài sản dài hạn chỉ còn 2,85% tổng tài sản — không còn đội tàu.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% ba năm:** 61,5% / 51,5% (2021 – 2022, từ hoạt động kinh doanh) và 18,1% (2024).
+  - **Mô hình nhẹ tài sản:** Không vay dài hạn; tiền và tiền gửi 63,8 tỷ VNĐ (~59% tổng tài sản cuối 2025).
+  - **Đã xóa lỗ lũy kế:** Lỗ lũy kế từ -102,3 tỷ VNĐ (2019) về dương 1,3 tỷ VNĐ (2025).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm hợp nhất qua VNDirect Finfo; BCTN 2025):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cty mẹ | Vốn CSH cty mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 183,4 | 11,1% | 12,8 | 27,3 | **61,5%** | 0,2 |
+  | 2022 | 231,4 | 12,1% | 18,9 | 46,3 | **51,5%** | 25,1 |
+  | 2023 | 184,4 | 10,0% | 2,1 | 48,3 | 4,4% | -1,5 |
+  | 2024 | 143,6 | 9,6% | 9,6 | 57,6 | **18,1%** | 8,5 |
+  | 2025 | 159,4 | 9,0% | 4,0 | 61,7 | 6,7% | -12,9 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~10,3x** (LNST công ty mẹ 2025: 4,0 tỷ VNĐ; EPS ~660 VNĐ/cp — công ty không công bố BCTC quý trên VNDirect)
+  - **P/B:** **~0,67x** (Giá 6.800 VNĐ/cp ngày 26/11/2026 so với BVPS ~10.150 VNĐ/cp cuối 2025); vốn hóa ~41 tỷ VNĐ.
+  - **Vốn điều lệ:** **61,0 tỷ VNĐ** (6,08 triệu cp lưu hành, 21.320 cp quỹ); vay ngắn hạn 7,1 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ cung ứng thuyền viên.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST công ty mẹ 2023 – 2025 lần lượt 2,1 / 9,6 / 4,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Dịch vụ nhân lực hàng hải có chứng chỉ quốc tế, không phải vận tải hàng rời (khác tiền lệ VOS); P/B ~0,67.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2021 – 2022 trên 50%.
+- **Điểm mạnh đặc biệt:** (1) Nhẹ tài sản, nhiều tiền mặt; (2) Đã xóa lỗ lũy kế; (3) Định giá dưới giá trị sổ sách.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **ROE đang suy giảm và phần lớn đến từ nền vốn nhỏ:** ROE cao 2021 – 2022 tính trên vốn CSH rất mỏng (14,5 – 46,3 tỷ VNĐ) sau nhiều năm lỗ. Năm 2024 có thu nhập khác 6,8 tỷ VNĐ từ bồi thường thu hồi đất (~56% LNTT) — loại trừ khoản này ROE 2024 chỉ ~8%. ROE 2025 còn 6,7%, CFO âm -12,9 tỷ VNĐ, tồn kho tăng lên 22,5 tỷ VNĐ do mở sang cung ứng vật liệu & thi công hạ tầng (ngoài ngành cốt lõi). Biên gộp thu hẹp dần từ 12,1% xuống 9,0%.
+  - Cổ đông lớn (BCTN 2025): bà Trịnh Thị Ngà 24,97%, Công ty TNHH Tran Maritime Holdings 11,85%, ông Vũ Hoài Nam (người có liên quan Chủ tịch HĐQT) 8,44%, bà Hoàng Thị Hoan 5,67%.
+- **Hành động tiếp theo:** Theo dõi hiệu quả mảng thi công hạ tầng mới và dòng tiền 2026.
+- **Ngày tốt nghiệp phễu:** 2026-11-26
+
+---
+
+### 431. IME - Công ty Cổ phần Cơ khí và Xây lắp Công nghiệp
+- **Mã cổ phiếu:** `IME` (Sàn UPCOM — 16/265 phiên có khớp lệnh, thanh khoản rất thấp)
+- **Ngành nghề niêm yết:** Công nghiệp / Chế tạo cơ khí xuất khẩu: lò hơi, thiết bị áp lực (chuẩn ASME), bồn chứa, kết cấu thép, đường ống công nghệ, thiết bị chế biến thực phẩm (IMECO)
+- **Hoạt động kinh doanh chính:** Thành lập 1979, cổ phần hóa 2005; nhà máy tại TP.HCM; doanh thu bán thành phẩm chiếm 98,7% (2025); giá trị xuất khẩu 4,05 triệu USD (2025) sang EU, Bắc Mỹ, Nhật Bản, Hàn Quốc; chứng chỉ EN 1090, ISO 3834, CWB W47 (Canada); 243 lao động. *(Hồ sơ cũ xếp nhầm vào nhóm xây lắp/BĐS tại Bước 1.)*
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% bốn năm liên tiếp:** 10,8% / 21,0% / 18,1% / 14,1% (2022 – 2025).
+  - **Biên gộp mở rộng:** Từ 12,2% (2022) lên 23,8% (2025) nhờ tập trung sản phẩm hàm lượng kỹ thuật cao và đầu tư máy cắt CNC, buồng phun bi.
+  - **Đã xóa lỗ lũy kế:** Lợi nhuận chưa phân phối từ -16,6 tỷ VNĐ (2019) lên +6,5 tỷ VNĐ (2025); cổ tức 2025 8%.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; BCTN 2025):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 65,3 | 15,0% | 0,6 | 26,7 | 2,3% | 2,7 |
+  | 2022 | 180,0 | 12,2% | 3,1 | 29,8 | **10,8%** | -16,6 |
+  | 2023 | 171,5 | 14,3% | 7,0 | 36,8 | **21,0%** | 25,0 |
+  | 2024 | 117,5 | 19,4% | 7,3 | 44,1 | **18,1%** | -12,4 |
+  | 2025 | 110,4 | 23,8% | 6,5 | 48,8 | **14,1%** | -4,7 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~15,5x** (LNST 2025: 6,5 tỷ VNĐ; EPS ~1.815 VNĐ/cp — chưa có BCTC quý/bán niên 2026 trên VNDirect)
+  - **P/B:** **~2,07x** (Giá 28.100 VNĐ/cp, phiên khớp lệnh gần nhất 05/10/2026, so với BVPS ~13.540 VNĐ/cp cuối 2025); vốn hóa ~101 tỷ VNĐ.
+  - **Vốn điều lệ:** **36,0 tỷ VNĐ** (3,6 triệu cp); vay ngắn hạn 20,3 tỷ VNĐ, không vay dài hạn.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Chế tạo thiết bị cơ khí công nghiệp (~99% doanh thu là bán thành phẩm), không phải xây lắp.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 7,0 / 7,3 / 6,5 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Thiết bị áp lực, lò hơi theo tiêu chuẩn quốc tế, biên gộp 19% – 24% — nhất quán tiền lệ CKA.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% bốn năm 2022 – 2025.
+- **Điểm mạnh đặc biệt:** (1) Năng lực chế tạo đạt chuẩn quốc tế, khách hàng EU – Bắc Mỹ; (2) Biên gộp tăng liên tục; (3) Không vay dài hạn.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Ý kiến kiểm toán ngoại trừ BCTC 2025:** Công ty ghi nhận chi phí trả trước dài hạn 1,1 tỷ VNĐ là phần chưa phân bổ của tiền phạt chậm nộp thuế nhà thầu 1,41 tỷ VNĐ (phát sinh 2024); kiểm toán cho rằng phải ghi nhận toàn bộ vào chi phí khi phát sinh (giải trình số 34/CV-CKXL ngày 31/03/2026). Nếu ghi nhận toàn bộ vào năm 2024, LNST 2024 còn ~5,9 tỷ VNĐ (ROE ~15%) — ROE các năm 2022 – 2025 vẫn trên 10%.
+  - Doanh thu giảm 2 năm liên tiếp (180,0 → 110,4 tỷ VNĐ), đạt 72,9% kế hoạch 2025; giá trị xuất khẩu giảm 14% do khách hàng Mỹ – EU thận trọng trước bất định thuế quan. CFO âm 2024 – 2025 do phải thu tăng lên 50,6 tỷ VNĐ. Quy mô rất nhỏ, thanh khoản cổ phiếu gần như không có.
+- **Hành động tiếp theo:** Theo dõi BCTC 2026 (đơn hàng xuất khẩu, phải thu) và việc khắc phục ý kiến ngoại trừ.
+- **Ngày tốt nghiệp phễu:** 2026-11-26

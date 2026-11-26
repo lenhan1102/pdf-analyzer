@@ -3215,15 +3215,6 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 
 ---
 
-### 287. IME - Công ty Cổ phần Cơ khí và Xây lắp Công nghiệp
-- **Mã cổ phiếu:** `IME` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
-- **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Công nghiệp), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 288. ING - Công ty cổ phần Đầu tư và Phát triển Xây dựng
 - **Mã cổ phiếu:** `ING` (Sàn UPCOM)
 - **Ngành nghề niêm yết:** Chưa phân loại
@@ -4658,3 +4649,15 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
   - **Số liệu (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo):** Doanh thu 40,1 / 35,9 / 42,5 / 44,0 / 47,3 (2021 – 2025); LNST 23,3 / 17,6 / 23,3 / 22,7 / 22,3; ROE 17,6% / 13,4% / 17,7% / 17,0% / 16,7% — nếu xét tiếp sẽ qua B4. Tiền gửi có kỳ hạn 114,9 tỷ VNĐ (~68% tổng tài sản), không vay nợ; chi trả gần toàn bộ LNST làm cổ tức (~19 tỷ VNĐ/năm).
   - Định giá: Giá 21.900 VNĐ/cp (thanh khoản rất thấp), vốn điều lệ 63,4 tỷ VNĐ, BVPS ~21.070 VNĐ/cp — P/B ~1,04x, P/E ~6,2x (LNST 2025).
 - **Ngày Phân Tích:** 17/11/2026 (Hiệu đính phân loại lại từ File 5)
+
+---
+
+### 443. ILA - Công ty Cổ phần ILA
+- **Mã cổ phiếu:** `ILA` (Sàn UPCOM — 256/265 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Nông nghiệp (danh nghĩa) / Thực tế: Thương mại vật liệu xây dựng, thi công xây dựng – cơ điện (Green Valley City, Aqua City), khai thác đá granite
+- **Lý do loại trừ tại Bước 1:**
+  - **Xây dựng & thương mại VLXD chiếm ~90% doanh thu:** Theo thuyết minh 4.1 BCTC hợp nhất kiểm toán 2025, doanh thu 93,4 tỷ VNĐ gồm thương mại **56,9 tỷ (61%)**, xây dựng **27,4 tỷ (29%)**, khai thác đá **8,2 tỷ (9%, lỗ gộp -5,4 tỷ)**, dịch vụ 0,9 tỷ. Ban điều hành xác định hai mảng cốt lõi là xây dựng và vật liệu xây dựng. Mảng đá granite chưa đạt công suất và đang lỗ, nên không áp dụng ngoại lệ khoáng sản. *(Hiệu đính chuyển từ Bước 4 sang Bước 1.)*
+  - **Nghi ngờ khả năng hoạt động liên tục:** Năm 2025 lỗ -26,7 tỷ VNĐ (lỗ gộp -6,2 tỷ), lỗ lũy kế -23,3 tỷ VNĐ, CFO âm -54,8 tỷ VNĐ — thuyết minh 5 nêu yếu tố không chắc chắn trọng yếu; 9T/2026 tiếp tục lỗ -10,8 tỷ VNĐ. Kế toán trưởng và Tổng Giám đốc từ nhiệm cuối 2025; Chủ tịch HĐQT đăng ký bán 2 triệu cp (10/2026).
+  - Số liệu tham khảo: ROE 2021 – 2025 lần lượt 5,9% / -1,0% / 2,8% / -1,0% / -14,3% — nếu xét tiếp cũng rớt B4.
+  - Định giá: Giá 5.000 VNĐ/cp, vốn hóa ~98 tỷ VNĐ, P/B ~0,57x (BVPS ~8.810 VNĐ/cp cuối 2025).
+- **Ngày Phân Tích:** 26/11/2026 (Hiệu đính phân loại lại từ Bước 4)
