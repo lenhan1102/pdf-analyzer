@@ -14002,3 +14002,40 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Phụ thuộc thủy văn và giá bán điện:** Doanh thu dao động theo lượng mưa (198,3 – 267,2 tỷ VNĐ/năm); 9T/2026 LNST giảm ~7% so với cùng kỳ (53,5 so với 57,4 tỷ VNĐ). ROE có xu hướng thấp hơn giai đoạn 2021 – 2022.
 - **Hành động tiếp theo:** Theo dõi sản lượng mùa mưa Q3 – Q4/2026 và chính sách cổ tức 2026.
 - **Ngày tốt nghiệp phễu:** 2026-12-01
+
+---
+
+### 434. IST - Công ty Cổ phần ICD Tân Cảng Sóng Thần
+- **Mã cổ phiếu:** `IST` (Sàn UPCOM — 205/268 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Logistics / Cảng cạn (ICD), cho thuê – vận hành kho bãi tại Sóng Thần (Bình Dương)
+- **Hoạt động kinh doanh chính:** Tiền thân là Bãi chứa Container thành lập 21/12/1995, cổ phần hóa 06/2016; hệ thống kho bãi ~500.000 m² (225.000 m² kho, 105.000 m² bãi) cùng thiết bị xếp dỡ và phần mềm quản lý; 173 lao động. Kiểm toán năm 2026 là EY.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 26% cả 5/5 năm và tăng dần:** 26,1% / 26,1% / 26,6% / 30,5% / 32,0% (2021 – 2025).
+  - **Tăng trưởng đều:** Doanh thu tăng liên tục từ 283,7 (2019) lên 512,3 tỷ VNĐ (2025); LNST gấp đôi từ 38,7 lên 82,5 tỷ VNĐ.
+  - **Gần như hết nợ vay:** Vay dài hạn giảm từ 102,3 (2019) còn 8,5 tỷ VNĐ, vay ngắn hạn 4,4 tỷ VNĐ (cuối 2025); chi cổ tức tiền mặt 27,6 – 40,8 tỷ VNĐ/năm.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 365,4 | 31,3% | 47,7 | 183,5 | **26,1%** | 66,2 |
+  | 2022 | 381,9 | 28,1% | 50,0 | 199,8 | **26,1%** | 61,9 |
+  | 2023 | 417,2 | 27,4% | 54,9 | 212,6 | **26,6%** | 41,0 |
+  | 2024 | 455,4 | 29,5% | 69,2 | 241,2 | **30,5%** | 103,3 |
+  | 2025 | 512,3 | 29,7% | 82,5 | 274,8 | **32,0%** | 49,3 |
+  | 9T/2026 | 412,7 | — | 70,3 | 287,1 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~5,2x** (LNST 4 quý Q4/2025 – Q3/2026: 83,6 tỷ VNĐ; EPS ~5.570 VNĐ/cp)
+  - **P/B:** **~1,52x** (Giá 29.100 VNĐ/cp ngày 01/12/2026 so với BVPS ~19.130 VNĐ/cp tại 30/09/2026); vốn hóa ~437 tỷ VNĐ.
+  - **Vốn điều lệ:** **150,1 tỷ VNĐ** (15,01 triệu cp, tăng từ 120,1 tỷ VNĐ năm 2024).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ cảng cạn, kho bãi logistics — không phải BĐS cho thuê văn phòng/nhà ở.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 54,9 / 69,2 / 82,5 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Hạ tầng ICD tại vị trí logistics trọng điểm, biên gộp ~30%.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 26% cả 5/5 năm.
+- **Điểm mạnh đặc biệt:** (1) ROE cao và tăng dần; (2) Gần như không còn nợ vay; (3) P/E ~5x.
+- **Rủi ro cần theo dõi:**
+  - > [!NOTE]
+    > **Tăng trưởng 2026 chững lại, thanh khoản cổ phiếu rất thấp:** 9T/2026 LNST 70,3 tỷ VNĐ, chỉ +2% so với cùng kỳ (69,1 tỷ VNĐ) dù doanh thu tăng; khối lượng khớp lệnh mỗi phiên rất nhỏ. Capex tăng lại (27,5 / 22,6 tỷ VNĐ năm 2024 – 2025). Cơ cấu cổ đông chi phối chưa xác minh trong đợt này.
+- **Hành động tiếp theo:** Xác minh cổ đông lớn và kế hoạch mở rộng kho bãi 2026 – 2027.
+- **Ngày tốt nghiệp phễu:** 2026-12-01

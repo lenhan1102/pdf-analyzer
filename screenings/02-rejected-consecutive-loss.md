@@ -45,6 +45,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 33 | **HNG** | Công ty cổ phần Nông nghiệp Quốc tế Hoàng Anh Gia Lai | Cây ăn trái & cao su (Lào, Campuchia) | Lỗ 5 năm liên tiếp 2021-2025 (2023-2025: -1.098,5 / -1.281,9 / -987,1 tỷ), 9T/2026 lỗ -251,7 tỷ | 2026-11-16 |
 | 34 | **HNR** | Công ty cổ phần Rượu và Nước giải khát Hà Nội | Cồn, rượu & nước giải khát (Halico) | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -9,9 / -8,4 / -5,3 tỷ), 9T/2026 lãi nhẹ 3,7 tỷ | 2026-11-16 |
 | 35 | **HTM** | Tổng Công ty Thương mại Hà Nội - CTCP | Thương mại XNK, bán lẻ & hạ tầng thương mại (Hapro) | Lỗ 4 năm liên tiếp 2022-2025 (2023-2025: -30,7 / -23,1 / -33,2 tỷ), 9T/2026 lỗ -6,1 tỷ | 2026-11-20 |
+| 36 | **JOS** | Công ty Cổ phần Chế biến Thủy sản Xuất khẩu Minh Hải | Chế biến thủy sản xuất khẩu (Cà Mau) | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -33,8 / -39,5 / -189,5 tỷ), vốn CSH âm -503,9 tỷ, nợ quá hạn ngân hàng 217 tỷ | 2026-12-01 |
 
 ---
 
@@ -719,3 +720,25 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Quy chuẩn loại trừ:** LNST công ty mẹ âm cả 3 năm tài chính gần nhất (2023, 2024, 2025), vi phạm trực tiếp tiêu chí Bước 2. Dừng phân tích tại Bước 2. *(Hiệu đính chuyển từ Bước 4 sang Bước 2.)*
   - Định giá: Giá 9.200 VNĐ/cp, vốn hóa ~2.024 tỷ VNĐ, P/B ~0,94x (BVPS ~9.770 VNĐ/cp tại 30/09/2026). Cổ đông Ô tô Thành Công thoái khỏi nhóm cổ đông lớn (10/2026).
 - **Ngày Phân Tích:** 20/11/2026 (Hiệu đính phân loại lại)
+
+---
+
+### 37. JOS - Công ty Cổ phần Chế biến Thủy sản Xuất khẩu Minh Hải
+- **Mã cổ phiếu:** `JOS` (Sàn UPCOM — diện hạn chế giao dịch, duy trì theo quyết định 04/2026; đưa vào diện cảnh báo 10/07/2026; 53/268 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Thực phẩm / Chế biến thủy sản xuất khẩu (Cà Mau), dây chuyền 9.000 tấn/năm
+- **Lý do loại trừ tại Bước 2 (Lỗ 7 năm liên tiếp 2019 – 2025):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 156,1 | 7,8 | **-29,2** | -237,3 | **Lỗ** |
+    | 2022 | 181,8 | 0,8 | **-42,4** | -279,8 | **Lỗ** |
+    | 2023 | 91,4 | -1,2 | **-33,8** | -313,6 | **Lỗ** |
+    | 2024 | 38,6 | -5,1 | **-39,5** | -314,4 | **Lỗ** |
+    | 2025 | 50,4 | 4,4 | **-189,5** | -503,9 | **Lỗ** |
+    | 9T/2026 | 1,0 | — | **-8,8** | -512,7 | **Lỗ** |
+
+  - **Vỡ nợ và gần như ngừng sản xuất:** Theo văn bản giải trình BCTC 2025 (ngày 26/03/2026), công ty có nợ quá hạn nhiều năm tại các tổ chức tín dụng 217 tỷ VNĐ, lãi quá hạn và lãi phạt tạm tính 19 tỷ VNĐ/năm; năm 2025 ghi nhận lỗ 177 tỷ VNĐ từ khoản đầu tư cổ phiếu Công ty CP Thủy sản Kiên Giang. Doanh thu giảm từ 353,5 (2020) còn ~1 tỷ VNĐ trong 9T/2026; tổng tài sản chỉ còn 6,5 tỷ VNĐ.
+  - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). Hồ sơ cũ xếp vào File 5 do ROE tính trên vốn CSH âm cho ra số dương giả — *(Hiệu đính chuyển từ File 5 sang Bước 2.)*
+  - Định giá: Giá 1.400 VNĐ/cp, vốn hóa ~21 tỷ VNĐ; BVPS âm ~-33.470 VNĐ/cp.
+- **Ngày Phân Tích:** 01/12/2026 (Hiệu đính phân loại lại từ File 5)

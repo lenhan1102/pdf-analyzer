@@ -3226,21 +3226,13 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 
 ---
 
-### 289. ITA - Công ty Cổ phần Đầu tư và Công nghiệp Tân Tạo
-- **Mã cổ phiếu:** `ITA` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
-- **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 290. KAC - Công ty Cổ phần Đầu tư Địa ốc Khang An
-- **Mã cổ phiếu:** `KAC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `KAC` (Đã **hủy đăng ký giao dịch trên UPCoM từ 12/09/2025**; trước đó bị đình chỉ rồi hạn chế giao dịch 2024 – 2025)
+- **Ngành nghề niêm yết:** Bất động sản / Kinh doanh nhà ở, đo đạc địa chính, xây dựng dân dụng (quỹ đất tại TP.HCM, Đồng Nai)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **BĐS dân dụng ngoài VTNL:** Tiền thân là Công ty TNHH Đo đạc Tư vấn kinh doanh Nhà Khang An (2002); hoạt động chính là phát triển và kinh doanh nhà ở.
+  - **Minh bạch kém:** VNDirect chỉ có BCTC năm 2019 (doanh thu 111,1 tỷ, LNST 18,1 tỷ VNĐ); không có số liệu từ 2020; cổ phiếu bị đình chỉ, hạn chế rồi hủy đăng ký giao dịch.
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 1; đã hủy đăng ký giao dịch)
 
 ---
 

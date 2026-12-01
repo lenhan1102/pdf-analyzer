@@ -4822,11 +4822,27 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 249. ITS - Công ty cổ phần Đầu tư, Thương mại và Dịch vụ - Vinacomin
-- **Mã cổ phiếu:** `ITS` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (3.8%, 4.2%, 1.5%, 1.3%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `ITS` (Sàn UPCOM — 216/268 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Chế biến – pha trộn và kinh doanh than cho nhà máy nhiệt điện (EVN, PV Power), kinh doanh vật tư ngành than; đầu tư thủy điện qua công ty liên kết (công ty con của Vinacomin)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Thương mại – chế biến than.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST công ty mẹ 2023 – 2025 lần lượt 4,2 / 3,7 / 4,3 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ. Thương mại than biên gộp 3% – 5% (đáy chuỗi giá trị), nhưng P/B ~0,24 < 0,5.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+- **Số liệu tài chính & Chuỗi ROE 5 năm liên tục (Tỷ VNĐ — nguồn: BCTC năm & quý hợp nhất qua VNDirect Finfo; ROE trên vốn CSH công ty mẹ):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cty mẹ | Vốn CSH cty mẹ cuối kỳ | ROE (bình quân) | Vay ngắn hạn |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.460,4 | 2,7% | 11,7 | 276,0 | 4,3% | 583,3 |
+  | 2022 | 1.698,1 | 3,6% | 7,0 | 282,6 | 2,5% | 891,9 |
+  | 2023 | 1.587,1 | 4,8% | 4,2 | 283,9 | 1,5% | 1.186,5 |
+  | 2024 | 1.954,9 | 3,5% | 3,7 | 284,8 | 1,3% | 1.081,3 |
+  | 2025 | 2.048,3 | 3,2% | 4,3 | 286,7 | 1,5% | 1.009,4 |
+
+- **Lý do loại trừ cốt lõi:**
+  - **ROE dưới 5% cả 5 năm:** Biên gộp 3% – 5% của thương mại than chỉ đủ bù chi phí lãi vay; vay ngắn hạn ~1.009 tỷ VNĐ, gấp ~3,5 lần vốn CSH; CFO âm 4/5 năm 2021 – 2025 (-384,1 tỷ VNĐ năm 2025). 9T/2026 LNST chỉ 1,6 tỷ VNĐ.
+  - Định giá: Giá 2.600 VNĐ/cp, vốn hóa ~69 tỷ VNĐ, P/B ~0,24x (BVPS ~10.840 VNĐ/cp cuối 2025).
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
@@ -6621,3 +6637,30 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - **Thanh khoản ngắn hạn yếu:** Nợ ngắn hạn 611,3 tỷ VNĐ, hệ số thanh toán ngắn hạn 0,34 lần; lợi nhuận cốt lõi chỉ có trong chu kỳ cước cao 2021 – 2022. HĐQT thông qua bán tàu Inlaco Bright (10/2026).
   - Định giá: Giá 9.000 VNĐ/cp, vốn hóa ~79 tỷ VNĐ; BVPS âm ~-17.990 VNĐ/cp.
 - **Ngày Phân Tích:** 01/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 4)
+
+---
+
+### 422. ITA - Công ty Cổ phần Đầu tư và Công nghiệp Tân Tạo
+- **Mã cổ phiếu:** `ITA` (Sàn UPCOM từ 13/02/2025 sau khi rời HOSE — **bị đình chỉ giao dịch** theo Quyết định 59/QĐ-SGDHN ngày 06/02/2025 và duy trì diện hạn chế giao dịch theo Quyết định 1272/QĐ-SGDHN ngày 21/10/2025; không có phiên khớp lệnh nào trong 12 tháng qua)
+- **Ngành nghề niêm yết:** Bất động sản KCN / Chủ đầu tư KCN Tân Tạo (443 ha, TP.HCM) và Khu công nghiệp – đô thị Tân Đức E.City (Long An)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass theo ngoại lệ BĐS KCN. Theo thuyết minh VI.1 BCTC hợp nhất Q3/2026, doanh thu 9T/2026 (333,4 tỷ VNĐ) gồm cho thuê đất KCN 99,3 tỷ (30%), cho thuê nhà xưởng – kho bãi 127,8 tỷ (38%), dịch vụ KCN 106,3 tỷ (32%), không có doanh thu bán đất nền thương mại — KCN là mảng chủ đạo (nhất quán tiền lệ KBC, NTC, SZL). *(Hồ sơ cũ xếp vào nhóm BĐS dân dụng tại Bước 1.)*
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST công ty mẹ 2023 – 2025 lần lượt 202,0 / 113,8 / 79,9 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Quỹ đất KCN; P/B ~0,21.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+- **Số liệu tài chính & Chuỗi ROE 5 năm liên tục (Tỷ VNĐ — nguồn: BCTC năm & quý hợp nhất qua VNDirect Finfo; ROE trên vốn CSH công ty mẹ):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cty mẹ | Vốn CSH cty mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 932,3 | 44,0% | 261,7 | 10.993,7 | 2,4% | 492,0 |
+  | 2022 | -1.545,2 | — | -260,4 | 10.063,6 | -2,5% | -823,5 |
+  | 2023 | 566,7 | 56,4% | 202,0 | 10.265,5 | 2,0% | -37,0 |
+  | 2024 | 375,8 | 54,9% | 113,8 | 10.379,3 | 1,1% | -136,9 |
+  | 2025 | 321,3 | 55,4% | 79,9 | 10.458,7 | 0,8% | -62,8 |
+  | 9T/2026 | 333,4 | — | 77,2 | — | — | — |
+
+- **Lý do loại trừ cốt lõi:**
+  - **ROE dưới 2,5% cả 5 năm:** Vốn CSH ~10.460 tỷ VNĐ (vốn điều lệ 9.384,6 tỷ VNĐ) quá lớn so với lợi nhuận 80 – 260 tỷ VNĐ/năm; năm 2022 doanh thu âm -1.545,2 tỷ VNĐ (ghi giảm doanh thu đã ghi nhận). CFO âm 4 năm liền 2022 – 2025.
+  - **Rủi ro quản trị:** Cổ phiếu bị đình chỉ rồi hạn chế giao dịch kéo dài; không thể giao dịch tập trung.
+  - Định giá: Giá tham chiếu 2.300 VNĐ/cp, vốn hóa ~2.159 tỷ VNĐ, P/B ~0,21x (BVPS ~11.140 VNĐ/cp cuối 2025).
+- **Ngày Phân Tích:** 01/12/2026 (Hiệu đính chuyển từ Bước 1 sang Bước 4)
