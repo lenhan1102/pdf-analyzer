@@ -13929,3 +13929,76 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - Doanh thu giảm 2 năm liên tiếp (180,0 → 110,4 tỷ VNĐ), đạt 72,9% kế hoạch 2025; giá trị xuất khẩu giảm 14% do khách hàng Mỹ – EU thận trọng trước bất định thuế quan. CFO âm 2024 – 2025 do phải thu tăng lên 50,6 tỷ VNĐ. Quy mô rất nhỏ, thanh khoản cổ phiếu gần như không có.
 - **Hành động tiếp theo:** Theo dõi BCTC 2026 (đơn hàng xuất khẩu, phải thu) và việc khắc phục ý kiến ngoại trừ.
 - **Ngày tốt nghiệp phễu:** 2026-11-26
+
+---
+
+### 432. IN4 - Công ty Cổ phần In số 4
+- **Mã cổ phiếu:** `IN4` (Sàn UPCOM — chỉ 6/268 phiên có khớp lệnh; **bị đưa vào diện cảnh báo từ 09/04/2026** theo Quyết định 466/QĐ-SGDHN vì vốn điều lệ 12 tỷ VNĐ không còn đáp ứng điều kiện công ty đại chúng theo Luật 56/2024/QH15 — công văn giải trình 23/CV-IN4 ngày 28/04/2026 cho biết công ty chưa có kế hoạch tăng vốn)
+- **Ngành nghề niêm yết:** Dịch vụ / In ấn: vé số (51% số trang in), sách giáo khoa (24%), nhãn hàng, bao bì, lịch
+- **Hoạt động kinh doanh chính:** Tiền thân là Xí nghiệp Quốc doanh In số 4 (1979), nhà máy tại KCN Vĩnh Lộc (TP.HCM); năng lực trên 8 tỷ trang in 13x19 cm/năm; khách hàng là các công ty xổ số kiến thiết và nhà xuất bản trên cả nước; cổ phần Nhà nước chiếm ưu thế; 149 lao động.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 16% cả 5/5 năm:** 20,2% / 16,4% / 17,4% / 18,2% / 23,8% (2021 – 2025).
+  - **Tăng trưởng đều, biên gộp cao cho ngành in:** Doanh thu tăng từ 52,8 (2021) lên 94,6 tỷ VNĐ (2025, +32%); biên gộp 31% – 35%.
+  - **Dòng tiền mạnh:** CFO luôn dương và cao hơn LNST (34,7 tỷ VNĐ năm 2025); tiền và tiền gửi 45,1 tỷ VNĐ (~40% tổng tài sản).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 52,8 | 34,6% | 8,0 | 41,9 | **20,2%** | 11,3 |
+  | 2022 | 59,9 | 31,0% | 7,3 | 47,4 | **16,4%** | 7,6 |
+  | 2023 | 66,6 | 30,7% | 8,7 | 52,6 | **17,4%** | 10,9 |
+  | 2024 | 71,4 | 33,3% | 10,1 | 58,9 | **18,2%** | 11,0 |
+  | 2025 | 94,6 | 32,2% | 15,4 | 69,9 | **23,8%** | 34,7 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~4,3x** (LNST 2025: 15,4 tỷ VNĐ; EPS ~12.790 VNĐ/cp — công ty không công bố BCTC quý trên VNDirect)
+  - **P/B:** **~0,95x** (Giá 55.500 VNĐ/cp ngày 01/12/2026 so với BVPS ~58.270 VNĐ/cp cuối 2025); vốn hóa ~67 tỷ VNĐ.
+  - **Vốn điều lệ:** **12,0 tỷ VNĐ** (1,2 triệu cp); vay ngắn hạn 2,6 + dài hạn 9,0 tỷ VNĐ (cuối 2025) tài trợ capex 28,2 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: In ấn.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 8,7 / 10,1 / 15,4 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: In vé số và sách giáo khoa với khách hàng ổn định, biên gộp 31% – 35% — nhất quán tiền lệ INN, IBD, IHK.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 16% cả 5/5 năm.
+- **Điểm mạnh đặc biệt:** (1) ROE cao và ổn định; (2) Khách hàng xổ số kiến thiết gắn bó lâu dài; (3) P/E ~4x, P/B dưới 1.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Nguy cơ bị hủy đăng ký giao dịch:** Vốn điều lệ 12 tỷ VNĐ dưới ngưỡng công ty đại chúng; công ty xác nhận chưa có kế hoạch tăng vốn — có thể bị hủy tư cách đại chúng như IHK (hủy ĐKGD 22/05/2026). Cổ phiếu gần như không có thanh khoản (6 phiên khớp lệnh/năm). Chi trả cổ tức thấp (~1,8 – 2,2 tỷ VNĐ/năm, ~15% – 25% LNST). Rủi ro chính sách đối với vé số in và sách giáo khoa.
+- **Hành động tiếp theo:** Theo dõi quyết định của SGDHN/UBCKNN về tư cách công ty đại chúng.
+- **Ngày tốt nghiệp phễu:** 2026-12-01
+
+---
+
+### 433. ISH - Công ty cổ phần Thủy điện Srok Phu Miêng IDICO
+- **Mã cổ phiếu:** `ISH` (Sàn UPCOM — 213/268 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Năng lượng / Thủy điện Srok Phu Miêng 51 MW (2 tổ máy x 25,5 MW, Bình Phước) & nhà máy nước Bình Phước – IDICO (công suất thiết kế 20.000 m³/ngày đêm)
+- **Hoạt động kinh doanh chính:** Công ty con của Tổng Công ty IDICO (51%); doanh thu điện chiếm ~95%; tổng vốn đầu tư nhà máy 1.149 tỷ VNĐ; 64 lao động.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 12% cả 5/5 năm:** 16,7% / 19,4% / 15,7% / 12,6% / 14,2% (2021 – 2025).
+  - **Biên gộp cao, gần như không capex:** Biên gộp 54% – 59%; CFO 106 – 160 tỷ VNĐ/năm, capex gần 0.
+  - **Chi trả cổ tức tiền mặt lớn:** 73,9 / 123,6 / 108,4 / 89,6 / 89,9 tỷ VNĐ (2021 – 2025); đã trả hết vay dài hạn từ 2022.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 238,2 | 58,6% | 95,5 | 591,0 | **16,7%** | 114,9 |
+  | 2022 | 267,2 | 58,7% | 112,9 | 576,0 | **19,4%** | 160,1 |
+  | 2023 | 233,9 | 55,9% | 93,1 | 611,8 | **15,7%** | 106,5 |
+  | 2024 | 198,3 | 53,7% | 76,2 | 595,5 | **12,6%** | 134,6 |
+  | 2025 | 218,0 | 55,6% | 84,2 | 587,6 | **14,2%** | 116,3 |
+  | 9T/2026 | 135,1 | 53,9% | 53,5 | 526,0 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~11,0x** (LNST 4 quý Q4/2025 – Q3/2026: 80,4 tỷ VNĐ; EPS ~1.790 VNĐ/cp)
+  - **P/B:** **~1,69x** (Giá 19.700 VNĐ/cp ngày 01/12/2026 so với BVPS ~11.690 VNĐ/cp tại 30/09/2026); vốn hóa ~887 tỷ VNĐ.
+  - **Vốn điều lệ:** **450,0 tỷ VNĐ** (45 triệu cp); chỉ có vay ngắn hạn 35,0 tỷ VNĐ (cuối 2025), tiền gửi có kỳ hạn 80,5 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Thủy điện (ngoại lệ được chấp nhận).
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 93,1 / 76,2 / 84,2 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Tài sản phát điện, biên gộp ~55% — nhất quán các tiền lệ thủy điện.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 12% cả 5/5 năm.
+- **Điểm mạnh đặc biệt:** (1) Dòng tiền tự do ổn định; (2) Không vay dài hạn; (3) Cổ tức tiền mặt cao (~20% vốn điều lệ/năm).
+- **Rủi ro cần theo dõi:**
+  - > [!NOTE]
+    > **Phụ thuộc thủy văn và giá bán điện:** Doanh thu dao động theo lượng mưa (198,3 – 267,2 tỷ VNĐ/năm); 9T/2026 LNST giảm ~7% so với cùng kỳ (53,5 so với 57,4 tỷ VNĐ). ROE có xu hướng thấp hơn giai đoạn 2021 – 2022.
+- **Hành động tiếp theo:** Theo dõi sản lượng mùa mưa Q3 – Q4/2026 và chính sách cổ tức 2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-01

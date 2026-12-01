@@ -4796,11 +4796,28 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 248. IRC - Công ty Cổ phần Cao su Công nghiệp
-- **Mã cổ phiếu:** `IRC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (8.2%, 7.1%, 3.5%, 7.0%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `IRC` (Sàn UPCOM — chỉ 5/268 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Nông nghiệp / Trồng, khai thác và chế biến mủ cao su; quản lý ~11,1 triệu m² đất tại Đồng Nai và Bình Thuận
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Trồng cao su.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 6,4 / 13,2 / 18,1 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ. Mủ cao su thô (hàng hóa), P/B ~0,56 — sát ngưỡng 0,5.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+- **Số liệu tài chính & Chuỗi ROE 5 năm liên tục (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | Thu nhập khác (thuần) | LNST | Vốn CSH cuối kỳ | ROE (bình quân) |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 33,0 | -3,0 | 22,7 | 13,4 | 188,4 | 7,0% |
+  | 2022 | 16,3 | -9,3 | 24,5 | 8,9 | 183,9 | 4,8% |
+  | 2023 | 19,8 | -10,2 | 21,7 | 6,4 | 181,5 | 3,5% |
+  | 2024 | 25,1 | -0,4 | 22,0 | 13,2 | 188,3 | 7,2% |
+  | 2025 | 5,9 | -9,8 | 38,9 | 18,1 | 193,1 | 9,5% |
+
+- **Lý do loại trừ cốt lõi:**
+  - **ROE dưới 10% cả 5 năm, hoạt động cốt lõi lỗ:** Khai thác mủ cao su lỗ gộp liên tục 2020 – 2025 (doanh thu 2025 chỉ 5,9 tỷ VNĐ); lợi nhuận đến từ thu nhập khác 21,7 – 38,9 tỷ VNĐ/năm và lãi tiền gửi (~103 tỷ VNĐ tiền gửi có kỳ hạn). CFO âm cả 6 năm 2020 – 2025.
+  - 9T/2026 LNST 22,8 tỷ VNĐ, chủ yếu từ thu nhập khác 30,1 tỷ VNĐ quý 3.
+  - Định giá: Giá 6.200 VNĐ/cp, vốn hóa ~109 tỷ VNĐ, P/B ~0,56x (BVPS ~11.030 VNĐ/cp cuối 2025), P/E ~6,0x.
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
@@ -6578,3 +6595,29 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - **Rủi ro quản trị nghiêm trọng:** Phải thu tăng từ 246,2 (2019) lên 1.589,9 tỷ VNĐ (2022, ~35% tổng tài sản); vay 1.915,5 tỷ VNĐ; không công bố BCTC từ 2023, bị hạn chế giao dịch rồi hủy tư cách công ty đại chúng.
   - Định giá: Giá cuối 1.700 VNĐ/cp (83,15 triệu cp), BVPS ~10.570 VNĐ/cp cuối 2022 — P/B ~0,16x nhưng không còn giao dịch tập trung.
 - **Ngày Phân Tích:** 20/11/2026 (Hiệu đính chuyển từ Bước 1 sang Bước 4; đã hủy đăng ký giao dịch)
+
+---
+
+### 421. ISG - Công ty cổ phần Vận tải biển và Hợp tác Quốc tế
+- **Mã cổ phiếu:** `ISG` (Sàn UPCOM — **diện hạn chế giao dịch**, duy trì theo quyết định của SGDHN ngày 20/03/2026; 22/268 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Vận tải & Logistics / Vận tải biển hàng rời (đội 5 tàu), xuất khẩu thuyền viên – lao động, kho bãi container (Inlaco Saigon)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Vận tải biển, không thuộc nhóm BĐS/xây lắp.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass (kỹ thuật). LNST 2023 – 2025 lần lượt -120,5 / +530,8 / +41,2 tỷ VNĐ — lãi 2024 – 2025 đến từ thu nhập khác (655,4 và 48,7 tỷ VNĐ); lợi nhuận thuần từ HĐKD 2024 -85,1 tỷ VNĐ, 2025 chỉ 2,9 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ⚠️ Pass (kỹ thuật). Vận tải biển chiếm 308,1 / 365,1 tỷ VNĐ doanh thu 2025 (84%); P/B âm do vốn CSH âm — không phải chiết khấu tài sản thực sự.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+- **Số liệu tài chính & Chuỗi ROE 5 năm liên tục (Tỷ VNĐ — nguồn: BCTC năm hợp nhất qua VNDirect Finfo; BCTN 2025):**
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | Thu nhập khác (thuần) | LNST | Vốn CSH cuối kỳ | ROE |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 489,0 | 183,2 | 3,6 | 135,6 | **-334,3** | Không xác định (VCSH âm) |
+  | 2022 | 656,8 | 262,4 | 8,9 | 154,5 | **-604,4** | Không xác định (VCSH âm) |
+  | 2023 | 349,8 | -36,7 | 8,7 | -120,5 | **-724,9** | Không xác định (VCSH âm) |
+  | 2024 | 383,8 | -59,2 | 655,4 | 530,8 | **-199,5** | Không xác định (VCSH âm) |
+  | 2025 | 365,1 | 46,0 | 48,7 | 41,2 | **-158,3** | Không xác định (VCSH âm) |
+
+- **Lý do loại trừ cốt lõi:**
+  - **Âm vốn chủ sở hữu suốt 5 năm:** Lỗ lũy kế -251,3 tỷ VNĐ trên vốn điều lệ 88,0 tỷ VNĐ (31/12/2025); nợ phải trả/vốn CSH -469% (BCTN 2025). Nhất quán tiền lệ DDM, ATA, CPI (âm vốn CSH ➔ Bước 4). *(Hiệu đính chuyển từ File 5 sang Bước 4.)*
+  - **Thanh khoản ngắn hạn yếu:** Nợ ngắn hạn 611,3 tỷ VNĐ, hệ số thanh toán ngắn hạn 0,34 lần; lợi nhuận cốt lõi chỉ có trong chu kỳ cước cao 2021 – 2022. HĐQT thông qua bán tàu Inlaco Bright (10/2026).
+  - Định giá: Giá 9.000 VNĐ/cp, vốn hóa ~79 tỷ VNĐ; BVPS âm ~-17.990 VNĐ/cp.
+- **Ngày Phân Tích:** 01/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 4)

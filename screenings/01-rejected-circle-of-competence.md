@@ -3216,11 +3216,13 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 288. ING - Công ty cổ phần Đầu tư và Phát triển Xây dựng
-- **Mã cổ phiếu:** `ING` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Chưa phân loại
+- **Mã cổ phiếu:** `ING` (Đã **hủy đăng ký giao dịch trên UPCoM từ 24/11/2025**; trước đó bị duy trì diện hạn chế giao dịch do vốn CSH âm)
+- **Ngành nghề niêm yết:** Bất động sản / Chủ đầu tư Dự án Khu dân cư Investco Green City (Bình Chánh, TP.HCM)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Chưa phân loại), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **BĐS dân dụng ngoài VTNL:** Hoạt động duy nhất là phát triển Khu dân cư Investco Green City (mặt tiền Nguyễn Văn Linh); dự án chưa đủ điều kiện mở bán nên không phát sinh doanh thu từ năm 2022 (văn bản giải trình 04/08/2025/CV.INV ngày 14/08/2025).
+  - **Vốn CSH âm:** Lỗ lũy kế gần 471 tỷ VNĐ, vốn CSH âm hơn 211 tỷ VNĐ (30/06/2025) trên vốn điều lệ 208,1 tỷ VNĐ; lỗ 2023 – 2024 lần lượt -14,0 / -35,9 tỷ VNĐ; vay dài hạn 2.538,9 tỷ VNĐ (cuối 2024).
+  - Định giá: Giá tham chiếu cuối 10.500 VNĐ/cp; không còn giao dịch tập trung.
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 1; đã hủy đăng ký giao dịch)
 
 ---
 

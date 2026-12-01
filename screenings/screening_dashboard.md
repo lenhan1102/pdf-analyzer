@@ -11,17 +11,17 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 428
     "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 36
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 29
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 441
-    "🏆 Đạt Chuẩn File 5" : 707
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 442
+    "🏆 Đạt Chuẩn File 5" : 706
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,072 / 1,641** mã (**65.33%** — Đã rà soát chi tiết đến mã `IME`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,077 / 1,641** mã (**65.63%** — Đã rà soát chi tiết đến mã `ISH`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **428** mã (26.08%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **36** mã (2.19%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **29** mã (1.77%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **441** mã (26.87%)
-- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **707** mã (43.08%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **442** mã (26.93%)
+- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **706** mã (43.02%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
 ---
@@ -36,8 +36,8 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **428** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **36** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **29** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **441** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
-| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **707** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **442** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **706** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
 
@@ -1119,6 +1119,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1070 | **ILC** | Công ty Cổ phần Hợp tác Lao động với Nước ngoài | Cung ứng thuyền viên | ✅ Pass | ✅ Pass (LNST 2.1 / 9.6 / 4.0 tỷ) | ✅ Pass (Dịch vụ nhân lực hàng hải, P/B 0.67) | ✅ Pass (ROE 2021-2022 >50%, 2024 18.1%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1071 | **ILS** | Công ty Cổ phần Đầu tư Thương mại và Dịch vụ Quốc tế | Logistics / Cảng cạn ICD | ✅ Pass | ✅ Pass (LNST 3.1 / 14.1 / 15.6 tỷ) | ✅ Pass (Cảng cạn ICD Mỹ Đình) | ❌ Loại (ROE 2021-2025 -7.1% đến 5.1%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1072 | **IME** | Công ty Cổ phần Cơ khí và Xây lắp Công nghiệp | Chế tạo cơ khí xuất khẩu | ✅ Pass (Chế tạo thiết bị, không phải xây lắp) | ✅ Pass (LNST 7.0 / 7.3 / 6.5 tỷ) | ✅ Pass (Thiết bị áp lực chuẩn quốc tế, biên gộp 23.8%) | ✅ Pass (ROE 2022-2025 >= 10.8%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1073 | **IN4** | Công ty Cổ phần In số 4 | In vé số & sách giáo khoa | ✅ Pass | ✅ Pass (LNST 8.7 / 10.1 / 15.4 tỷ) | ✅ Pass (In ấn, tiền lệ INN, IBD) | ✅ Pass (ROE 5/5 năm >= 16%) | 🏆 **Lọt vào File 5** (diện cảnh báo) | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1074 | **ING** | Công ty cổ phần Đầu tư và Phát triển Xây dựng | BĐS / Khu dân cư Investco Green City | ❌ Loại (Chủ đầu tư dự án khu dân cư) | - | - | - | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1075 | **IRC** | Công ty Cổ phần Cao su Công nghiệp | Trồng & khai thác mủ cao su | ✅ Pass | ✅ Pass (LNST 6.4 / 13.2 / 18.1 tỷ) | ✅ Pass (Ngoại lệ P/B 0.56 — sát ngưỡng) | ❌ Loại (ROE 2021-2025 3.5% - 9.5%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1076 | **ISG** | Công ty cổ phần Vận tải biển và Hợp tác Quốc tế | Vận tải biển hàng rời | ✅ Pass | ✅ Pass (kỹ thuật: -120.5 / 530.8 / 41.2 tỷ) | ⚠️ Pass (kỹ thuật, P/B âm) | ❌ Loại (Vốn CSH âm suốt 5 năm) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1077 | **ISH** | Công ty cổ phần Thủy điện Srok Phu Miêng IDICO | Thủy điện 51 MW | ✅ Pass (Thủy điện) | ✅ Pass (LNST 93.1 / 76.2 / 84.2 tỷ) | ✅ Pass (Biên gộp ~55%) | ✅ Pass (ROE 5/5 năm >= 12.6%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 
