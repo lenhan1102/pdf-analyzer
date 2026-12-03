@@ -14039,3 +14039,75 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Tăng trưởng 2026 chững lại, thanh khoản cổ phiếu rất thấp:** 9T/2026 LNST 70,3 tỷ VNĐ, chỉ +2% so với cùng kỳ (69,1 tỷ VNĐ) dù doanh thu tăng; khối lượng khớp lệnh mỗi phiên rất nhỏ. Capex tăng lại (27,5 / 22,6 tỷ VNĐ năm 2024 – 2025). Cơ cấu cổ đông chi phối chưa xác minh trong đợt này.
 - **Hành động tiếp theo:** Xác minh cổ đông lớn và kế hoạch mở rộng kho bãi 2026 – 2027.
 - **Ngày tốt nghiệp phễu:** 2026-12-01
+
+---
+
+### 435. KAI - Công ty Cổ phần Chứng khoán KAFI
+- **Mã cổ phiếu:** `KAI` (Sàn UPCOM — đăng ký giao dịch từ 09/2026; 750 triệu cp, vốn điều lệ 7.500 tỷ VNĐ)
+- **Ngành nghề niêm yết:** Dịch vụ tài chính / Công ty chứng khoán (cho vay ký quỹ, tự doanh, môi giới, ngân hàng đầu tư, chứng quyền có bảo đảm)
+- **Hoạt động kinh doanh chính:** Thành lập 12/2006 với tên Chứng khoán Hoàng Gia (ROSE), đổi tên Globalmind Capital (GMC) năm 2019 và KAFI từ 08/2022. Báo chí (Nhà Đầu Tư 24/10/2024, Người Quan Sát 06/12/2023) cho biết nhóm cổ đông liên quan lãnh đạo Ngân hàng VIB và CTCP Uniben vào sở hữu từ 2021 – 2022. Vốn điều lệ tăng rất nhanh: 155 tỷ (2019) → 1.000 tỷ (08/2022) → 1.500 tỷ (08/2023) → 2.500 tỷ (04/2024) → 5.000 tỷ (12/2024) → 7.500 tỷ VNĐ (10/2025). Kiểm toán: EY Việt Nam.
+- **Luận điểm cốt lõi:**
+  - **Tăng trưởng quy mô mạnh:** Dư nợ ký quỹ từ 209 tỷ (2022) lên 10.720 tỷ (2025) và 12.336 tỷ VNĐ (30/09/2026); doanh thu hoạt động 957 tỷ (2024) → 2.842 tỷ VNĐ (2025).
+  - **Lợi nhuận tăng nhưng chưa theo kịp tốc độ tăng vốn:** LNST 203,5 tỷ (2024), 364,7 tỷ (2025), 9T/2026 431,4 tỷ VNĐ (+60% so với cùng kỳ). ROE 2024 – 2025 chỉ ~5,5% – 5,9%; công ty tự công bố ROE 2025 là 5,6% và đặt kế hoạch 9,4% cho 2026 (Bản CBTT đăng ký giao dịch, tr. 52).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC kiểm toán 2024 – 2025 và BCTC quý qua VNDirect Finfo; Bản CBTT đăng ký giao dịch tr. 35, 49, 51; số 2021 – 2023 từ báo chí):**
+
+  | Năm | Doanh thu hoạt động | LNST | Vốn CSH cuối kỳ | Vốn điều lệ | ROE (bình quân) |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | n/a | 20,1 (báo chí) | n/a | 155 | **~12% (ước, chưa xác minh)** |
+  | 2022 | 116 (báo chí) | 19,9 (báo chí) | ~1.000+ | 1.000 | ~3% (ước) |
+  | 2023 | 485 | n/a (9T: 68) | 1.634 | 1.500 | ~7% – 10% (ước, chưa xác minh) |
+  | 2024 | 957,3 | 203,5 | 5.271,8 | 5.000 | 5,9% |
+  | 2025 | 2.841,6 | 364,7 | 7.871,6 | 7.500 | 5,5% |
+  | 9T/2026 | 3.004,7 | 431,4 | 8.374,1 | 7.500 | ~6,5% (4 quý gần nhất) |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~14,2x** (LNST 4 quý Q4/2025 – Q3/2026: 526,9 tỷ VNĐ; EPS ~703 VNĐ/cp)
+  - **P/B:** **~0,90x** (Giá 10.000 VNĐ/cp ngày 03/12/2026 so với BVPS ~11.165 VNĐ/cp tại 30/09/2026); vốn hóa ~7.500 tỷ VNĐ.
+  - **Đòn bẩy:** Tổng tài sản 26.246 tỷ VNĐ, nợ phải trả ~68% tổng tài sản (30/06/2026); CFO 2025 âm -8.621 tỷ VNĐ do giải ngân cho vay ký quỹ và tự doanh (đặc thù ngành).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ tài chính chứng khoán, không thuộc nhóm BĐS/xây dựng/VLXD.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: Có lãi 2023 – 2025 (LNST 2024 – 2025: 203,5 / 364,7 tỷ VNĐ).
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Dịch vụ tài chính, không phải gia công đại trà.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ⚠️ Đạt **có điều kiện**: ROE 2024 – 2025 dưới 6%; chỉ năm 2021 (quy mô vốn ~155 tỷ VNĐ) ước đạt ~12% ≥ 10%. Năm 2023 ước 7% – 10%, sát ngưỡng.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Đạt Bước 4 chỉ nhờ năm 2021 ở quy mô vi mô, số liệu chưa xác minh:** VNDirect không có BCTC 2021 – 2023 của KAI. LNST 2021 (20,1 tỷ VNĐ) lấy từ báo chí; vốn CSH 2020 – 2021 chưa xác minh, ROE ~12% là ước tính trên vốn điều lệ 155 tỷ VNĐ. Từ khi tăng vốn gấp ~50 lần, ROE thực tế chỉ ~5,5% – 6,5%, thấp hơn ngưỡng 10%. Nếu áp dụng nghiêm theo doanh nghiệp hiện tại, KAI nên chuyển sang Bước 4 — cần anh/chị quyết định.
+  - > [!WARNING]
+    > **Tăng trưởng dựa vào đòn bẩy và tăng vốn liên tục:** Kế hoạch tăng vốn tiếp lên 8.787,5 tỷ VNĐ năm 2026 (chào bán 1.250 tỷ + ESOP 37,5 tỷ VNĐ) tiếp tục pha loãng. Tự doanh chiếm ~67% – 69% doanh thu hoạt động, lãi/lỗ FVTPL biến động lớn theo thị trường.
+- **Hành động tiếp theo:** Tìm BCTC kiểm toán 2021 – 2023 (Globalmind/KAFI) để xác minh ROE 2021 và 2023.
+- **Ngày tốt nghiệp phễu:** 2026-12-01
+
+---
+
+### 436. KCB - Công ty Cổ phần Khoáng sản và Luyện kim Cao Bằng
+- **Mã cổ phiếu:** `KCB` (Sàn UPCOM — 270/270 phiên có khớp lệnh, khối lượng nhỏ)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Khai thác – luyện thiếc (sản phẩm chính thiếc thỏi 99,75% Sn), tiền thân Mỏ Thiếc Tĩnh Túc (1955)
+- **Hoạt động kinh doanh chính:** Khai thác, tuyển và luyện quặng thiếc tại Cao Bằng; cổ phần hóa 2006, giao dịch UPCOM từ 12/2015. Văn bản giải trình BCTC 2025 ghi đơn vị chủ quản là Tổng Công ty Khoáng sản – TKV (VIMICO, mã KSV). Vốn điều lệ 80 tỷ VNĐ, 191 lao động.
+- **Luận điểm cốt lõi:**
+  - **Tài nguyên khoáng sản kim loại màu:** Thuộc ngoại lệ khoáng sản công nghiệp ở Bước 1; biên gộp 27% – 39% (2021 – 2025).
+  - **ROE ≥ 10% ở 2 năm (2021 – 2022):** 24,5% và 12,3%; 2023 – 2025 giảm còn 5,7% – 8,7% do giá thành tăng và chi phí quản lý tăng.
+  - **Giá thiếc hỗ trợ:** Giá bán bình quân thiếc thỏi 2025 đạt 886,4 triệu VNĐ/tấn, cao hơn 146,3 triệu VNĐ/tấn so với 2024 (Giải trình số 249/TCKT-KSLK ngày 27/03/2026).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; Giải trình LNST 2025):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 123,7 | 30,1% | 18,6 | 84,7 | **24,5%** | 30,8 |
+  | 2022 | 121,2 | 27,4% | 11,0 | 95,0 | **12,3%** | 11,8 |
+  | 2023 | 112,1 | 28,2% | 6,1 | 99,2 | 6,3% | 6,6 |
+  | 2024 | 122,6 | 38,5% | 5,6 | 98,2 | 5,7% | 17,6 |
+  | 2025 | 135,2 | 32,5% | 8,6 | 100,1 | 8,7% | -4,9 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~8,7x** (LNST 2025: 8,6 tỷ VNĐ; EPS ~1.074 VNĐ/cp — không có BCTC quý 2026 trên VNDirect)
+  - **P/B:** **~0,74x** (Giá 9.300 VNĐ/cp ngày 03/12/2026 so với BVPS ~12.520 VNĐ/cp cuối 2025); vốn hóa ~74 tỷ VNĐ.
+  - **Nợ vay:** Rất thấp (vay ngắn hạn 2,7 tỷ, dài hạn 4,0 tỷ VNĐ cuối 2025); tiền và đầu tư ngắn hạn ~43 tỷ VNĐ. Lỗ lũy kế -29,9 tỷ VNĐ (2019) đã được xóa từ 2022.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Khai thác – luyện khoáng sản kim loại (thiếc), thuộc ngoại lệ khoáng sản.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 6,1 / 5,6 / 8,6 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu mỏ và luyện ra kim loại thành phẩm (không phải gia công); P/B ~0,74.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2021 – 2022 đạt 24,5% / 12,3% từ hoạt động cốt lõi (lợi nhuận khác 2021 – 2022 không đáng kể).
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **ROE 3 năm gần nhất dưới 10%:** 6,3% / 5,7% / 8,7% (2023 – 2025); lợi nhuận phụ thuộc giá thiếc thế giới. CFO 2025 âm -4,9 tỷ VNĐ do phải thu tăng từ 24,6 lên 57,0 tỷ VNĐ. Không công bố BCTC quý trên VNDirect nên chưa có số 2026; ban điều hành thay đổi nhiều lần trong 2026.
+- **Hành động tiếp theo:** Theo dõi BCTC bán niên 2026, trữ lượng mỏ còn lại và tỷ lệ sở hữu của VIMICO.
+- **Ngày tốt nghiệp phễu:** 2026-12-01

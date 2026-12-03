@@ -4847,20 +4847,53 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 250. KCE - Công ty Cổ phần Bê tông Ly tâm Điện lực Khánh Hòa
-- **Mã cổ phiếu:** `KCE` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+- **Mã cổ phiếu:** `KCE` (Đã **hủy đăng ký giao dịch trên UPCoM từ 01/07/2025**; vốn điều lệ 15 tỷ VNĐ)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Ống cống, trụ điện và cọc cừ bê tông ly tâm (ống cống ~62% doanh thu; ống cống + trụ điện ~90%)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ⚠️ Giữ phân loại cũ. Cấu kiện bê tông ly tâm là VLXD; tiền lệ BTD xếp Bước 1, tiền lệ ACE qua Bước 1 nhờ lợi thế vùng. Kết quả không đổi vì KCE rớt Bước 4.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2022 – 2024 lần lượt 0,6 / 1,8 / 2,8 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ (P/B ~0,49 theo giá giao dịch cuối cùng 10.000 VNĐ/cp).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2020 | 51,3 | 19,3% | 2,6 | 30,1 | 8,8% |
+  | 2021 | 35,1 | 17,2% | 1,0 | 28,5 | 3,4% |
+  | 2022 | 49,3 | 16,3% | 0,6 | 28,1 | 2,0% |
+  | 2023 | 40,5 | 20,6% | 1,8 | 29,5 | 6,4% |
+  | 2024 | 47,6 | 27,0% | 2,8 | 30,3 | 9,3% |
+  | 2025 | n/a | — | n/a | — | — |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (8.5%, 3.5%, 6.2%, 9.2%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2020 – 2024 từ 2,0% đến 9,3%, không năm nào đạt 10%; quy mô rất nhỏ (doanh thu ~35 – 51 tỷ VNĐ/năm).
+  - Không có BCTC 2025 trên VNDirect; cổ phiếu đã hủy đăng ký giao dịch từ 01/07/2025 (thông báo của Sở GDCK ngày 09/06/2025), nên không còn được giao dịch tập trung.
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4; đã hủy đăng ký giao dịch)
 
 ---
 
 ### 251. KGM - Công ty Cổ phần Xuất nhập khẩu Kiên Giang
-- **Mã cổ phiếu:** `KGM` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nông nghiệp
+- **Mã cổ phiếu:** `KGM` (Sàn UPCOM — 261/270 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Nông nghiệp / Thu mua, xay xát và xuất khẩu gạo; chế biến cá cơm sấy; kinh doanh xăng dầu (công ty con của Tổng Công ty Lương thực Miền Nam — VSF)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Chế biến – xuất khẩu nông sản.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 12,5 / 5,2 / 14,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ⚠️ Sát ngưỡng. Gạo xuất khẩu và xăng dầu là hàng hóa đại trà (biên gộp 7% – 11%), P/B ~0,52 vừa trên 0,5; giữ đánh giá tại Bước 4 như hồ sơ cũ và tiền lệ VSF, FCS, FHN.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 4.625,4 | 6,8% | 13,8 | 270,8 | 5,0% | -332,1 |
+  | 2022 | 4.257,9 | 10,9% | 5,7 | 264,0 | 2,1% | 376,2 |
+  | 2023 | 7.267,9 | 9,4% | 12,5 | 271,1 | 4,7% | -81,6 |
+  | 2024 | 7.403,0 | 8,5% | 5,2 | 265,1 | 2,0% | -415,1 |
+  | 2025 | 5.231,5 | 10,7% | 14,5 | 274,5 | 5,4% | 568,9 |
+  | 9T/2026 | 3.629,4 | — | 12,5 | 274,1 | — | -783,6 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (8.5%, 5.1%, 4.6%, 2.0%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 chỉ 2,0% – 5,4%: chi phí bán hàng ăn gần hết lợi nhuận gộp (2025: 445,5 / 561,2 tỷ VNĐ), LNST chỉ ~0,1% – 0,3% doanh thu.
+  - Vốn lưu động dựa vào vay ngắn hạn lớn (1.078,6 tỷ VNĐ tại 30/09/2026, ~3,9 lần vốn CSH); CFO dao động mạnh theo mùa vụ gạo. 9T/2026 LNST 12,5 tỷ VNĐ (9T/2025: 14,3 tỷ VNĐ).
+  - Định giá: Giá 5.600 VNĐ/cp, vốn hóa ~142 tỷ VNĐ, P/B ~0,52x, P/E ~9,8x (2025).
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

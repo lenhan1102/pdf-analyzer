@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,082 / 1,641** mã (**65.94%** — Đã rà soát chi tiết đến mã `KAC`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,087 / 1,641** mã (**66.24%** — Đã rà soát chi tiết đến mã `KHD`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **37** mã (2.25%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **29** mã (1.77%)
@@ -1129,6 +1129,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1080 | **ITS** | Công ty cổ phần Đầu tư, Thương mại và Dịch vụ - Vinacomin | Chế biến & thương mại than | ✅ Pass | ✅ Pass (LNST 4.2 / 3.7 / 4.3 tỷ) | ✅ Pass (Ngoại lệ P/B 0.24 < 0.5) | ❌ Loại (ROE 2021-2025 1.3% - 4.3%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1081 | **JOS** | Công ty Cổ phần Chế biến Thủy sản Xuất khẩu Minh Hải | Chế biến thủy sản xuất khẩu | ✅ Pass | ❌ Loại (Lỗ 7 năm liên tiếp, vốn CSH âm -503.9 tỷ) | - | - | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 1082 | **KAC** | Công ty Cổ phần Đầu tư Địa ốc Khang An | BĐS nhà ở | ❌ Loại (BĐS dân dụng, đã hủy ĐKGD) | - | - | - | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1083 | **KAI** | Công ty Cổ phần Chứng khoán KAFI | Chứng khoán | ✅ Pass | ✅ Pass (LNST 2024-2025: 203.5 / 364.7 tỷ) | ✅ Pass (Dịch vụ tài chính) | ⚠️ Pass có điều kiện (ROE 2021 ước ~12%; 2024-2025 5.5-5.9%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1084 | **KCB** | Công ty Cổ phần Khoáng sản và Luyện kim Cao Bằng | Khai thác & luyện thiếc | ✅ Pass (Ngoại lệ khoáng sản) | ✅ Pass (LNST 6.1 / 5.6 / 8.6 tỷ) | ✅ Pass (Mỏ + luyện kim, P/B 0.74) | ✅ Pass (ROE 2021-2022 24.5% / 12.3%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1085 | **KCE** | Công ty Cổ phần Bê tông Ly tâm Điện lực Khánh Hòa | Bê tông ly tâm | ⚠️ Giữ phân loại cũ | ✅ Pass (LNST 0.6 / 1.8 / 2.8 tỷ) | ✅ Pass (P/B ~0.49) | ❌ Loại (ROE 2020-2024 2.0% - 9.3%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1086 | **KGM** | Công ty Cổ phần Xuất nhập khẩu Kiên Giang | Xuất khẩu gạo, xăng dầu | ✅ Pass | ✅ Pass (LNST 12.5 / 5.2 / 14.5 tỷ) | ⚠️ Sát ngưỡng (P/B 0.52) | ❌ Loại (ROE 2021-2025 2.0% - 5.4%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1087 | **KHD** | CTCP Khai thác, Chế biến khoáng sản Hải Dương | Khai thác đá xây dựng | ❌ Loại (Đá VLXD thông thường, mỏ công ty mẹ đã cạn) | - | - | - | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 
 ---
 

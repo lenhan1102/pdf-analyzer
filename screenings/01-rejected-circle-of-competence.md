@@ -3237,11 +3237,14 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 291. KHD - CTCP Khai thác, Chế biến khoáng sản Hải Dương
-- **Mã cổ phiếu:** `KHD` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `KHD` (Sàn UPCOM — chỉ 25/270 phiên có khớp lệnh; được đưa ra khỏi diện hạn chế giao dịch 04/2026)
+- **Ngành nghề niêm yết:** Vật liệu xây dựng / Khai thác, chế biến đá làm vật liệu xây dựng thông thường (tiền thân Mỏ đá vôi Thống Nhất Hải Hưng)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Đá xây dựng thông thường — VLXD đại trà:** Theo Báo cáo thường niên 2025 (tr. 2, 5), ngành nghề chính là khai thác, chế biến đá làm VLXD thông thường. Cùng tiền lệ NNC (Đá Núi Nhỏ) và HMR (Đá Hoàng Mai) xếp Bước 1.
+  - **Mỏ của công ty mẹ đã cạn:** Năm 2025 công ty mẹ phải dừng toàn bộ hoạt động sản xuất do các mỏ đã khai thác hết trữ lượng; 4/7 điểm mỏ có quyết định đóng cửa mỏ, đã trả lại 769.748,5 m² đất thuê. Lợi nhuận công ty mẹ 2025 (8,25 tỷ VNĐ) chủ yếu là cổ tức 9,04 tỷ VNĐ từ công ty con.
+  - **Lợi nhuận hợp nhất đến từ một mỏ đá của công ty con:** CTCP Đức Chung Thái Nguyên (sở hữu 99,99%, vốn 12,06 tỷ VNĐ) khai thác mỏ đá Hang Trại 2 (Thái Nguyên), trữ lượng ~5,1 triệu m³, thời hạn khai thác 30 năm. Doanh thu hợp nhất 2025: 47,9 tỷ VNĐ, LNST 14,4 tỷ VNĐ (ROE ~30%); 2022 – 2023 lỗ -2,4 / -3,4 tỷ VNĐ.
+  - Ghi chú: Hồ sơ cũ ghi nhầm lý do "BĐS dân dụng"; đã hiệu đính thành VLXD đại trà. Kết quả không đổi.
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
