@@ -11,17 +11,17 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 427
     "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 37
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 29
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 443
-    "🏆 Đạt Chuẩn File 5" : 705
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 444
+    "🏆 Đạt Chuẩn File 5" : 704
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,087 / 1,641** mã (**66.24%** — Đã rà soát chi tiết đến mã `KHD`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,092 / 1,641** mã (**66.54%** — Đã rà soát chi tiết đến mã `KSQ`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **37** mã (2.25%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **29** mã (1.77%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **443** mã (27.00%)
-- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **705** mã (42.96%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **444** mã (27.06%)
+- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **704** mã (42.90%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
 ---
@@ -36,8 +36,8 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **427** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **37** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **29** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **443** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
-| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **705** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **444** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **704** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
 
@@ -1134,6 +1134,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1085 | **KCE** | Công ty Cổ phần Bê tông Ly tâm Điện lực Khánh Hòa | Bê tông ly tâm | ⚠️ Giữ phân loại cũ | ✅ Pass (LNST 0.6 / 1.8 / 2.8 tỷ) | ✅ Pass (P/B ~0.49) | ❌ Loại (ROE 2020-2024 2.0% - 9.3%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1086 | **KGM** | Công ty Cổ phần Xuất nhập khẩu Kiên Giang | Xuất khẩu gạo, xăng dầu | ✅ Pass | ✅ Pass (LNST 12.5 / 5.2 / 14.5 tỷ) | ⚠️ Sát ngưỡng (P/B 0.52) | ❌ Loại (ROE 2021-2025 2.0% - 5.4%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1087 | **KHD** | CTCP Khai thác, Chế biến khoáng sản Hải Dương | Khai thác đá xây dựng | ❌ Loại (Đá VLXD thông thường, mỏ công ty mẹ đã cạn) | - | - | - | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1088 | **KHW** | Công ty Cổ phần Cấp thoát nước Khánh Hòa | Cấp thoát nước | ✅ Pass | ✅ Pass (LNST 61.5 / 87.2 / 88.8 tỷ) | ✅ Pass (Tiện ích độc quyền vùng) | ✅ Pass (ROE 5/5 năm >= 10%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1089 | **KHX** | Công ty Cổ phần Phát hành sách Khánh Hòa | Bán lẻ sách | ✅ Pass | ✅ Pass (LNST 3.94 / 3.92 / 4.2 tỷ) | ✅ Pass (Biên gộp ~30%) | ❌ Loại (ROE 2022-2025 ~6-7.6%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1090 | **KIP** | Công ty Cổ phần K.I.P Việt Nam | Thiết bị điện | ✅ Pass | ✅ Pass (LNST 6.5 / 10.8 / 15.5 tỷ) | ✅ Pass (P/B 0.41) | ❌ Loại (ROE 2021-2025 3.5% - 8.3%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1091 | **KLF** | Công ty Cổ phần Đầu tư Thương mại và Xuất nhập khẩu CFS | Thương mại | ✅ Pass | ⚠️ Thiếu BCTC 2023-2025 | ✅ Pass (P/B 0.08) | ❌ Loại (ROE 2020-2022 dưới 0.5%; đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1092 | **KSQ** | Công ty cổ phần CNC Capital Việt Nam | Buôn bán khoáng sản | ✅ Pass | ✅ Pass (LNST 7.9 / -4.4 / 5.9 tỷ) | ✅ Pass (Ngoại lệ P/B 0.07) | ❌ Loại (ROE 2021-2025 -20.9% - 3.0%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 
 ---
 

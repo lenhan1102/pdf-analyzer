@@ -4898,29 +4898,76 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 252. KIP - Công ty Cổ phần K.I.P Việt Nam
-- **Mã cổ phiếu:** `KIP` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
+- **Mã cổ phiếu:** `KIP` (Sàn UPCOM — chỉ 53/271 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Công nghiệp / Chế tạo khí cụ điện, thiết bị đóng cắt (tiền thân Công ty Khí cụ điện 1, thành lập 1967)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Sản xuất thiết bị điện.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 6,5 / 10,8 / 15,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Sản phẩm kỹ thuật có thương hiệu; P/B ~0,41.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 319,3 | 14,5% | 8,6 | 185,8 | 4,7% | -13,0 |
+  | 2022 | 354,3 | 15,9% | 12,5 | 189,9 | 6,7% | -19,0 |
+  | 2023 | 387,1 | 13,2% | 6,5 | 183,8 | 3,5% | 41,4 |
+  | 2024 | 374,5 | 15,2% | 10,8 | 184,7 | 5,9% | 26,8 |
+  | 2025 | 424,6 | 17,2% | 15,5 | 188,4 | 8,3% | 20,0 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (1.0%, 4.6%, 3.5%, 5.8%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ 3,5% đến 8,3%, chưa năm nào đạt 10% dù đang cải thiện (2025 cao nhất).
+  - Hàng tồn kho lớn (157,1 tỷ VNĐ, ~37% doanh thu 2025) kéo dài chu kỳ tiền mặt; biên gộp 13% – 17%.
+  - Định giá: Giá 7.800 VNĐ/cp, vốn hóa ~76 tỷ VNĐ, P/B ~0,41x, P/E ~4,9x (2025). Không có BCTC quý trên VNDirect.
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 253. KLF - Công ty Cổ phần Đầu tư Thương mại và Xuất nhập khẩu CFS
-- **Mã cổ phiếu:** `KLF` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `KLF` (Đã **hủy đăng ký giao dịch trên UPCoM từ 31/12/2025** theo Quyết định 1482/QĐ-SGDHN ngày 24/12/2025, do hủy tư cách công ty đại chúng theo công văn 8942/UBCK-GSĐC; trước đó bị hạn chế giao dịch từ 05/2024)
+- **Ngành nghề niêm yết:** Thương mại / Kinh doanh thương mại, xuất nhập khẩu hàng hóa (tiền thân CTCP Dịch vụ Thương mại và Đầu tư Tân Mỹ Đình, 2009)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Thương mại hàng hóa.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ⚠️ Không đủ dữ liệu: VNDirect chỉ có BCTC đến 2022 (lỗ -89,9 tỷ VNĐ); không có BCTC 2023 – 2025.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Thương mại đại trà biên gộp 1% – 3%; qua theo ngoại lệ P/B ~0,08.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4** (giữ phân loại cũ).
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | Phải thu |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2020 | 1.349,9 | 2,8% | 2,6 | 1.729,7 | 0,2% | 1.218,2 |
+  | 2021 | 1.426,7 | 1,0% | 6,7 | 1.736,4 | 0,4% | 642,3 |
+  | 2022 | 457,8 | 2,8% | -89,9 | 1.646,5 | -5,3% | 1.750,5 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.1%, 0.4%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2020 – 2022 chỉ -5,3% đến 0,4%; vốn điều lệ 1.653,5 tỷ VNĐ nhưng gần như không sinh lời.
+  - Phải thu chiếm ~76% tổng tài sản (1.750,5 / 2.302,3 tỷ VNĐ cuối 2022); năm 2022 trích chi phí quản lý 115,4 tỷ VNĐ (khả năng là dự phòng nợ khó đòi).
+  - Không công bố BCTC từ 2023; HĐQT, BKS, Tổng Giám đốc lần lượt từ nhiệm trong 2024 – 2025; cổ phiếu đã hủy đăng ký giao dịch.
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4; đã hủy đăng ký giao dịch)
 
 ---
 
 ### 254. KSQ - Công ty cổ phần CNC Capital Việt Nam
-- **Mã cổ phiếu:** `KSQ` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+- **Mã cổ phiếu:** `KSQ` (Sàn UPCOM từ 09/06/2025; **bị hạn chế giao dịch từ 07/04/2026** theo Quyết định 292/QĐ-SGDHN do kiểm toán từ chối đưa ra ý kiến với BCTC 2025)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Mua – chế biến – buôn bán khoáng sản (tiền thân Công ty TNHH Khoáng sản Quang Anh, 2006); 12 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Thương mại khoáng sản.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 7,9 / -4,4 / 5,9 tỷ VNĐ (không lỗ cả 3 năm).
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ. Buôn bán khoáng sản biên gộp ~1%, nhưng P/B ~0,07.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | Phải thu |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 34,8 | 3,8 | 322,2 | 1,2% | 362,5 |
+  | 2022 | 50,8 | -60,9 | 261,3 | -20,9% | 323,2 |
+  | 2023 | 3,3 | 7,9 | 269,2 | 3,0% | 14,9 |
+  | 2024 | 7,5 | -4,4 | 264,8 | -1,7% | 9,7 |
+  | 2025 | 3,1 | 5,9 | 270,7 | 2,2% | 270,1 |
+  | 9T/2026 | 9,8 | 0,0 | 270,7 | — | — |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (2.1%, 1.2%, 3.0%, -1.7%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ -20,9% đến 3,0%; doanh thu chỉ vài tỷ VNĐ/năm, lợi nhuận các năm có lãi chủ yếu từ doanh thu tài chính.
+  - Phải thu chiếm ~99% tổng tài sản (270,1 / 272,6 tỷ VNĐ cuối 2025); kiểm toán từ chối cho ý kiến BCTC 2025.
+  - Định giá: Giá 600 VNĐ/cp, vốn hóa ~18 tỷ VNĐ, P/B ~0,07x.
+- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
@@ -6697,3 +6744,29 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - **Rủi ro quản trị:** Cổ phiếu bị đình chỉ rồi hạn chế giao dịch kéo dài; không thể giao dịch tập trung.
   - Định giá: Giá tham chiếu 2.300 VNĐ/cp, vốn hóa ~2.159 tỷ VNĐ, P/B ~0,21x (BVPS ~11.140 VNĐ/cp cuối 2025).
 - **Ngày Phân Tích:** 01/12/2026 (Hiệu đính chuyển từ Bước 1 sang Bước 4)
+
+---
+
+### 423. KHX - Công ty Cổ phần Phát hành sách Khánh Hòa
+- **Mã cổ phiếu:** `KHX` (Sàn UPCOM — giao dịch từ 15/01/2026; chỉ 53/220 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Bán lẻ / Sách, văn phòng phẩm, đồ chơi (tên viết tắt FAHASA KHANH HOA), 14 trung tâm sách tại Khánh Hòa
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Bán lẻ sách – văn phòng phẩm.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 3,94 / 3,92 / 4,2 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Chuỗi bán lẻ có thương hiệu địa phương, biên gộp ~30%.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2022 | n/a | — | ~3,2 | ~51,0 (ước) | ~6% (ước) |
+  | 2023 | 136,3 | — | 3,94 | 52,2 | ~7,6% (ước) |
+  | 2024 | 139,9 | — | 3,92 | 55,0 | 7,3% |
+  | 2025 | 161,9 | 29,6% | 4,2 | 55,2 | 7,6% |
+
+- **Lý do loại trừ tại Bước 4:**
+  - ROE 2023 – 2025 chỉ ~7,3% – 7,6%; LNST 2022 ~3,2 tỷ VNĐ (suy từ mức tăng 22,88% năm 2023) cũng cho ROE ~6%. VNDirect chỉ có BCTC 2025; số 2023 – 2024 lấy từ Bản công bố thông tin đăng ký giao dịch (tr. 47, 59).
+  - Năm 2021 không có số liệu, nhưng là năm giãn cách COVID, LNST khó vượt ~5 tỷ VNĐ cần để đạt ROE 10%.
+  - Biên ròng chỉ ~2,6% – 2,9%; chi trả cổ tức ~95% lợi nhuận nên vốn CSH gần như không tăng. Vay ngắn hạn 38,1 tỷ VNĐ (cuối 2025) ~0,7 lần vốn CSH.
+  - 5 cổ đông lớn nắm 88,47% (28/10/2025), free-float rất thấp.
+  - Định giá: Giá 11.700 VNĐ/cp, vốn hóa ~59 tỷ VNĐ, P/B ~1,06x, P/E ~13,9x (2025).
+- **Ngày Phân Tích:** 01/12/2026 (Hiệu đính phân loại lại từ File 5)

@@ -14111,3 +14111,39 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **ROE 3 năm gần nhất dưới 10%:** 6,3% / 5,7% / 8,7% (2023 – 2025); lợi nhuận phụ thuộc giá thiếc thế giới. CFO 2025 âm -4,9 tỷ VNĐ do phải thu tăng từ 24,6 lên 57,0 tỷ VNĐ. Không công bố BCTC quý trên VNDirect nên chưa có số 2026; ban điều hành thay đổi nhiều lần trong 2026.
 - **Hành động tiếp theo:** Theo dõi BCTC bán niên 2026, trữ lượng mỏ còn lại và tỷ lệ sở hữu của VIMICO.
 - **Ngày tốt nghiệp phễu:** 2026-12-01
+
+---
+
+### 437. KHW - Công ty Cổ phần Cấp thoát nước Khánh Hòa
+- **Mã cổ phiếu:** `KHW` (Sàn UPCOM — chỉ 109/271 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Tiện ích / Khai thác, xử lý và cung cấp nước sạch; thoát nước và xử lý nước thải tại Khánh Hòa
+- **Hoạt động kinh doanh chính:** Tiền thân là Công ty Cấp thoát nước Phú Khánh (1979), cổ phần hóa 2013, giao dịch UPCOM từ 02/2017. Vận hành Nhà máy nước Võ Cạnh và Xuân Phong, tổng công suất 113.000 m³/ngày đêm; 331 lao động. Q3/2026 tăng vốn điều lệ từ 286 lên 357,5 tỷ VNĐ, vốn CSH không đổi (phát hành từ nguồn vốn chủ sở hữu).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5/5 năm và đi lên:** 10,8% / 11,8% / 18,1% / 23,3% / 21,6% (2021 – 2025).
+  - **Độc quyền tự nhiên vùng phục vụ:** Doanh thu tăng đều từ 309,7 (2021) lên 456,3 tỷ VNĐ (2025); biên gộp cải thiện từ 15,5% lên 24,3%.
+  - **Dòng tiền tốt:** CFO 99,5 – 151,0 tỷ VNĐ/năm, đủ trả capex 69 – 142 tỷ VNĐ/năm và cổ tức tiền mặt 28 – 49 tỷ VNĐ/năm.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 309,7 | 15,5% | 35,1 | 323,7 | **10,8%** | 99,5 |
+  | 2022 | 335,0 | 16,3% | 38,6 | 328,3 | **11,8%** | 103,2 |
+  | 2023 | 386,0 | 20,7% | 61,5 | 352,6 | **18,1%** | 121,7 |
+  | 2024 | 436,0 | 24,9% | 87,2 | 396,8 | **23,3%** | 151,0 |
+  | 2025 | 456,3 | 24,3% | 88,8 | 424,6 | **21,6%** | 144,8 |
+  | 9T/2026 | 355,8 | — | 65,7 | 424,0 | — | 60,6 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~10,5x** (LNST 4 quý Q4/2025 – Q3/2026: 90,1 tỷ VNĐ; EPS ~2.520 VNĐ/cp trên 35,75 triệu cp)
+  - **P/B:** **~2,23x** (Giá 26.500 VNĐ/cp ngày 30/11/2026 so với BVPS ~11.860 VNĐ/cp tại 30/09/2026); vốn hóa ~947 tỷ VNĐ.
+  - **Nợ vay:** Vay ngắn hạn 14,3 tỷ, dài hạn 95,2 tỷ VNĐ (30/09/2026), ~0,26 lần vốn CSH.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Tiện ích cấp nước, không thuộc BĐS/xây dựng.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 61,5 / 87,2 / 88,8 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Hạ tầng cấp nước độc quyền vùng (tiền lệ các doanh nghiệp cấp nước khác).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5/5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!NOTE]
+    > **Tăng trưởng 2026 chững lại, thanh khoản cực thấp:** 9T/2026 LNST 65,7 tỷ VNĐ, chỉ +2% so với cùng kỳ (64,3 tỷ VNĐ). Giá nước do UBND tỉnh phê duyệt nên biên lợi nhuận phụ thuộc lộ trình điều chỉnh giá. Cổ phiếu khớp lệnh vài trăm cp mỗi phiên; cơ cấu cổ đông nhà nước chưa xác minh trong đợt này.
+- **Hành động tiếp theo:** Xác minh tỷ lệ sở hữu nhà nước, kế hoạch đầu tư nâng công suất và lộ trình giá nước 2027.
+- **Ngày tốt nghiệp phễu:** 2026-12-01
