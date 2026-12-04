@@ -178,11 +178,26 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
 ---
 
 ### 16. KTL - CTCP Kim khí Thăng Long
-- **Mã cổ phiếu:** `KTL` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
+- **Mã cổ phiếu:** `KTL` (Sàn UPCOM — 88/271 phiên có khớp lệnh; **duy trì diện cảnh báo** theo Quyết định 370/QĐ-SGDHN ngày 06/04/2026 do BCTC năm bị kiểm toán ngoại trừ từ 3 năm liên tiếp trở lên)
+- **Ngành nghề niêm yết:** Công nghiệp / Dập, gia công chi tiết kim loại tấm cho xe máy và đồ gia dụng; 4 nhà máy, ~1.000 – 1.100 lao động. UBND TP Hà Nội sở hữu 66,04%, CTCP Chứng khoán Sài Gòn Hà Nội 14,42%.
 - **Lý do loại trừ tại Bước 3:**
-  - Doanh nghiệp thương mại gia công trung gian đáy chuỗi giá trị biên mỏng, P/B (0.97) >= 0.5.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Gia công linh kiện theo đơn hàng, đáy chuỗi giá trị:** Theo văn bản giải trình số 02 và 04/KKTL-2026, công ty cung cấp chi tiết xe máy cho 2 khách hàng lớn là Honda Việt Nam và Goshi Thăng Long (doanh thu trên 50 tỷ VNĐ/tháng), giao hàng theo khung giờ và chịu phạt dừng chuyền nếu chậm. Hàng xuất khẩu làm cho IKEA (châu Âu) và Olympia (Mỹ), trên 20 tỷ VNĐ/tháng. Không có thương hiệu sản phẩm riêng hay quyền định giá.
+  - **Biên mỏng, lợi nhuận cốt lõi thấp:** Biên gộp 9,4% – 10,5% (2021 – 2025). Năm 2025, lợi nhuận gộp 97,7 tỷ VNĐ chỉ còn ~17 tỷ VNĐ sau chi phí bán hàng và quản lý. Phần lớn LNST đến từ doanh thu tài chính 44 – 60 tỷ VNĐ/năm, ghi nhận chủ yếu vào quý 2 (56,1 tỷ Q2/2025; 48,3 tỷ Q2/2026), nhiều khả năng là cổ tức từ khoản đầu tư góp vốn 131,3 tỷ VNĐ. Ngoài ra có bất động sản đầu tư cho thuê 158,2 tỷ VNĐ.
+
+  | Năm | Doanh thu thuần | Biên gộp | DT tài chính | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 948,9 | 10,5% | 50,7 | 22,6 | 360,9 | 6,1% | -55,2 |
+  | 2022 | 1.101,0 | 9,8% | 44,1 | 29,9 | 376,2 | 8,1% | -0,9 |
+  | 2023 | 862,0 | 9,9% | 51,6 | 55,3 | 410,6 | 14,1% | 32,0 |
+  | 2024 | 963,5 | 9,4% | 51,3 | 39,9 | 425,4 | 9,6% | 86,2 |
+  | 2025 | 952,8 | 10,3% | 59,8 | 61,5 | 440,9 | 14,2% | 85,5 |
+  | 9T/2026 | 861,7 | — | 48,4 | 63,1 | 463,8 | — | 12,5 |
+
+  - **P/B ≥ 0,5:** Giá 22.400 VNĐ/cp so với BVPS ~24.160 VNĐ/cp (30/09/2026), P/B ~0,93x; P/E ~6,6x (TTM). Không thuộc ngoại lệ P/B < 0,5.
+  - > [!WARNING]
+    > **Kiểm toán ngoại trừ nhiều năm liền:** Kiểm toán viên không thu thập đủ bằng chứng về tính hiện hữu và giá trị của chi phí sản xuất kinh doanh dở dang, nên không xác định được có cần điều chỉnh số dư dở dang và dự phòng giảm giá hàng tồn kho tại 01/01/2025 và 31/12/2025 hay không.
+  - Ghi chú: Nếu coi KTL là nhà cung ứng linh kiện có năng lực kỹ thuật (qua Bước 3), ROE 2023 (14,1%, có thu nhập khác 32,2 tỷ VNĐ) và 2025 (14,2%) sẽ qua Bước 4. Tôi giữ Bước 3 vì lợi nhuận sản xuất cốt lõi rất mỏng và BCTC bị ngoại trừ.
+- **Ngày Phân Tích:** 04/12/2026 (Thẩm định lại, giữ Bước 3)
 
 ### ❌ HMC - Công ty Cổ phần Kim khí Thành phố Hồ Chí Minh - Vnsteel
 - **Mã cổ phiếu:** `HMC` (Sàn HOSE)

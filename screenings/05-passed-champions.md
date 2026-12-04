@@ -14075,7 +14075,7 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - > [!WARNING]
     > **Tăng trưởng dựa vào đòn bẩy và tăng vốn liên tục:** Kế hoạch tăng vốn tiếp lên 8.787,5 tỷ VNĐ năm 2026 (chào bán 1.250 tỷ + ESOP 37,5 tỷ VNĐ) tiếp tục pha loãng. Tự doanh chiếm ~67% – 69% doanh thu hoạt động, lãi/lỗ FVTPL biến động lớn theo thị trường.
 - **Hành động tiếp theo:** Tìm BCTC kiểm toán 2021 – 2023 (Globalmind/KAFI) để xác minh ROE 2021 và 2023.
-- **Ngày tốt nghiệp phễu:** 2026-12-01
+- **Ngày tốt nghiệp phễu:** 2026-12-03
 
 ---
 
@@ -14110,7 +14110,7 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - > [!WARNING]
     > **ROE 3 năm gần nhất dưới 10%:** 6,3% / 5,7% / 8,7% (2023 – 2025); lợi nhuận phụ thuộc giá thiếc thế giới. CFO 2025 âm -4,9 tỷ VNĐ do phải thu tăng từ 24,6 lên 57,0 tỷ VNĐ. Không công bố BCTC quý trên VNDirect nên chưa có số 2026; ban điều hành thay đổi nhiều lần trong 2026.
 - **Hành động tiếp theo:** Theo dõi BCTC bán niên 2026, trữ lượng mỏ còn lại và tỷ lệ sở hữu của VIMICO.
-- **Ngày tốt nghiệp phễu:** 2026-12-01
+- **Ngày tốt nghiệp phễu:** 2026-12-03
 
 ---
 
@@ -14146,4 +14146,4 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - > [!NOTE]
     > **Tăng trưởng 2026 chững lại, thanh khoản cực thấp:** 9T/2026 LNST 65,7 tỷ VNĐ, chỉ +2% so với cùng kỳ (64,3 tỷ VNĐ). Giá nước do UBND tỉnh phê duyệt nên biên lợi nhuận phụ thuộc lộ trình điều chỉnh giá. Cổ phiếu khớp lệnh vài trăm cp mỗi phiên; cơ cấu cổ đông nhà nước chưa xác minh trong đợt này.
 - **Hành động tiếp theo:** Xác minh tỷ lệ sở hữu nhà nước, kế hoạch đầu tư nâng công suất và lộ trình giá nước 2027.
-- **Ngày tốt nghiệp phễu:** 2026-12-01
+- **Ngày tốt nghiệp phễu:** 2026-12-04

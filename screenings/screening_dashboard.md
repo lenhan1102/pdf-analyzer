@@ -9,18 +9,18 @@ Tài liệu này theo dõi toàn bộ trạng thái của các mã cổ phiếu 
 ```mermaid
 pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị Trường)
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 427
-    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 37
+    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 38
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 29
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 444
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 443
     "🏆 Đạt Chuẩn File 5" : 704
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,092 / 1,641** mã (**66.54%** — Đã rà soát chi tiết đến mã `KSQ`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,097 / 1,641** mã (**66.85%** — Đã rà soát chi tiết đến mã `L35`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
-- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **37** mã (2.25%)
+- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **38** mã (2.32%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **29** mã (1.77%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **444** mã (27.06%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **443** mã (27.00%)
 - **Số mã đạt chuẩn lọt vào File 5 (Champions):** **704** mã (42.90%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
@@ -34,9 +34,9 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | :---: | :--- | :--- | :--- | :--- |
 | ⚡ | [00-quick-summary-all.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/00-quick-summary-all.md) | **Bảng Tổng Hợp Siêu Tốc Toàn Bộ Cổ Phiếu** (Cheat-sheet tra cứu) | **1,641** mã | Xem chi tiết từng mã |
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **427** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
-| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **37** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **38** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **29** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **444** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **443** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **704** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
@@ -1139,6 +1139,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1090 | **KIP** | Công ty Cổ phần K.I.P Việt Nam | Thiết bị điện | ✅ Pass | ✅ Pass (LNST 6.5 / 10.8 / 15.5 tỷ) | ✅ Pass (P/B 0.41) | ❌ Loại (ROE 2021-2025 3.5% - 8.3%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1091 | **KLF** | Công ty Cổ phần Đầu tư Thương mại và Xuất nhập khẩu CFS | Thương mại | ✅ Pass | ⚠️ Thiếu BCTC 2023-2025 | ✅ Pass (P/B 0.08) | ❌ Loại (ROE 2020-2022 dưới 0.5%; đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1092 | **KSQ** | Công ty cổ phần CNC Capital Việt Nam | Buôn bán khoáng sản | ✅ Pass | ✅ Pass (LNST 7.9 / -4.4 / 5.9 tỷ) | ✅ Pass (Ngoại lệ P/B 0.07) | ❌ Loại (ROE 2021-2025 -20.9% - 3.0%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1093 | **KTC** | Công ty Cổ phần Thương mại Kiên Giang | Xuất khẩu gạo, xăng dầu | ✅ Pass | ✅ Pass (LNST 25.5 / 25.5 / 36.0 tỷ) | ✅ Giữ đến B4 (tiền lệ DN xuất khẩu gạo) | ❌ Loại (ROE 2021-2025 4.3% - 8.6%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1094 | **KTL** | CTCP Kim khí Thăng Long | Gia công chi tiết kim loại | ✅ Pass | ✅ Pass (LNST 55.3 / 39.9 / 61.5 tỷ) | ❌ Loại (Gia công linh kiện, P/B 0.93 >= 0.5) | — | Dừng ở Bước 3 | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
+| 1095 | **KVC** | CTCP Sản xuất Xuất nhập khẩu Inox Kim Vĩ | Sản xuất inox | ✅ Pass | ❌ Loại (LNST -14.0 / -1.0 / -28.5 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 1096 | **L12** | Công ty cổ phần Licogi 12 | Xây lắp, nền móng | ❌ Loại (Nhà thầu xây lắp, VLXD đại trà) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1097 | **L35** | Công ty Cổ phần Cơ khí Lắp máy Lilama | Lắp máy công trình | ❌ Loại (Nhà thầu lắp máy, tiền lệ L10) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 
 ---
 

@@ -4867,7 +4867,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 - **Lý do loại trừ tại Bước 4:**
   - ROE 2020 – 2024 từ 2,0% đến 9,3%, không năm nào đạt 10%; quy mô rất nhỏ (doanh thu ~35 – 51 tỷ VNĐ/năm).
   - Không có BCTC 2025 trên VNDirect; cổ phiếu đã hủy đăng ký giao dịch từ 01/07/2025 (thông báo của Sở GDCK ngày 09/06/2025), nên không còn được giao dịch tập trung.
-- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4; đã hủy đăng ký giao dịch)
+- **Ngày Phân Tích:** 03/12/2026 (Thẩm định lại, giữ Bước 4; đã hủy đăng ký giao dịch)
 
 ---
 
@@ -4893,7 +4893,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - ROE 2021 – 2025 chỉ 2,0% – 5,4%: chi phí bán hàng ăn gần hết lợi nhuận gộp (2025: 445,5 / 561,2 tỷ VNĐ), LNST chỉ ~0,1% – 0,3% doanh thu.
   - Vốn lưu động dựa vào vay ngắn hạn lớn (1.078,6 tỷ VNĐ tại 30/09/2026, ~3,9 lần vốn CSH); CFO dao động mạnh theo mùa vụ gạo. 9T/2026 LNST 12,5 tỷ VNĐ (9T/2025: 14,3 tỷ VNĐ).
   - Định giá: Giá 5.600 VNĐ/cp, vốn hóa ~142 tỷ VNĐ, P/B ~0,52x, P/E ~9,8x (2025).
-- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4)
+- **Ngày Phân Tích:** 03/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
@@ -4918,7 +4918,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - ROE 2021 – 2025 từ 3,5% đến 8,3%, chưa năm nào đạt 10% dù đang cải thiện (2025 cao nhất).
   - Hàng tồn kho lớn (157,1 tỷ VNĐ, ~37% doanh thu 2025) kéo dài chu kỳ tiền mặt; biên gộp 13% – 17%.
   - Định giá: Giá 7.800 VNĐ/cp, vốn hóa ~76 tỷ VNĐ, P/B ~0,41x, P/E ~4,9x (2025). Không có BCTC quý trên VNDirect.
-- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4)
+- **Ngày Phân Tích:** 04/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
@@ -4941,7 +4941,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - ROE 2020 – 2022 chỉ -5,3% đến 0,4%; vốn điều lệ 1.653,5 tỷ VNĐ nhưng gần như không sinh lời.
   - Phải thu chiếm ~76% tổng tài sản (1.750,5 / 2.302,3 tỷ VNĐ cuối 2022); năm 2022 trích chi phí quản lý 115,4 tỷ VNĐ (khả năng là dự phòng nợ khó đòi).
   - Không công bố BCTC từ 2023; HĐQT, BKS, Tổng Giám đốc lần lượt từ nhiệm trong 2024 – 2025; cổ phiếu đã hủy đăng ký giao dịch.
-- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4; đã hủy đăng ký giao dịch)
+- **Ngày Phân Tích:** 04/12/2026 (Thẩm định lại, giữ Bước 4; đã hủy đăng ký giao dịch)
 
 ---
 
@@ -4967,25 +4967,34 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - ROE 2021 – 2025 từ -20,9% đến 3,0%; doanh thu chỉ vài tỷ VNĐ/năm, lợi nhuận các năm có lãi chủ yếu từ doanh thu tài chính.
   - Phải thu chiếm ~99% tổng tài sản (270,1 / 272,6 tỷ VNĐ cuối 2025); kiểm toán từ chối cho ý kiến BCTC 2025.
   - Định giá: Giá 600 VNĐ/cp, vốn hóa ~18 tỷ VNĐ, P/B ~0,07x.
-- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 4)
+- **Ngày Phân Tích:** 04/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 255. KTC - Công ty Cổ phần Thương mại Kiên Giang
-- **Mã cổ phiếu:** `KTC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Năng lượng
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (9.5%, 6.3%, 6.2%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `KTC` (Sàn UPCOM — chỉ 27/271 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Thương mại / Xuất khẩu gạo (2 nhà máy chế biến tại Giồng Riềng, Tân Hiệp), bán lẻ xăng dầu (36 cửa hàng, 4 kho) và thực phẩm đóng hộp (100.000 lon/ngày); 673 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Thương mại lương thực, xăng dầu.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 25,5 / 25,5 / 36,0 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Thương mại gạo – xăng dầu biên gộp ~4%, P/B ~1,32; giữ đến Bước 4 theo tiền lệ các doanh nghiệp xuất khẩu gạo (VSF, FCS, FHN).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
 
----
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 5.675,0 | 4,5% | 20,8 | 404,6 | 5,1% | -28,8 |
+  | 2022 | 6.853,1 | 3,8% | 17,4 | 405,2 | 4,3% | 151,5 |
+  | 2023 | 6.083,4 | 3,8% | 25,5 | 405,5 | 6,3% | -116,1 |
+  | 2024 | 5.498,1 | 3,8% | 25,5 | 410,0 | 6,3% | -24,1 |
+  | 2025 | 5.998,7 | 4,1% | 36,0 | 425,6 | 8,6% | -104,3 |
+  | 9T/2026 | 5.952,0 | — | 50,3 | 454,3 | — | 99,5 |
 
-### 256. KVC - CTCP Sản xuất Xuất nhập khẩu Inox Kim Vĩ
-- **Mã cổ phiếu:** `KVC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-7.8%, -6.8%, -3.0%, -0.2%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ 4,3% đến 8,6%, chưa năm nào đạt 10%. (Hồ sơ cũ ghi ROE 2020 9,5%, nằm ngoài khung 5 năm.)
+  - Biên ròng chỉ ~0,3% – 0,6% doanh thu; CFO âm 4/5 năm (2021, 2023 – 2025) do tồn kho tăng từ 536 lên 633 tỷ VNĐ và phải thu tăng gần gấp đôi năm 2025 (170,0 lên 302,9 tỷ VNĐ). Vay ngắn hạn 740,9 tỷ VNĐ (30/09/2026), ~1,6 lần vốn CSH.
+  - 9T/2026 LNST 50,3 tỷ VNĐ (+50% so với 9T/2025); ROE 4 quý gần nhất ~12%, nhưng nằm ngoài khung 2021 – 2025.
+  - Định giá: Giá 16.400 VNĐ/cp, vốn hóa ~598 tỷ VNĐ, P/B ~1,32x, P/E ~11,4x (TTM).
+- **Ngày Phân Tích:** 04/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
@@ -6769,4 +6778,4 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - Biên ròng chỉ ~2,6% – 2,9%; chi trả cổ tức ~95% lợi nhuận nên vốn CSH gần như không tăng. Vay ngắn hạn 38,1 tỷ VNĐ (cuối 2025) ~0,7 lần vốn CSH.
   - 5 cổ đông lớn nắm 88,47% (28/10/2025), free-float rất thấp.
   - Định giá: Giá 11.700 VNĐ/cp, vốn hóa ~59 tỷ VNĐ, P/B ~1,06x, P/E ~13,9x (2025).
-- **Ngày Phân Tích:** 01/12/2026 (Hiệu đính phân loại lại từ File 5)
+- **Ngày Phân Tích:** 04/12/2026 (Hiệu đính phân loại lại từ File 5)

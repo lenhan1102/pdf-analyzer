@@ -3244,25 +3244,31 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
   - **Mỏ của công ty mẹ đã cạn:** Năm 2025 công ty mẹ phải dừng toàn bộ hoạt động sản xuất do các mỏ đã khai thác hết trữ lượng; 4/7 điểm mỏ có quyết định đóng cửa mỏ, đã trả lại 769.748,5 m² đất thuê. Lợi nhuận công ty mẹ 2025 (8,25 tỷ VNĐ) chủ yếu là cổ tức 9,04 tỷ VNĐ từ công ty con.
   - **Lợi nhuận hợp nhất đến từ một mỏ đá của công ty con:** CTCP Đức Chung Thái Nguyên (sở hữu 99,99%, vốn 12,06 tỷ VNĐ) khai thác mỏ đá Hang Trại 2 (Thái Nguyên), trữ lượng ~5,1 triệu m³, thời hạn khai thác 30 năm. Doanh thu hợp nhất 2025: 47,9 tỷ VNĐ, LNST 14,4 tỷ VNĐ (ROE ~30%); 2022 – 2023 lỗ -2,4 / -3,4 tỷ VNĐ.
   - Ghi chú: Hồ sơ cũ ghi nhầm lý do "BĐS dân dụng"; đã hiệu đính thành VLXD đại trà. Kết quả không đổi.
-- **Ngày Phân Tích:** 01/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
+- **Ngày Phân Tích:** 03/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 292. L12 - Công ty cổ phần Licogi 12
-- **Mã cổ phiếu:** `L12` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `L12` (Sàn UPCOM — 191/271 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây dựng / Xử lý nền móng, thi công cơ giới, xây dựng dân dụng – công nghiệp, kết cấu thép, đá xây dựng và bê tông thương phẩm (tiền thân Xí nghiệp thi công cơ giới số 12, 1981); 168 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu thi công xây lắp:** Doanh thu đến từ thi công nền móng, cơ giới và xây dựng công trình, kèm đá xây dựng và bê tông thương phẩm (VLXD đại trà). Thuộc nhóm xây dựng ngoài Vòng tròn năng lực.
+  - **Hiệu quả rất thấp:** Doanh thu 2025 424,8 tỷ VNĐ, biên gộp 6,1%, LNST 3,3 tỷ VNĐ; ROE 2021 – 2025 chỉ 1,7% – 3,5%. CFO âm 3/5 năm; phải thu 166,3 tỷ VNĐ (~42% tổng tài sản). Không có BCTC quý trên VNDirect.
+  - Định giá: Giá 3.800 VNĐ/cp, vốn hóa ~27 tỷ VNĐ, P/B ~0,28x.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu xây lắp. Kết quả không đổi.
+- **Ngày Phân Tích:** 04/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 293. L35 - Công ty Cổ phần Cơ khí Lắp máy Lilama
-- **Mã cổ phiếu:** `L35` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `L35` (Sàn UPCOM — 76/271 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây lắp / Chế tạo, lắp đặt kết cấu thép, nồi hơi, bồn bể áp lực và thiết bị công nghệ cho các công trình nhà máy (thành viên hệ thống Lilama); 135 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình:** Chế tạo và lắp đặt thiết bị công nghệ chiếm ~90% doanh thu, phụ thuộc hợp đồng EPC từ các dự án nhiệt điện, xi măng. Cùng tiền lệ L10 (Lilama 10) xếp Bước 1.
+  - **Cũng rớt Bước 2:** Lỗ 6 năm liên tiếp 2020 – 2025 (2023 – 2025: -8,9 / -1,5 / -1,0 tỷ VNĐ). Doanh thu giảm từ 122,4 (2019) còn 48,4 tỷ VNĐ (2025); vốn CSH chỉ còn 5,0 tỷ VNĐ so với vốn điều lệ 32,7 tỷ VNĐ (lỗ lũy kế -30,7 tỷ VNĐ). Vay ngắn hạn 81,7 tỷ VNĐ, ~16 lần vốn CSH.
+  - Định giá: Giá 1.600 VNĐ/cp, vốn hóa ~5 tỷ VNĐ.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành xây lắp. Kết quả không đổi.
+- **Ngày Phân Tích:** 04/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 

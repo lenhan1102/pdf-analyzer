@@ -46,6 +46,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 34 | **HNR** | Công ty cổ phần Rượu và Nước giải khát Hà Nội | Cồn, rượu & nước giải khát (Halico) | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -9,9 / -8,4 / -5,3 tỷ), 9T/2026 lãi nhẹ 3,7 tỷ | 2026-11-16 |
 | 35 | **HTM** | Tổng Công ty Thương mại Hà Nội - CTCP | Thương mại XNK, bán lẻ & hạ tầng thương mại (Hapro) | Lỗ 4 năm liên tiếp 2022-2025 (2023-2025: -30,7 / -23,1 / -33,2 tỷ), 9T/2026 lỗ -6,1 tỷ | 2026-11-20 |
 | 36 | **JOS** | Công ty Cổ phần Chế biến Thủy sản Xuất khẩu Minh Hải | Chế biến thủy sản xuất khẩu (Cà Mau) | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -33,8 / -39,5 / -189,5 tỷ), vốn CSH âm -503,9 tỷ, nợ quá hạn ngân hàng 217 tỷ | 2026-12-01 |
+| 37 | **KVC** | CTCP Sản xuất Xuất nhập khẩu Inox Kim Vĩ | Sản xuất ống, cuộn inox | Lỗ 6 năm liên tiếp 2020-2025 (2023-2025: -14,0 / -1,0 / -28,5 tỷ), lợi nhuận gộp âm, tồn kho ~62% tổng tài sản | 2026-12-04 |
 
 ---
 
@@ -742,3 +743,26 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). Hồ sơ cũ xếp vào File 5 do ROE tính trên vốn CSH âm cho ra số dương giả — *(Hiệu đính chuyển từ File 5 sang Bước 2.)*
   - Định giá: Giá 1.400 VNĐ/cp, vốn hóa ~21 tỷ VNĐ; BVPS âm ~-33.470 VNĐ/cp.
 - **Ngày Phân Tích:** 01/12/2026 (Hiệu đính phân loại lại từ File 5)
+
+---
+
+### 38. KVC - CTCP Sản xuất Xuất nhập khẩu Inox Kim Vĩ
+- **Mã cổ phiếu:** `KVC` (Sàn UPCOM — bị đưa vào diện cảnh báo 10/07/2026, được đưa ra 28/07/2026)
+- **Ngành nghề niêm yết:** Công nghiệp / Sản xuất ống, cuộn thép không gỉ (inox 201, 304, 430) từ phôi nhập khẩu; 15 lao động
+- **Lý do loại trừ tại Bước 2 (Lỗ 6 năm liên tiếp 2020 – 2025):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 190,2 | -13,1 | **-33,1** | 489,8 | **Lỗ** |
+    | 2022 | 229,2 | 4,7 | **-12,0** | 477,6 | **Lỗ** |
+    | 2023 | 208,0 | -8,6 | **-14,0** | 463,6 | **Lỗ** |
+    | 2024 | 155,5 | -8,1 | **-1,0** | 462,6 | **Lỗ** |
+    | 2025 | 113,3 | -10,7 | **-28,5** | 434,1 | **Lỗ** |
+    | 9T/2026 | 115,3 | -7,3 | **-11,0** | 423,1 | **Lỗ** |
+
+  - **Bán dưới giá vốn nhiều năm:** Lợi nhuận gộp âm 5/6 năm từ 2020; doanh thu giảm từ 636,0 (2019) còn 113,3 tỷ VNĐ (2025). Năm 2024 có lãi trước thuế 3,6 tỷ VNĐ nhờ thu nhập khác 23,0 tỷ VNĐ, nhưng LNST vẫn âm -1,0 tỷ VNĐ.
+  - **Tài sản chủ yếu là hàng tồn kho đứng im:** Tồn kho 282,6 tỷ VNĐ (30/09/2026), ~62% tổng tài sản, gần như không đổi từ 2019 trong khi doanh thu chỉ ~150 tỷ VNĐ/năm; lỗ lũy kế -60,9 tỷ VNĐ (cuối 2025). Đã trả hết vay ngân hàng.
+  - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). Hồ sơ cũ xếp Bước 4 (ROE âm) — *(Hiệu đính chuyển từ Bước 4 sang Bước 2 theo đúng thứ tự phễu.)*
+  - Định giá: Giá 900 VNĐ/cp, vốn hóa ~45 tỷ VNĐ, P/B ~0,10x.
+- **Ngày Phân Tích:** 04/12/2026 (Hiệu đính phân loại lại từ Bước 4)
