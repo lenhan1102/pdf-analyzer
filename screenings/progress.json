@@ -1,9 +1,9 @@
 {
   "project": "Vietnamese Stock Market Multi-Stage Screening Funnel",
   "total_universe": 1641,
-  "screened_count": 1097,
-  "remaining_count": 544,
-  "progress_percentage": 66.85,
+  "screened_count": 1102,
+  "remaining_count": 539,
+  "progress_percentage": 67.15,
   "current_batch": {
     "batch_number": 31,
     "range": "1551-1642",
@@ -2198,6 +2198,6 @@
       "passed": 75
     }
   ],
-  "last_updated": "2026-12-04T14:00:00+07:00",
-  "current_index": 1097
+  "last_updated": "2026-12-07T10:00:00+07:00",
+  "current_index": 1102
 }

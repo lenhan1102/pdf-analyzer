@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,097 / 1,641** mã (**66.85%** — Đã rà soát chi tiết đến mã `L35`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,102 / 1,641** mã (**67.15%** — Đã rà soát chi tiết đến mã `L62`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **38** mã (2.32%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **29** mã (1.77%)
@@ -1144,6 +1144,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1095 | **KVC** | CTCP Sản xuất Xuất nhập khẩu Inox Kim Vĩ | Sản xuất inox | ✅ Pass | ❌ Loại (LNST -14.0 / -1.0 / -28.5 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 1096 | **L12** | Công ty cổ phần Licogi 12 | Xây lắp, nền móng | ❌ Loại (Nhà thầu xây lắp, VLXD đại trà) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 1097 | **L35** | Công ty Cổ phần Cơ khí Lắp máy Lilama | Lắp máy công trình | ❌ Loại (Nhà thầu lắp máy, tiền lệ L10) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1098 | **L43** | Công ty Cổ phần Lilama 45.3 | Lắp máy công trình | ❌ Loại (Nhà thầu lắp máy, tiền lệ L10) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1099 | **L44** | Công ty Cổ phần Lilama 45.4 | Lắp máy công trình | ❌ Loại (Nhà thầu lắp máy, tiền lệ L10) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1100 | **L45** | CTCP Lilama 45.1 | Lắp máy công trình | ❌ Loại (Nhà thầu lắp máy, tiền lệ L10) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1101 | **L61** | Công ty Cổ phần Lilama 69-1 | Lắp máy, EPC | ❌ Loại (Nhà thầu lắp máy, tiền lệ L10) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1102 | **L62** | Công ty Cổ phần Lilama 69-2 | Lắp máy công trình | ❌ Loại (Nhà thầu lắp máy, tiền lệ L10) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 
 ---
 

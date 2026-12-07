@@ -3273,47 +3273,109 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 294. L43 - Công ty Cổ phần Lilama 45.3
-- **Mã cổ phiếu:** `L43` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `L43` (Sàn UPCOM — 156/272 phiên có khớp lệnh; **bị đưa vào diện cảnh báo** từ 04/2026)
+- **Ngành nghề niêm yết:** Xây lắp / Lắp đặt thiết bị (~70% doanh thu), gia công chế tạo thiết bị cho nhà máy thủy điện, nhiệt điện, xi măng, đường (thành viên hệ thống Lilama); 48 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình:** Doanh thu phụ thuộc gói thầu lắp đặt từ các dự án công nghiệp, không có sản phẩm hay khách hàng thường xuyên.
+  - **Cũng rớt Bước 2 — gần như ngừng hoạt động:** Lỗ 5 năm liên tiếp 2021 – 2025; doanh thu sụt từ 500,1 (2020) còn 3,7 – 11,7 tỷ VNĐ/năm (2023 – 2025).
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 38,0 | 10,2 | **-8,5** | 39,6 |
+  | 2022 | 37,0 | 3,4 | **-8,9** | 30,7 |
+  | 2023 | 3,7 | -0,4 | **-13,2** | 17,6 |
+  | 2024 | 11,7 | 1,7 | **-7,0** | 10,6 |
+  | 2025 | 7,3 | -8,2 | **-5,4** | 5,2 |
+
+  - Vốn CSH chỉ còn 5,2 tỷ VNĐ so với vốn điều lệ 35 tỷ VNĐ; vay ngắn hạn 124,3 tỷ VNĐ (~24 lần vốn CSH); phải thu 153,3 tỷ VNĐ (~47% tổng tài sản) tồn đọng nhiều năm. Không có BCTC quý trên VNDirect.
+  - Định giá: Giá 1.600 VNĐ/cp, vốn hóa ~5,6 tỷ VNĐ. Tổng Giám đốc đăng ký mua 20.000 cp (10/2026) nhưng chỉ mua 1.800 cp.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy (cùng tiền lệ L10, L35). Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 295. L44 - Công ty Cổ phần Lilama 45.4
-- **Mã cổ phiếu:** `L44` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `L44` (Đã **hủy đăng ký giao dịch trên UPCoM từ 05/02/2026**; trước đó bị đình chỉ giao dịch từ 05/2025)
+- **Ngành nghề niêm yết:** Xây lắp / Nhận thầu lắp máy, gia công chế tạo thiết bị và kết cấu thép công trình công nghiệp (thành viên hệ thống Lilama)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình:** Cùng mô hình với các đơn vị Lilama khác, ngoài Vòng tròn năng lực.
+  - **Cũng rớt Bước 2 — đã ngừng hoạt động:** VNDirect chỉ có BCTC đến 2021; doanh thu bằng 0 trong 2020 – 2021, lỗ liên tục.
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 2019 | -1,7 | -47,3 | **-11,2** | -113,5 |
+  | 2020 | 0,0 | -1,0 | **-10,7** | -124,2 |
+  | 2021 | 0,0 | -0,2 | **-7,3** | -131,5 |
+
+  - Vốn CSH âm -131,5 tỷ VNĐ (2021), lỗ lũy kế -188,5 tỷ VNĐ trên vốn điều lệ 40 tỷ VNĐ; vay ngắn hạn 82,8 tỷ VNĐ không đổi từ 2019 (nợ quá hạn).
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy (cùng tiền lệ L10, L35). Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 296. L45 - CTCP Lilama 45.1
-- **Mã cổ phiếu:** `L45` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `L45` (Sàn UPCOM — 44/272 phiên có khớp lệnh; **duy trì diện cảnh báo và hạn chế giao dịch** theo quyết định 04/2026)
+- **Ngành nghề niêm yết:** Xây lắp / Chế tạo, lắp đặt bồn bể, đường ống áp lực, kết cấu thép cho thủy điện, lọc dầu, xi măng (thành viên hệ thống Lilama); 75 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình**, ngoài Vòng tròn năng lực.
+  - **Cũng rớt Bước 2:** Lỗ 4 năm liên tiếp 2022 – 2025; năm 2025 doanh thu tăng lên 146,7 tỷ VNĐ nhưng vẫn lỗ.
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 52,3 | 7,4 | 0,0 | 40,7 |
+  | 2022 | 80,5 | -7,0 | **-25,6** | 10,9 |
+  | 2023 | 45,8 | 0,0 | **-8,6** | 2,4 |
+  | 2024 | 34,8 | -12,4 | **-26,3** | -23,9 |
+  | 2025 | 146,7 | 5,2 | **-7,9** | -31,8 |
+
+  - Vốn CSH âm -31,8 tỷ VNĐ, lỗ lũy kế -82,8 tỷ VNĐ trên vốn điều lệ 48 tỷ VNĐ; phải thu 163,8 tỷ VNĐ, vay ngắn hạn 115,4 tỷ VNĐ. Không có BCTC quý trên VNDirect.
+  - Định giá: Giá 1.600 VNĐ/cp, vốn hóa ~7,7 tỷ VNĐ; BVPS âm.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy (cùng tiền lệ L10, L35). Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 297. L61 - Công ty Cổ phần Lilama 69-1
-- **Mã cổ phiếu:** `L61` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `L61` (Sàn UPCOM — chỉ 21/272 phiên có khớp lệnh; **duy trì diện hạn chế giao dịch** theo quyết định 04/2026)
+- **Ngành nghề niêm yết:** Xây lắp / Chế tạo thiết bị nâng, thiết bị áp lực; lắp đặt dây chuyền công nghệ, đường dây và trạm biến áp đến 500 kV (thành viên hệ thống Lilama, tiền thân thành lập 1961)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy/EPC theo công trình**, ngoài Vòng tròn năng lực.
+  - **Cũng rớt Bước 2:** Lỗ 4 năm liên tiếp 2022 – 2025; doanh thu sụt từ 664,7 (2021) còn 50,9 tỷ VNĐ (2025), năm 2025 lỗ gộp -70,5 tỷ VNĐ.
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 664,7 | 52,4 | 0,4 | 147,6 |
+  | 2022 | 411,9 | -21,6 | **-74,0** | 73,6 |
+  | 2023 | 171,2 | 11,8 | **-48,9** | 24,7 |
+  | 2024 | 123,9 | 7,0 | **-56,1** | -31,4 |
+  | 2025 | 50,9 | -70,5 | **-71,2** | -102,6 |
+
+  - Vốn CSH âm -102,6 tỷ VNĐ, lỗ lũy kế -246,8 tỷ VNĐ trên vốn điều lệ 75,8 tỷ VNĐ; vay ngắn hạn 228,7 tỷ VNĐ. Không có BCTC quý trên VNDirect.
+  - Định giá: Giá 1.100 VNĐ/cp, vốn hóa ~8,3 tỷ VNĐ; BVPS âm.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy (cùng tiền lệ L10, L35). Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 298. L62 - Công ty Cổ phần Lilama 69-2
-- **Mã cổ phiếu:** `L62` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `L62` (Sàn UPCOM — 43/272 phiên có khớp lệnh; **duy trì diện hạn chế giao dịch** theo quyết định 03/2026)
+- **Ngành nghề niêm yết:** Xây lắp / Chế tạo, lắp đặt thiết bị dây chuyền công nghệ (xi măng, nhiệt điện, lọc bụi tĩnh điện), thành viên hệ thống Lilama; 77 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình**, ngoài Vòng tròn năng lực.
+  - **Cũng rớt Bước 2:** Lỗ 5 năm liên tiếp 2021 – 2025; doanh thu sụt từ 483,5 (2019) còn 22,1 tỷ VNĐ (2025).
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 201,5 | 31,2 | **-3,1** | 106,1 |
+  | 2022 | 119,7 | 36,7 | **-34,6** | 71,5 |
+  | 2023 | 80,2 | 2,0 | **-102,6** | -31,1 |
+  | 2024 | 41,0 | -64,4 | **-180,4** | -211,5 |
+  | 2025 | 22,1 | -15,8 | **-74,2** | -328,2 |
+
+  - Vốn CSH âm -328,2 tỷ VNĐ, lỗ lũy kế -434,4 tỷ VNĐ trên vốn điều lệ 83 tỷ VNĐ. Người có liên quan đến Chủ tịch HĐQT đăng ký bán 698.529 cp (05/2026) nhưng không bán được cổ phiếu nào.
+  - Định giá: Giá 1.600 VNĐ/cp, vốn hóa ~13 tỷ VNĐ; BVPS âm.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy (cùng tiền lệ L10, L35). Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
