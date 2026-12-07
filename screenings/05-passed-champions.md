@@ -14251,3 +14251,40 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Sắp mất tư cách công ty đại chúng:** Vốn điều lệ 25 tỷ VNĐ không đáp ứng điều kiện "vốn điều lệ đã góp từ 30 tỷ đồng trở lên" theo Luật 56/2024/QH15. Theo văn bản giải trình số 32/CV-LKW (06/2026), công ty sẽ làm việc với công ty mẹ (Cấp nước Đồng Nai) để xử lý và tiếp tục nghĩa vụ đại chúng đến khi UBCKNN hủy tư cách. Khả năng cao cổ phiếu sẽ bị hủy đăng ký giao dịch như IHK. ROE giảm 4 năm liền (27,0% xuống 14,3%), doanh thu 2023 giảm 24%; không có BCTC quý trên VNDirect.
 - **Hành động tiếp theo:** Theo dõi quyết định hủy tư cách đại chúng; nếu bị hủy, chuyển sang theo dõi qua công ty mẹ DNW.
 - **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 441. LPT - Công ty cổ phần Thương mại và Sản xuất Lập Phương Thành
+- **Mã cổ phiếu:** `LPT` (Sàn UPCOM — 210/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Dịch vụ – Thương mại / Đào tạo, sát hạch lái xe tại Hải Phòng (4 cơ sở, 2 trực thuộc và 2 liên kết; lưu lượng 2.999 học viên/khóa) và thương mại sản phẩm nhựa; 291 lao động
+- **Hoạt động kinh doanh chính:** Theo Báo cáo thường niên 2025 (tr. 6 – 8): doanh thu dịch vụ đào tạo – sát hạch lái xe 70,2 tỷ VNĐ (22%), thương mại 246,5 tỷ VNĐ (78%, chủ yếu sản phẩm nhựa của Nhựa Bình Thuận, biên lợi nhuận thấp). Năm 2025 tổ chức 66 khóa đào tạo ô tô, 39 kỳ sát hạch với 23.514 thí sinh. Hồ sơ cũ xếp Bước 1 ("BĐS dân dụng") là sai ngành.
+- **Luận điểm cốt lõi:**
+  - **Qua Bước 3 theo ngoại lệ P/B < 0,5:** Mảng thương mại nhựa ở đáy chuỗi giá trị, nhưng P/B chỉ ~0,43x.
+  - **Qua Bước 4 nhờ năm 2021:** ROE 14,1% / 7,9% / 2,2% / 9,5% / 5,9% (2021 – 2025); ROE 4 quý gần nhất ~12,5%.
+  - **Mảng lõi có giấy phép:** Đào tạo – sát hạch lái xe cần cấp phép và sân sát hạch đạt chuẩn; tại Hải Phòng chỉ ~10/17 cơ sở được phép sát hạch.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 122,7 | 16,5% | 12,7 | 96,3 | **14,1%** | 25,6 |
+  | 2022 | 235,4 | 9,0% | 9,6 | 145,7 | 7,9% | -38,0 |
+  | 2023 | 346,8 | 3,1% | 3,1 | 142,7 | 2,2% | -16,0 |
+  | 2024 | 372,1 | 7,7% | 14,2 | 156,7 | 9,5% | 10,4 |
+  | 2025 | 316,8 | 5,9% | 9,1 | 153,7 | 5,9% | 14,3 |
+  | 9T/2026 | 417,7 | — | 11,9 | 165,6 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~3,6x** (LNST 4 quý Q4/2025 – Q3/2026: 19,9 tỷ VNĐ; EPS ~1.660 VNĐ/cp trên 12 triệu cp)
+  - **P/B:** **~0,43x** (Giá 5.900 VNĐ/cp so với BVPS ~13.800 VNĐ/cp tại 30/09/2026); vốn hóa ~71 tỷ VNĐ. Gần như không vay nợ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ đào tạo lái xe và thương mại, không thuộc BĐS/xây dựng.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 3,1 / 14,2 / 9,1 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn theo ngoại lệ P/B ~0,43 < 0,5.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2021 đạt 14,1%.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **UBCKNN đánh giá hồ sơ kiểm toán BCTC 2025 không đạt:** Theo công văn 10805/UBCK-GSĐC ngày 29/10/2026, hồ sơ kiểm toán BCTC 2025 của LPT tại Công ty TNHH Kiểm toán Nhân Tâm Việt không có đủ bằng chứng kiểm toán thích hợp làm cơ sở cho ý kiến kiểm toán; UBCKNN đã đình chỉ tư cách kiểm toán viên đã ký (Quyết định 659/QĐ-UBCK). Số liệu 2025 cần được coi là chưa đáng tin cậy.
+  - > [!WARNING]
+    > **Lợi nhuận mỏng, phụ thuộc thương mại:** Biên gộp chỉ 3% – 9% từ 2022 khi mảng thương mại nhựa chiếm phần lớn doanh thu; tồn kho ~80 tỷ VNĐ đứng yên từ 2023. Mảng lái xe chịu thay đổi chính sách (chuyển quản lý sát hạch sang Bộ Công an từ 03/2025, áp VAT từ 07/2025). Chủ tịch HĐQT mua 520.250 cp (10/2026).
+- **Hành động tiếp theo:** Chờ BCTC 2026 do kiểm toán khác thực hiện; tách lợi nhuận theo mảng lái xe và thương mại.
+- **Ngày tốt nghiệp phễu:** 2026-12-07

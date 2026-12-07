@@ -5025,11 +5025,27 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 260. LNC - Công ty cổ phần Lệ Ninh
-- **Mã cổ phiếu:** `LNC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nông nghiệp
+- **Mã cổ phiếu:** `LNC` (Sàn UPCOM — chỉ 16/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Nông nghiệp / Trồng, chế biến mủ cao su (nhà máy 3.000 tấn/năm), chăn nuôi lợn, phân bón hữu cơ, nước lọc; quản lý rừng và đất lâm nghiệp huyện Lệ Thủy (Quảng Bình, nay thuộc Quảng Trị); 383 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Nông – lâm nghiệp.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 0,9 / 2,0 / 2,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ P/B ~0,49.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 97,1 | 12,6% | 0,8 | 84,2 | 1,0% | 11,7 |
+  | 2022 | 138,8 | 15,5% | 0,9 | 84,3 | 1,1% | 0,1 |
+  | 2023 | 99,1 | 12,9% | 0,9 | 84,4 | 1,0% | 7,9 |
+  | 2024 | 131,7 | 14,8% | 2,0 | 85,0 | 2,4% | 16,8 |
+  | 2025 | 127,9 | 20,9% | 2,5 | 86,2 | 2,9% | 19,6 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.9%, 1.0%, 1.0%, 1.4%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 chỉ 1,0% – 2,9%; LNST gần như bằng 0 nhiều năm (2023 – 2024 còn dựa vào thu nhập khác 9 – 10 tỷ VNĐ).
+  - Biên gộp cải thiện lên 20,9% năm 2025 nhưng chi phí bán hàng, quản lý và lãi vay ăn gần hết. Vay ngân hàng 89,2 tỷ VNĐ (~1,0 lần vốn CSH). Không có BCTC quý trên VNDirect.
+  - Định giá: Giá 5.100 VNĐ/cp, vốn hóa ~42 tỷ VNĐ, P/B ~0,49x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

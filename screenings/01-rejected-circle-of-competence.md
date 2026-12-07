@@ -3455,38 +3455,40 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 306. LO5 - Công ty Cổ phần Lilama 5
-- **Mã cổ phiếu:** `LO5` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LO5` (Sàn UPCOM — 51/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây lắp / Xây dựng, lắp đặt công trình công nghiệp, dân dụng, đường dây và trạm biến áp; chế tạo thiết bị (thành viên hệ thống Lilama, Thanh Hóa); 304 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
-### 307. LPT - Công ty cổ phần Thương mại và Sản xuất Lập Phương Thành
-- **Mã cổ phiếu:** `LPT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
-- **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy/xây lắp theo công trình** (cùng tiền lệ L10, L35, LLM).
+  - **Cũng rớt Bước 2:** Lỗ 7 năm liên tiếp 2019 – 2025 (2023 – 2025: -18,6 / -6,0 / -5,4 tỷ VNĐ) và tiếp tục lỗ 9T/2026 (-3,5 tỷ VNĐ). Doanh thu giảm từ 166,2 (2019) còn 30,0 tỷ VNĐ (2025).
+  - Vốn CSH âm -126,1 tỷ VNĐ (30/09/2026), lỗ lũy kế -197,5 tỷ VNĐ trên vốn điều lệ 51,5 tỷ VNĐ; vay ngắn hạn 222,2 tỷ VNĐ gần như không đổi từ 2019 (nợ quá hạn).
+  - Định giá: Giá 500 VNĐ/cp, vốn hóa ~2,6 tỷ VNĐ; BVPS âm.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy. Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 308. LQN - Công ty cổ phần Licogi Quảng Ngãi
-- **Mã cổ phiếu:** `LQN` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LQN` (Sàn UPCOM — chỉ 7/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây dựng – BĐS – VLXD / Thi công xây lắp tại Duyên hải miền Trung – Tây Nguyên, phát triển nhà, khai thác mỏ cát Sơn Thượng (200.000 m³/năm) và mỏ đá Cà Ty (130.000 m³/năm); 50 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Xây lắp + BĐS + cát, đá xây dựng thông thường (VLXD đại trà)**, ngoài Vòng tròn năng lực (tiền lệ NNC, HMR, KHD với đá xây dựng).
+  - **Cũng rớt Bước 2:** Lỗ 6 năm liên tiếp 2020 – 2025 (2023 – 2025: -7,5 / -1,9 / -1,6 tỷ VNĐ); vốn CSH âm -18,4 tỷ VNĐ, lỗ lũy kế -40,1 tỷ VNĐ trên vốn điều lệ 18,9 tỷ VNĐ. Không có BCTC quý trên VNDirect.
+  - Vốn điều lệ 18,9 tỷ VNĐ, dưới ngưỡng 30 tỷ VNĐ của Luật 56/2024 — có nguy cơ mất tư cách công ty đại chúng.
+  - Định giá: Giá 3.400 VNĐ/cp, vốn hóa ~6 tỷ VNĐ; BVPS âm.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã bổ sung đầy đủ. Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
 ### 309. LSG - Công ty cổ phần Bất động sản Sài Gòn VINA
-- **Mã cổ phiếu:** `LSG` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LSG` (Sàn UPCOM — giao dịch từ 12/05/2022; 272/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Bất động sản / Phát triển BĐS dân cư, khách sạn, khu đô thị (chủ đầu tư Dragon Riverside City; tham gia các dự án chung cư Tân Thịnh Lợi, Linh Chung, Ngọc Lan, Phú Hoàng Anh); 28 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **BĐS dân dụng**, đúng nhóm loại trừ của Bước 1.
+  - **Gần như không có doanh thu cốt lõi:** Doanh thu 0 – 8,0 tỷ VNĐ/năm (2019 – 2025); lợi nhuận đến từ doanh thu tài chính 95,8 – 258,9 tỷ VNĐ/năm và thu nhập khác 70,0 – 86,2 tỷ VNĐ (2024 – 2025). ROE 2021 – 2025 chỉ 0,3% – 1,9%.
+  - Phải thu 625,2 tỷ VNĐ (~29% tổng tài sản cuối 2025); CFO âm 3 năm 2023 – 2025.
+  - Định giá: Giá 34.700 VNĐ/cp, vốn hóa ~3.123 tỷ VNĐ, P/B ~2,86x — rất đắt so với ROE dưới 2%.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
