@@ -4999,11 +4999,28 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 257. LCM - Công ty Cổ phần Khai thác và Chế biến Khoáng sản Lào Cai
-- **Mã cổ phiếu:** `LCM` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+- **Mã cổ phiếu:** `LCM` (Sàn UPCOM — 54/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Khai thác, chế biến quặng chì kẽm (2 mỏ tại Lào Cai), vàng và đá xây dựng; 38 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Khoáng sản kim loại (ngoại lệ tài nguyên).
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 3,1 / 1,6 / -2,8 tỷ VNĐ (không lỗ cả 3 năm).
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ P/B ~0,10.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 9,8 | 1,8 | 228,6 | 0,8% | 5,3 |
+  | 2022 | 16,4 | -104,0 | 119,1 | -61,8% | -36,4 |
+  | 2023 | 51,4 | 3,1 | 122,3 | 2,7% | 11,9 |
+  | 2024 | 33,6 | 1,6 | 124,0 | 1,4% | 3,8 |
+  | 2025 | 45,2 | -2,8 | 121,1 | -2,3% | -65,2 |
+  | 9T/2026 | 0,0 | -3,6 | 117,6 | — | 0,5 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-0.5%, 2.6%, 1.3%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ -61,8% đến 2,7%. Năm 2022 lỗ -104,0 tỷ VNĐ do chi phí khác -107,5 tỷ VNĐ (xóa sổ tài sản), vốn CSH giảm một nửa; lỗ lũy kế -135,9 tỷ VNĐ trên vốn điều lệ 246,3 tỷ VNĐ.
+  - Biên gộp chỉ 1% – 7% (hoạt động chủ yếu là thương mại khoáng sản); không có doanh thu từ Q4/2025 đến Q3/2026. Phải thu 137,3 tỷ VNĐ (~71% tổng tài sản cuối 2025), CFO 2025 âm -65,2 tỷ VNĐ.
+  - Định giá: Giá 500 VNĐ/cp, vốn hóa ~12 tỷ VNĐ, P/B ~0,10x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

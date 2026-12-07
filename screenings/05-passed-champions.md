@@ -14147,3 +14147,73 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Tăng trưởng 2026 chững lại, thanh khoản cực thấp:** 9T/2026 LNST 65,7 tỷ VNĐ, chỉ +2% so với cùng kỳ (64,3 tỷ VNĐ). Giá nước do UBND tỉnh phê duyệt nên biên lợi nhuận phụ thuộc lộ trình điều chỉnh giá. Cổ phiếu khớp lệnh vài trăm cp mỗi phiên; cơ cấu cổ đông nhà nước chưa xác minh trong đợt này.
 - **Hành động tiếp theo:** Xác minh tỷ lệ sở hữu nhà nước, kế hoạch đầu tư nâng công suất và lộ trình giá nước 2027.
 - **Ngày tốt nghiệp phễu:** 2026-12-04
+
+---
+
+### 438. LAW - Công ty cổ phần Cấp thoát nước Long An
+- **Mã cổ phiếu:** `LAW` (Sàn UPCOM — 78/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Tiện ích / Khai thác, cung cấp nước sạch tại Long An (Nhà máy nước TP Long An, Gò Đen, nước ngầm Bình Ảnh — tổng công suất 37.200 m³/ngày đêm) và nước uống đóng chai; 163 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân là Xí nghiệp Cấp nước (1956), cổ phần hóa 2013, giao dịch UPCOM từ 12/2015. Doanh thu tăng liên tục 7 năm từ 167,7 (2019) lên 358,2 tỷ VNĐ (2025).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 2 năm gần nhất và đang đi lên:** 7,0% / 8,3% / 8,7% / 11,3% / 15,1% (2021 – 2025).
+  - **Độc quyền cấp nước vùng, biên gộp mở rộng:** Biên gộp tăng từ 19,8% (2021) lên 31,1% (2025); LNST tăng từ 11,4 lên 29,8 tỷ VNĐ.
+  - **Dòng tiền ổn định:** CFO 18,9 – 77,9 tỷ VNĐ/năm, đủ cho capex 22 – 65 tỷ VNĐ/năm; nợ vay chỉ ~77 tỷ VNĐ (cuối 2025), ~0,37 lần vốn CSH.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 229,0 | 19,8% | 11,4 | 164,4 | 7,0% | 18,9 |
+  | 2022 | 245,1 | 21,4% | 13,8 | 168,4 | 8,3% | 50,1 |
+  | 2023 | 277,8 | 21,7% | 14,8 | 172,8 | 8,7% | 77,9 |
+  | 2024 | 325,4 | 25,4% | 20,3 | 187,0 | **11,3%** | 47,0 |
+  | 2025 | 358,2 | 31,1% | 29,8 | 207,0 | **15,1%** | 73,5 |
+  | 9T/2026 | 309,4 | — | 31,6 | 258,1 | — | 33,4 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~6,8x** (LNST 4 quý Q4/2025 – Q3/2026: 30,3 tỷ VNĐ; EPS ~2.480 VNĐ/cp trên 12,2 triệu cp)
+  - **P/B:** **~0,80x** (Giá 17.000 VNĐ/cp so với BVPS ~21.160 VNĐ/cp tại 30/09/2026; tính trên vốn CSH 31/12/2025 thì ~1,00x); vốn hóa ~207 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Tiện ích cấp nước.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 14,8 / 20,3 / 29,8 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Hạ tầng cấp nước độc quyền vùng (tiền lệ các doanh nghiệp cấp nước khác).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2024 – 2025 lần lượt 11,3% và 15,1%.
+- **Rủi ro cần theo dõi:**
+  - > [!NOTE]
+    > **Chi phí bán hàng tăng nhanh, quý 4/2025 lỗ:** Chi phí bán hàng tăng từ 9,7 (2021) lên 50,8 tỷ VNĐ (2025), khoảng 14% doanh thu. Q4/2025 lỗ -1,3 tỷ VNĐ; 9T/2026 LNST 31,6 tỷ VNĐ, chỉ +2% so với cùng kỳ dù doanh thu +15%. Vốn CSH biến động lớn giữa các quý (do trích lập và phân phối quỹ), nên P/B theo quý dễ lệch. Thanh khoản cực thấp; cơ cấu cổ đông nhà nước chưa xác minh trong đợt này.
+- **Hành động tiếp theo:** Làm rõ nguyên nhân chi phí bán hàng tăng (mảng nước đóng chai hay phí dịch vụ), lộ trình giá nước và kế hoạch nâng công suất.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 439. LDW - Công ty cổ phần Cấp thoát nước Lâm Đồng
+- **Mã cổ phiếu:** `LDW` (Sàn UPCOM — chỉ 46/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Khai thác, xử lý và cung cấp nước sạch tại Lâm Đồng (Bảo Lộc, Di Linh, Đức Trọng…), tổng công suất thiết kế ~48.600 m³/ngày đêm; 367 lao động
+- **Hoạt động kinh doanh chính:** Thành lập 1991, cổ phần hóa 2018, giao dịch UPCOM từ 03/2018. Vốn điều lệ 788 tỷ VNĐ. Ngoài mảng nước, công ty giữ ~650 tỷ VNĐ tiền gửi kỳ hạn (chuyển sang dài hạn từ 2024), tạo doanh thu tài chính 41 – 69 tỷ VNĐ/năm.
+- **Luận điểm cốt lõi:**
+  - **Qua Bước 4 nhờ năm 2024:** ROE 3,9% / 6,4% / 8,6% / **10,5%** / 8,3% (2021 – 2025). ROE 2021 tính trên "Vốn và các quỹ" (mục 14100) vì đến 2021 vốn CSH còn gồm 295 tỷ VNĐ nguồn kinh phí nhà nước hình thành TSCĐ (mục 14300); từ 2022 mục này bằng 0 nên hai cách tính trùng nhau.
+  - **Lợi nhuận mảng nước tăng mạnh:** Biên gộp tăng từ 16,0% (2021) lên 27,1% – 28,6% (2024 – 2025); LNST tăng từ 34,5 lên 80,4 – 99,7 tỷ VNĐ.
+  - **Cổ tức tiền mặt tăng đều:** 20,4 (2021) lên 48,1 tỷ VNĐ (2025); nợ vay dài hạn giảm đều từ 229,9 xuống 138,7 tỷ VNĐ.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | DT tài chính | LNST | Vốn và các quỹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 233,9 | 16,0% | 41,3 | 34,5 | 875,7 | 3,9% | 23,9 |
+  | 2022 | 277,6 | 23,4% | 41,9 | 56,7 | 901,4 | 6,4% | 64,2 |
+  | 2023 | 297,1 | 26,2% | 55,5 | 79,1 | 932,3 | 8,6% | 46,7 |
+  | 2024 | 319,7 | 28,6% | 69,3 | 99,7 | 968,7 | **10,5%** | 56,4 |
+  | 2025 | 319,6 | 27,1% | 47,6 | 80,4 | 971,2 | 8,3% | 41,4 |
+  | 9T/2026 | 249,1 | — | 38,2 | 63,9 | 960,5 | — | 19,7 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~13,7x** (LNST 4 quý Q4/2025 – Q3/2026: 80,5 tỷ VNĐ; EPS ~1.020 VNĐ/cp trên 78,8 triệu cp)
+  - **P/B:** **~1,15x** (Giá 14.000 VNĐ/cp so với BVPS ~12.190 VNĐ/cp tại 30/09/2026); vốn hóa ~1.103 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Tiện ích cấp nước.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 79,1 / 99,7 / 80,4 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Hạ tầng cấp nước độc quyền vùng.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn (sát ngưỡng): chỉ năm 2024 đạt 10,5%.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Qua Bước 4 rất sát ngưỡng, dựa nhiều vào lãi tiền gửi:** Năm 2024 là năm duy nhất ROE ≥ 10%, và cũng là năm doanh thu tài chính cao nhất (69,3 tỷ VNĐ). Lãi tiền gửi chiếm ~50% – 70% LNST; nếu chỉ tính mảng nước, ROE dưới 10% cả 5 năm. ROE 4 quý gần nhất ~8,3%; 9T/2026 LNST 63,9 tỷ VNĐ, đi ngang so với cùng kỳ (63,7 tỷ VNĐ). Vốn lớn (788 tỷ VNĐ) chủ yếu nằm ở tiền gửi, hiệu quả sử dụng vốn thấp.
+- **Hành động tiếp theo:** Theo dõi kế hoạch sử dụng ~650 tỷ VNĐ tiền gửi (đầu tư mở rộng hay chi cổ tức), lộ trình giá nước Lâm Đồng và cơ cấu cổ đông nhà nước.
+- **Ngày tốt nghiệp phễu:** 2026-12-07

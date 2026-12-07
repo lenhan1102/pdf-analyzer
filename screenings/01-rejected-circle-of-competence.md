@@ -3380,11 +3380,13 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 299. LAI - CTCP Đầu tư xây dựng Long An IDICO
-- **Mã cổ phiếu:** `LAI` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LAI` (Sàn UPCOM — 265/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Bất động sản / Đầu tư, kinh doanh khu dân cư và đô thị tại Long An (KDC Phường 6 mở rộng 30,5 ha, KDC – nhà ở công nhân Hựu Thạnh 47,1 ha, Khu đô thị IDICO-LINCO 60,3 ha), kèm thi công xây lắp; 125 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Bất động sản nhà ở – đất nền:** Hàng tồn kho (dự án BĐS) 915,9 tỷ VNĐ, ~68% tổng tài sản (cuối 2025). Lợi nhuận phụ thuộc tiến độ bàn giao, biến động mạnh: LNST 2024 143,0 tỷ VNĐ, 2025 49,7 tỷ VNĐ, 9T/2026 chỉ ~0,1 tỷ VNĐ.
+  - ROE 2021 – 2025 cao (18,4% / 22,3% / 20,5% / 52,5% / 13,6%) nhưng CFO âm 3 năm 2023 – 2025 (-67,6 / -372,5 / -12,6 tỷ VNĐ) do dồn vốn vào quỹ đất; vay ngắn hạn 213,7 tỷ VNĐ.
+  - Vốn điều lệ tăng từ 85,5 (2023) lên 328,3 tỷ VNĐ (Q3/2026) qua chia cổ phiếu. Định giá: Giá 7.500 VNĐ/cp, vốn hóa ~246 tỷ VNĐ, P/B ~0,63x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
@@ -4726,3 +4728,25 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
   - Số liệu tham khảo: ROE 2021 – 2025 lần lượt 5,9% / -1,0% / 2,8% / -1,0% / -14,3% — nếu xét tiếp cũng rớt B4.
   - Định giá: Giá 5.000 VNĐ/cp, vốn hóa ~98 tỷ VNĐ, P/B ~0,57x (BVPS ~8.810 VNĐ/cp cuối 2025).
 - **Ngày Phân Tích:** 26/11/2026 (Hiệu đính phân loại lại từ Bước 4)
+
+---
+
+### 444. L63 - CTCP Lilama 69-3
+- **Mã cổ phiếu:** `L63` (Sàn UPCOM — 45/272 phiên có khớp lệnh; **duy trì diện cảnh báo** theo Quyết định 219/QĐ-SGDHN ngày 25/03/2026 do BCTC bị kiểm toán ngoại trừ 3 năm liên tiếp)
+- **Ngành nghề niêm yết:** Xây lắp / Gia công chế tạo và lắp đặt thiết bị, dây chuyền cho nhà máy và công trình (công ty con của Tổng công ty Lắp máy Việt Nam); có xuất khẩu thiết bị sang Nhật Bản, Hàn Quốc, Indonesia, Nam Phi; 1.071 lao động
+- **Lý do loại trừ tại Bước 1:**
+  - **Nhà thầu lắp máy/EPC theo công trình:** Cùng mô hình với L10, L35, L43, L45, L61, L62 (đều xếp Bước 1). Doanh thu phụ thuộc gói thầu, biên gộp 0,2% – 11,6%.
+  - **Năm "đẹp" duy nhất bị kiểm toán ngoại trừ:** ROE 2021 – 2025 lần lượt 0,2% / -55,4% / 6,3% / 28,5% / 1,1%. Theo văn bản giải trình số 25/TCKT-LILAMA 69-3 (30/03/2026), BCTC 2024 bị ngoại trừ vì chưa trích lập dự phòng 15,28 tỷ VNĐ phải thu quá hạn; công ty dồn toàn bộ khoản này vào chi phí quản lý năm 2025 (44,9 so với 23,2 tỷ VNĐ năm 2024). Nếu ghi nhận đúng kỳ, LNST 2024 chỉ còn ~5,5 tỷ VNĐ (ROE ~7% – 8%), tức là cũng không qua Bước 4.
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 771,1 | 5,6% | 0,3 | 107,6 | 0,2% | 59,3 |
+  | 2022 | 893,8 | 0,2% | -46,1 | 58,8 | -55,4% | 52,9 |
+  | 2023 | 600,2 | 7,8% | 3,8 | 62,5 | 6,3% | 136,4 |
+  | 2024 | 561,6 | 11,6% | 20,8 | 83,2 | 28,5% (*) | 137,1 |
+  | 2025 | 633,6 | 9,6% | 0,9 | 84,1 | 1,1% | 68,7 |
+
+  (*) Chưa trừ 15,28 tỷ VNĐ dự phòng phải thu bị kiểm toán ngoại trừ.
+  - Vay ngắn hạn 160,4 tỷ VNĐ, ~1,9 lần vốn CSH. Không có BCTC quý trên VNDirect.
+  - Định giá: Giá 10.000 VNĐ/cp, vốn hóa ~83 tỷ VNĐ, P/B ~0,98x.
+- **Ngày Phân Tích:** 07/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 1)
