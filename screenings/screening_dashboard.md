@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,137 / 1,641** mã (**69.29%** — Đã rà soát chi tiết đến mã `MGG`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,142 / 1,641** mã (**69.59%** — Đã rà soát chi tiết đến mã `MKP`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **429** mã (26.14%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **39** mã (2.38%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **30** mã (1.83%)
@@ -1184,6 +1184,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1135 | **MFS** | Công ty Cổ phần Dịch vụ Kỹ thuật Mobifone | Dịch vụ viễn thông | ✅ Pass | ✅ Pass (LNST 20.3 / 13.5 / 16.0 tỷ) | ✅ Pass (Dịch vụ vận hành mạng MobiFone) | ✅ Pass (ROE >= 10% 2021-2023) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1136 | **MGC** | Công ty cổ phần Địa chất mỏ - TKV | Khoan thăm dò | ✅ Pass | ✅ Pass (LNST 5.7 / 3.1 / 7.3 tỷ) | ✅ Pass (Dịch vụ nội bộ TKV) | ❌ Loại (ROE 2021-2025 2.4% - 6.4%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1137 | **MGG** | Tổng Công ty Đức Giang - Công ty Cổ phần | May mặc xuất khẩu | ✅ Pass | ✅ Pass (LNST 23.2 / 26.5 / 31.8 tỷ) | ✅ Pass (May FOB xuất khẩu) | ✅ Pass (ROE 10-16% 5/5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1138 | **MGR** | Công ty cổ phần Tập đoàn Mgroup | BĐS khu đô thị | ❌ Loại (BĐS dân dụng) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1139 | **MH3** | Công ty Cổ phần Khu công nghiệp Cao Su Bình Long | BĐS KCN | ✅ Pass (Ngoại lệ KCN) | ✅ Pass (LNST 45.2 / 45.8 / 42.8 tỷ) | ✅ Pass (Chủ đầu tư hạ tầng KCN) | ✅ Pass (ROE >= 10% 2021-2023) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1140 | **MIC** | Công ty Cổ phần Kỹ nghệ Khoáng sản Quảng Nam | Khoáng sản phi kim | ✅ Pass (Có mỏ) | ✅ Pass (LNST 10.8 / 10.4 / 1.5 tỷ) | ✅ Pass (Ngoại lệ tài nguyên) | ✅ Pass (ROE >= 10% 2022-2024) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1141 | **MIE** | Tổng Công ty Máy và Thiết bị Công nghiệp - CTCP | Cơ khí công nghiệp | ✅ Pass | ✅ Pass (LNST 7.1 / 8.0 / 14.8 tỷ) | — | ❌ Loại (ROE 2021-2025 0.0% - 1.0%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1142 | **MKP** | Công ty Cổ phần Hóa - Dược phẩm Mekophar | Dược phẩm | ✅ Pass | ✅ Pass (LNST 25.1 / 40.8 / 4.3 tỷ) | — | ❌ Loại (ROE 2021-2025 0.3% - 3.3%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 
 ---
 

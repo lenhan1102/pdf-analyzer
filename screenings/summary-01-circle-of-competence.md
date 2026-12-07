@@ -311,7 +311,7 @@
 | 311 | `MBT` | Công ty cổ phần Bất động sản cho thuê Minh Bảo Tín | UPCOM | Cho thuê 2 sàn văn phòng | BĐS cho thuê quy mô nhỏ (doanh thu ~3-4 tỷ/năm); ROE dưới 4%, lỗ 2025 | 07/12/2026 |
 | 312 | `MCG` | Công ty Cổ phần Năng Lượng và Bất động sản MCG | UPCOM | Xây lắp, BĐS, cơ khí (MECO) | Xây lắp + BĐS; lỗ 4/5 năm 2021-2025, lỗ lũy kế -448.9 tỷ | 07/12/2026 |
 | 313 | `MEC` | Công ty Cổ phần Cơ khí - lắp máy Sông Đà | UPCOM (hạn chế GD) | Cơ khí lắp máy thủy điện (Sông Đà) | Nhà thầu lắp máy; lỗ 7 năm liên tiếp, vốn CSH âm -258.6 tỷ | 07/12/2026 |
-| 314 | `MGR` | Công ty cổ phần Tập đoàn Mgroup | UPCOM | Bất động sản và Xây dựng | Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực. | 13/09/2026 |
+| 314 | `MGR` | Công ty cổ phần Tập đoàn Mgroup | UPCOM | Khu đô thị Nam Hòa (Cửa Lò), môi giới BĐS | BĐS dân dụng; lỗ 5 năm liên tiếp 2021-2025, doanh thu còn 2-10 tỷ/năm | 07/12/2026 |
 | 315 | `MVC` | Công ty Cổ phần Vật liệu và Xây dựng Bình Dương | UPCOM | Bất động sản và Xây dựng | Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực. | 13/09/2026 |
 | 316 | `NAC` | Công ty Cổ phần Tư vấn Xây dựng Tổng hợp | UPCOM | Bất động sản và Xây dựng | Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực. | 13/09/2026 |
 | 317 | `ND2` | Công ty Cổ phần Đầu tư Phát triển điện Miền Bắc 2 | UPCOM | Bất động sản và Xây dựng | Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực. | 13/09/2026 |

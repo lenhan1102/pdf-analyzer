@@ -14501,3 +14501,73 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Biên ròng mỏng, dòng tiền thất thường:** Biên ròng chỉ ~1,4% – 1,9%; ROE 2023 sát ngưỡng (10,1%). CFO dao động mạnh (-196,6 đến 188,6 tỷ VNĐ) theo phải thu và tồn kho đơn hàng; nợ ngắn hạn 604,6 tỷ VNĐ (~69% tổng tài sản, chủ yếu phải trả và người mua trả trước). Doanh thu 2025 thấp hơn 2019 (2.545,7 tỷ VNĐ) ~35%. Phụ thuộc thuế quan Mỹ.
 - **Hành động tiếp theo:** Theo dõi đơn hàng xuất khẩu Mỹ sau thuế đối ứng và kết quả 2026.
 - **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 448. MH3 - Công ty Cổ phần Khu công nghiệp Cao su Bình Long
+- **Mã cổ phiếu:** `MH3` (Sàn UPCOM — 182/272 phiên có khớp lệnh, khối lượng nhỏ)
+- **Ngành nghề niêm yết:** BĐS khu công nghiệp / Chủ đầu tư KCN Minh Hưng III (291,43 ha, Bình Phước); cổ đông chính là Cao su Bình Long và KCN Nam Tân Uyên (hệ thống Tập đoàn Cao su Việt Nam – VRG); 72 lao động
+- **Hoạt động kinh doanh chính:** Thành lập cuối 2007; cho thuê đất KCN thu tiền một lần (ghi nhận dần), cung cấp hạ tầng, nước và dịch vụ KCN. Vốn điều lệ tăng từ 120 lên 240 tỷ VNĐ năm 2023.
+- **Luận điểm cốt lõi:**
+  - **Ngoại lệ BĐS KCN (Bước 1):** Doanh thu đến từ cho thuê đất KCN và dịch vụ hạ tầng, không phải BĐS dân dụng.
+  - **ROE ≥ 10% trong 3/5 năm:** 16,4% / 19,6% / 10,7% / 7,8% / 7,2% (2021 – 2025, tính trên toàn bộ vốn CSH 14000; nếu loại nguồn kinh phí/quỹ khác 14300 thì 2021 – 2023 là 20,2% / 23,7% / 11,8%).
+  - **Tiền mặt dồi dào, không vay dài hạn:** Tiền gửi 817,6 tỷ VNĐ cuối 2025 (~68% tổng tài sản), chủ yếu là tiền thuê đất khách hàng trả trước (doanh thu chưa thực hiện dài hạn ~563 tỷ VNĐ). Cổ tức đều ~38,7 tỷ VNĐ/năm (~1.600 VNĐ/cp).
+  - **9T/2026 tăng nhẹ:** LNST 37,2 tỷ VNĐ (9T/2025: 34,7 tỷ VNĐ).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | Doanh thu tài chính | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 72,6 | 42,1% | 29,6 | 41,5 | 239,2 | **16,4%** | -69,1 |
+  | 2022 | 82,3 | 43,9% | 30,8 | 48,9 | 259,0 | **19,6%** | 66,8 |
+  | 2023 | 154,5 | 23,8% | 41,1 | 45,2 | 589,0 | **10,7%** | 12,0 |
+  | 2024 | 93,6 | 39,8% | 39,4 | 45,8 | 591,6 | 7,8% | -73,1 |
+  | 2025 | 97,8 | 32,2% | 38,5 | 42,8 | 591,3 | 7,2% | 4,1 |
+  | 9T/2026 | 82,7 | 29,0% | 33,8 | 37,2 | 555,3 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~12,7x** (LNST 4 quý Q4/2025 – Q3/2026: 45,2 tỷ VNĐ; EPS ~1.880 VNĐ/cp trên 24 triệu cp)
+  - **P/B:** **~1,04x** (Giá 24.000 VNĐ/cp so với BVPS ~23.140 VNĐ/cp tại 30/09/2026); vốn hóa ~576 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn theo ngoại lệ BĐS KCN.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 45,2 / 45,8 / 42,8 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Chủ đầu tư hạ tầng KCN, biên gộp 24 – 44%.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% trong 2021 – 2023.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **ROE giảm sau tăng vốn, lợi nhuận dựa nhiều vào lãi tiền gửi:** Sau khi vốn CSH tăng từ 259 lên 589 tỷ VNĐ năm 2023, ROE chỉ còn 7 – 8%. Doanh thu tài chính (~38 tỷ VNĐ/năm) chiếm ~70% lợi nhuận trước thuế 2025 — lợi nhuận phụ thuộc lãi suất tiền gửi trên tiền thuê đất nhận trước. Quỹ đất còn lại để cho thuê chưa được xác minh. Thay Chủ tịch HĐQT (06/2026) và Tổng Giám đốc (08/2026).
+- **Hành động tiếp theo:** Xác minh tỷ lệ lấp đầy, diện tích đất còn cho thuê và kế hoạch mở rộng KCN.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 449. MIC - Công ty Cổ phần Kỹ nghệ Khoáng sản Quảng Nam
+- **Mã cổ phiếu:** `MIC` (Sàn HNX — 254/272 phiên có khớp lệnh, khối lượng rất nhỏ; bị đưa vào danh sách không được giao dịch ký quỹ 09/2026)
+- **Ngành nghề niêm yết:** Khoáng sản phi kim / Khai thác, chế biến cát trắng Thăng Bình (silica), bột fenspat, tràng thạch Đại Lộc (thương hiệu MINCO) cho ngành kính, gốm sứ; xuất khẩu Nhật Bản, Hàn Quốc, Trung Quốc, Thái Lan; 96 lao động
+- **Hoạt động kinh doanh chính:** Chuyển đổi từ doanh nghiệp nhà nước Công ty Công nghiệp Miền Trung, cổ phần hóa 2005. Vốn điều lệ tăng từ 55,4 lên 85,8 tỷ VNĐ (09/2025, phát hành từ lợi nhuận giữ lại).
+- **Luận điểm cốt lõi:**
+  - **Qua Bước 1 – 3 theo ngoại lệ tài nguyên:** Công ty sở hữu mỏ cát trắng và fenspat (cùng tiền lệ KCB; khác LMC là trung gian không có mỏ).
+  - **ROE ≥ 10% trong 3/5 năm:** 7,7% / 20,5% / 14,2% / 12,0% / 1,6% (2021 – 2025).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 138,1 | 22,7% | 4,2 | 58,1 | 7,7% | 11,1 |
+  | 2022 | 150,1 | 31,3% | 13,1 | 70,7 | **20,5%** | 35,2 |
+  | 2023 | 180,4 | 23,8% | 10,8 | 81,4 | **14,2%** | -17,6 |
+  | 2024 | 230,4 | 20,3% | 10,4 | 91,9 | **12,0%** | 7,6 |
+  | 2025 | 189,4 | 13,2% | 1,5 | 93,2 | 1,6% | 15,2 |
+  | 9T/2026 | 70,0 | **âm (-19,5 tỷ)** | **-35,2** | 58,0 | — | 26,2 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~44,5x** theo LNST 2025 (1,5 tỷ VNĐ); 4 quý gần nhất lỗ -42,2 tỷ VNĐ nên P/E TTM âm.
+  - **P/B:** **~1,12x** (Giá 7.600 VNĐ/cp so với BVPS ~6.760 VNĐ/cp tại 30/09/2026); vốn hóa ~65 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Khoáng sản công nghiệp có mỏ riêng (không phải VLXD đại trà).
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 10,8 / 10,4 / 1,5 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn theo ngoại lệ sở hữu tài nguyên (tiền lệ KCB).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% trong 2022 – 2024.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Hoạt động sụp đổ từ Q4/2025:** Lỗ gộp 4 quý liên tiếp, lỗ ròng Q4/2025 – Q3/2026 tổng -42,2 tỷ VNĐ; vốn CSH giảm từ 100,3 (30/09/2025) còn 58,0 tỷ VNĐ (-42%). Doanh thu Q3/2026 chỉ 20,5 tỷ VNĐ, giảm 67,3% so với cùng kỳ; công ty giải trình "tiêu thụ gặp nhiều khó khăn" trong khi vẫn gánh chi phí cố định ([Giải trình 47/CV-MIC](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-11-02/000000017000188_MIC_Giai_trinh_CBTT__Quy_III.2026_Hop_nhat_KS.pdf)). Ngày 14/08/2026 HĐQT giải thể 3 chi nhánh gồm **XN Cát Thăng Bình** (mảng cát trắng cốt lõi) và XN Vàng Punếp ([Nghị quyết 10/NQ2026-HĐQT](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-08-18/000000016762608_MIC_CBTT_giai_the_cac_chi_nhanh_KS.pdf)). Nếu 2026 lỗ cả năm, hồ sơ cần xét lại; tính chất "sở hữu tài nguyên" cũng cần xác minh lại sau khi giải thể xí nghiệp cát.
+- **Hành động tiếp theo:** Xác minh tình trạng giấy phép mỏ cát Thăng Bình, lý do giải thể chi nhánh và kế hoạch tái cấu trúc.
+- **Ngày tốt nghiệp phễu:** 2026-12-07

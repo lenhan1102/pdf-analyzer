@@ -3539,11 +3539,13 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 314. MGR - Công ty cổ phần Tập đoàn Mgroup
-- **Mã cổ phiếu:** `MGR` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `MGR` (Sàn UPCOM — 90/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** BĐS dân dụng / Tiền thân CTCP Công nghệ Truyền thông Maitech (2013): tư vấn, môi giới, kinh doanh BĐS; dự án Khu đô thị Nam Hòa (Cửa Lò, Nghệ An, 29.920 m²) qua công ty con; khảo sát quy hoạch khu đô thị tại Đắk Nông, Lai Châu; 33 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **BĐS dân dụng, phân lô khu đô thị**, ngoài Vòng tròn năng lực.
+  - **Cũng rớt Bước 2:** Lỗ 5 năm liên tiếp 2021 – 2025 (LNST mẹ -13,5 / -22,5 / -16,6 / -17,0 / -15,4 tỷ VNĐ); 9T/2026 lỗ -6,4 tỷ VNĐ. Doanh thu giảm từ 117,3 (2020) còn 1,9 – 9,9 tỷ VNĐ/năm; lỗ lũy kế -71,2 tỷ VNĐ trên vốn điều lệ 200 tỷ VNĐ.
+  - Định giá: Giá 5.200 VNĐ/cp, vốn hóa ~104 tỷ VNĐ, P/B ~0,81x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 

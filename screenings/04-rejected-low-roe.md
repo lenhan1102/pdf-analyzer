@@ -5149,20 +5149,52 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 265. MIE - Tổng Công ty Máy và Thiết bị Công nghiệp - CTCP
-- **Mã cổ phiếu:** `MIE` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
+- **Mã cổ phiếu:** `MIE` (Sàn UPCOM — 40/272 phiên có khớp lệnh; **duy trì diện cảnh báo** 04/2026)
+- **Ngành nghề niêm yết:** Cơ khí – Thiết bị công nghiệp / Sản xuất máy bơm, quạt, kết cấu thép (thương hiệu HAMECO, COHAF, A47, Caric), tổng thầu EPC cung cấp thiết bị cho công trình công nghiệp, thầu phụ chế tạo cho dự án Ý, Nhật Bản, Hàn Quốc; 952 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass (giữ phân loại cũ; mảng tổng thầu EPC có thể xếp Bước 1 theo tiền lệ Lilama).
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST mẹ 2023 – 2025 lần lượt 7,1 / 8,0 / 14,8 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.220,8 | 11,0% | 0,0 | 1.418,1 | 0,0% | 1,5 |
+  | 2022 | 1.330,7 | 9,4% | -0,5 | 1.414,5 | 0,0% | 46,1 |
+  | 2023 | 1.351,7 | 12,7% | 7,1 | 1.414,8 | 0,5% | -23,4 |
+  | 2024 | 1.614,1 | 10,2% | 8,0 | 1.411,6 | 0,6% | -37,1 |
+  | 2025 | 1.624,8 | 11,7% | 14,8 | 1.417,1 | 1,0% | 10,1 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.4%, 0.0%, 0.5%, 0.6%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 chỉ 0,0% – 1,0%: chi phí quản lý (~100 – 128 tỷ VNĐ/năm) và lãi vay (30 – 48 tỷ VNĐ/năm) ăn gần hết lợi nhuận gộp. 9T/2026 LNST mẹ 6,0 tỷ VNĐ.
+  - Vốn lưu động phình to: tồn kho tăng từ 535,2 (2021) lên 855,5 tỷ VNĐ (30/09/2026); vay ngắn hạn 530,3 tỷ VNĐ; lỗ lũy kế -34,5 tỷ VNĐ.
+  - Định giá: Giá 5.000 VNĐ/cp, vốn hóa ~709 tỷ VNĐ, P/B ~0,50x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 266. MKP - Công ty Cổ phần Hóa - Dược phẩm Mekophar
-- **Mã cổ phiếu:** `MKP` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Y tế
+- **Mã cổ phiếu:** `MKP` (Sàn UPCOM — 196/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Dược phẩm / Tiền thân Xí nghiệp Dược phẩm Trung ương 24, một trong các doanh nghiệp dược đầu tiên đạt GMP-WHO; hơn 300 sản phẩm (kháng sinh bột tiêm, dịch truyền, beta-lactam), bán qua kênh bệnh viện và nhà phân phối; 661 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 25,1 / 40,8 / 4,3 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.129,8 | 18,6% | 15,9 | 1.249,1 | 1,3% | -55,4 |
+  | 2022 | 1.192,1 | 29,3% | 41,7 | 1.267,6 | 3,3% | -77,0 |
+  | 2023 | 904,7 | 29,6% | 25,1 | 1.260,9 | 2,0% | 80,0 |
+  | 2024 | 919,6 | 27,0% | 40,8 | 1.284,7 | 3,2% | -2,9 |
+  | 2025 | 939,0 | 26,4% | 4,3 | 1.269,5 | 0,3% | 64,8 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (3.1%, 1.3%, 2.0%, 3.2%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 chỉ 0,3% – 3,3%: vốn CSH ~1.270 tỷ VNĐ (gấp ~5 lần vốn điều lệ 255,5 tỷ VNĐ) nhưng LNST chỉ 4 – 42 tỷ VNĐ/năm; chi phí bán hàng và quản lý (~257 tỷ VNĐ năm 2025) ăn gần hết lợi nhuận gộp.
+  - Năm 2025 lỗ 3 quý đầu, chỉ có lãi nhờ Q4 (43,5 tỷ VNĐ); 9T/2026 LNST ~0,4 tỷ VNĐ. Tồn kho 630,0 tỷ VNĐ (30/09/2026), gần 70% doanh thu năm.
+  - Định giá: Giá 25.000 VNĐ/cp, vốn hóa ~639 tỷ VNĐ, P/B ~0,50x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
