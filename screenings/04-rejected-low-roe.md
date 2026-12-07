@@ -5099,20 +5099,52 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 263. MES - Công ty cổ phần Cơ điện Công trình
-- **Mã cổ phiếu:** `MES` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Chưa phân loại
+- **Mã cổ phiếu:** `MES` (Sàn UPCOM — **0/272 phiên có khớp lệnh**; duy trì diện hạn chế giao dịch và bị đưa vào diện cảnh báo 03/2026)
+- **Ngành nghề niêm yết:** Dịch vụ công ích – Xây lắp / Tiền thân Công ty Cơ điện công trình Hà Nội (1992): dịch vụ công ích, môi trường, xây lắp; đầu tư dự án gạch block Sài Đồng, nhà tang lễ Hoàn Vũ (Thanh Trì), nhà cho thuê 23 Phan Chu Trinh; 25 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass (giữ phân loại cũ; mảng xây lắp và dự án BĐS cho thuê có thể xếp Bước 1).
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt -8,0 / -0,8 / 0,2 tỷ VNĐ (năm 2025 có lãi nhờ doanh thu tài chính 5,6 tỷ VNĐ).
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 2,3 | -1,3 | 171,8 | -0,7% | -0,4 |
+  | 2022 | 2,2 | -0,1 | 171,8 | 0,0% | -7,6 |
+  | 2023 | 6,0 | -8,0 | 163,7 | -4,8% | 0,8 |
+  | 2024 | 3,4 | -0,8 | 163,0 | -0,5% | -3,3 |
+  | 2025 | 2,0 | 0,2 | 163,2 | 0,1% | -2,8 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-4.9%, -0.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ -4,8% đến 0,1%; doanh thu chỉ 2 – 6 tỷ VNĐ/năm trên vốn điều lệ 186 tỷ VNĐ. 9T/2026 LNST ~0 tỷ VNĐ.
+  - Vốn chủ chủ yếu nằm trong dự án và khoản đầu tư không sinh lời; khoản đầu tư liên kết 30,7 tỷ VNĐ không còn trên sổ cuối 2025.
+  - Định giá: Giá tham chiếu 10.000 VNĐ/cp (không có giao dịch), P/B ~1,14x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 264. MGC - Công ty cổ phần Địa chất mỏ - TKV
-- **Mã cổ phiếu:** `MGC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Năng lượng
+- **Mã cổ phiếu:** `MGC` (Sàn UPCOM — 264/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Năng lượng – Dịch vụ mỏ / Khoan thăm dò địa chất cho các mỏ than, khoáng sản thuộc Tập đoàn TKV (Vinacomin); tiền thân Đoàn thăm dò 9 (1958); 667 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass (dịch vụ thăm dò cho TKV).
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 5,7 / 3,1 / 7,3 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass (dịch vụ nội bộ TKV, ít cạnh tranh).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 282,6 | 13,4% | 2,7 | 111,1 | 2,4% | 28,6 |
+  | 2022 | 331,9 | 14,3% | 5,4 | 113,8 | 4,8% | 2,3 |
+  | 2023 | 347,0 | 16,3% | 5,7 | 114,1 | 5,0% | 37,4 |
+  | 2024 | 327,0 | 15,6% | 3,1 | 111,5 | 2,7% | 3,3 |
+  | 2025 | 430,0 | 15,6% | 7,3 | 115,7 | 6,4% | 8,1 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (4.7%, 2.4%, 5.0%, 2.8%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ 2,4% đến 6,4%: chi phí quản lý (33 – 55 tỷ VNĐ/năm) ăn gần hết lợi nhuận gộp; LNST gần như chia hết hằng năm nên vốn CSH đứng yên quanh vốn điều lệ 108 tỷ VNĐ.
+  - Phải thu 207,4 tỷ VNĐ (~67% tổng tài sản, chủ yếu từ các mỏ TKV); vay ngắn hạn 63,9 tỷ VNĐ.
+  - Định giá: Giá 9.000 VNĐ/cp, vốn hóa ~97 tỷ VNĐ, P/B ~0,84x, P/E ~13,3x (2025).
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

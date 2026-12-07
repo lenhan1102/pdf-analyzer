@@ -14393,3 +14393,111 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Qua phễu nhờ hai ngoại lệ, hiệu quả thực tế rất thấp:** Chỉ năm 2021 (đỉnh chu kỳ giá MDF) có ROE ≥ 10%; 2022 – 2025 ROE dưới 1,5%, biên gộp giảm dần xuống 8,6%. ROE 4 quý gần nhất chỉ ~2,4%; CFO 2025 và 9T/2026 gần như bằng 0. Ván MDF cạnh tranh trực tiếp với hàng Trung Quốc, Thái Lan.
 - **Hành động tiếp theo:** Theo dõi biên gộp và giá MDF xuất khẩu; kế hoạch thoái vốn của VRG (nếu có).
 - **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 445. MEF - Công ty Cổ phần MEINFA
+- **Mã cổ phiếu:** `MEF` (Sàn UPCOM — **chỉ 3/272 phiên có khớp lệnh**, mỗi phiên 100 cp; 1 giao dịch thỏa thuận 21.491 cp ngày 06/05/2026 ở giá ~1.800 VNĐ/cp)
+- **Ngành nghề niêm yết:** Y tế – Cơ khí chính xác / Sản xuất dụng cụ y tế inox (dụng cụ phẫu thuật, nha khoa), dụng cụ làm vườn, thú y; xuất khẩu sang Nhật Bản, Pháp, Đài Loan, Đức, Ý, Mỹ, Hàn Quốc; nhà máy 44.196 m² tại Thái Nguyên; 484 lao động
+- **Hoạt động kinh doanh chính:** Thành lập 1975, 4 công ty con 100% vốn (Vạn Xuân – khuôn mẫu; Cơ Khí; Tam Hữu; Cơ Điện). Vốn điều lệ 41,4 tỷ VNĐ, 4.135.097 cp lưu hành ([BCTN 2025, tr. 3-5](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-14/000000016132553_Baao_cao_thuong_nien_2025_MEF.pdf)).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 19% cả 5 năm:** 25,6% / 21,6% / 19,1% / 21,7% / 19,8% (2021 – 2025), không dùng nợ vay từ 2021.
+  - **Lợi nhuận thành tiền:** CFO 2021 – 2025 luôn ≥ LNST (tổng 253,9 tỷ VNĐ so với LNST 196,6 tỷ VNĐ); tiền và tiền gửi 125,8 tỷ VNĐ cuối 2025 (~42% tổng tài sản).
+  - **Cổ tức cao, đều:** Chi 14 – 20 tỷ VNĐ/năm (~4.900 VNĐ/cp năm 2025), tỷ lệ chi trả 40 – 50% lợi nhuận; mục tiêu cổ tức 3.000 – 4.000 VNĐ/cp.
+  - **Lãnh đạo mua vào:** Tổng Giám đốc Trần Văn Hùng mua 8.766 cp (04/2026) và 36.712 cp (05/2026); Trưởng BKS mua 8.666 cp.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 368,6 | 22,8% | 37,4 | 155,7 | **25,6%** | 48,8 |
+  | 2022 | 370,0 | 21,9% | 35,7 | 174,2 | **21,6%** | 36,6 |
+  | 2023 | 325,1 | 23,9% | 34,8 | 190,9 | **19,1%** | 40,5 |
+  | 2024 | 380,4 | 24,4% | 44,0 | 214,7 | **21,7%** | 64,5 |
+  | 2025 | 400,8 | 24,5% | 44,7 | 236,0 | **19,8%** | 63,6 |
+  | 9T/2026 | 498,2 (tổng DT các đơn vị, chưa loại trừ nội bộ) | — | 34,7 | — | — | — |
+
+  *9T/2026 và kế hoạch theo [Nghị quyết HĐQT 10/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-16/000000016935479_KQ_SXKD_2027_.2.pdf): dự kiến lợi nhuận 2026 ~42,6 tỷ VNĐ, kế hoạch 2027 41,5 tỷ VNĐ.*
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~0,2x** (EPS 2025 ~10.800 VNĐ/cp trên giá danh nghĩa 2.100 VNĐ/cp)
+  - **P/B:** **~0,04x** (BVPS ~57.100 VNĐ/cp cuối 2025); vốn hóa danh nghĩa ~8,7 tỷ VNĐ, thấp hơn 14 lần lượng tiền mặt ròng.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất dụng cụ y tế, cơ khí chính xác xuất khẩu.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 34,8 / 44,0 / 44,7 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sản phẩm thương hiệu riêng, biên gộp 22 – 25% ổn định; P/B ~0,04.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 19% cả 5/5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Giá thị trường không đại diện:** Cả năm chỉ 3 phiên khớp 100 cp và 1 giao dịch thỏa thuận ~1.800 VNĐ/cp, thấp hơn cả cổ tức tiền mặt một năm (~4.900 VNĐ/cp). Cổ đông cá nhân nắm 98,82%, cổ đông lớn 40,44% — cổ phiếu gần như không có nguồn cung tự do. P/E và P/B ở trên chỉ mang tính danh nghĩa; nhà đầu tư bên ngoài khó mua được ở giá này.
+  - Doanh thu xuất khẩu chịu cạnh tranh giá từ các nhà sản xuất Pakistan, Trung Quốc; công ty tự nêu thị trường Âu, Mỹ, Nhật giảm sức mua trong 2026.
+- **Hành động tiếp theo:** Xác minh danh sách cổ đông lớn và lý do giá giao dịch thấp bất thường.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 446. MFS - Công ty Cổ phần Dịch vụ Kỹ thuật Mobifone
+- **Mã cổ phiếu:** `MFS` (Sàn UPCOM — 272/272 phiên có khớp lệnh, khối lượng nhỏ; bị đưa vào rồi đưa ra khỏi diện cảnh báo trong 07/2026)
+- **Ngành nghề niêm yết:** Dịch vụ viễn thông / Tổng đài chăm sóc khách hàng, vận hành – bảo dưỡng trạm phát sóng và truyền dẫn viba cho MobiFone; 2.379 lao động
+- **Hoạt động kinh doanh chính:** Thành lập 2008 bởi VNPT, MobiFone, Thiên Việt, PTF, TST; giao dịch UPCOM từ 04/2019. Vốn điều lệ 70,6 tỷ VNĐ; 3 chi nhánh miền Bắc, Trung, Nam (thành lập 07/2025).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 3/5 năm:** 14,5% / 11,4% / 11,0% / 7,7% / 9,5% (2021 – 2025).
+  - **Không vay nợ, tiền nhiều:** Tiền và tiền gửi 102,8 tỷ VNĐ cuối 2025 (~43% tổng tài sản, ~59% vốn hóa).
+  - **Cổ tức đều:** Chi ~17 tỷ VNĐ/năm (~2.400 VNĐ/cp).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 459,1 | 9,9% | 27,5 | 190,4 | **14,5%** | 24,8 |
+  | 2022 | 413,2 | 9,2% | 21,5 | 188,4 | **11,4%** | 14,9 |
+  | 2023 | 396,9 | 8,0% | 20,3 | 181,7 | **11,0%** | -2,3 |
+  | 2024 | 372,2 | 7,4% | 13,5 | 171,7 | 7,7% | -17,1 |
+  | 2025 | 403,5 | 7,4% | 16,0 | 164,2 | 9,5% | 4,0 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~10,9x** (LNST 2025: 16,0 tỷ VNĐ; EPS ~2.270 VNĐ/cp trên 7,06 triệu cp)
+  - **P/B:** **~1,07x** (Giá 24.800 VNĐ/cp so với BVPS ~23.250 VNĐ/cp cuối 2025); vốn hóa ~175 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ kỹ thuật viễn thông.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 20,3 / 13,5 / 16,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn (giữ phân loại cũ): Dịch vụ vận hành mạng và tổng đài có hợp đồng dài hạn với MobiFone, không phải sản phẩm hàng hóa đại trà.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% trong 2021 – 2023.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Hiệu quả đang đi xuống, phụ thuộc một khách hàng:** Biên gộp giảm từ 9,9% xuống 7,4%; ROE 2024 – 2025 dưới 10%. Cổ tức (~17 tỷ VNĐ/năm) vượt LNST nên vốn CSH giảm liên tục. CFO âm 2023 – 2024 do phải thu MobiFone (122 tỷ VNĐ, ~51% tổng tài sản). Biên gộp ~7% cho thấy bản chất gần với cung ứng lao động thuê ngoài — có thể xem xét lại Bước 3 (P/B ~1,07 ≥ 0,5).
+  - Cổ đông lớn Công ty hữu hạn công nghiệp Hồng Đạt thay đổi sở hữu 3 lần trong 04 – 06/2026.
+- **Hành động tiếp theo:** Xác minh tỷ trọng doanh thu từ MobiFone, thời hạn hợp đồng và lý do bị cảnh báo 07/2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 447. MGG - Tổng Công ty Đức Giang - Công ty Cổ phần
+- **Mã cổ phiếu:** `MGG` (Sàn UPCOM — 83/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Hàng tiêu dùng – Dệt may / May mặc xuất khẩu (sơ mi, jacket, quần, đồng phục, bảo hộ lao động) sang Mỹ, EU, Hàn Quốc, Trung Quốc, Nhật Bản, Canada; 9 xí nghiệp tại Hà Nội, Bắc Ninh, Hà Nam, Thái Bình, Thanh Hóa, Hòa Bình; 1.305 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Xí nghiệp May Đức Giang (1989), cổ phần hóa 2005, giao dịch UPCOM từ 11/2017. Vốn điều lệ 90 tỷ VNĐ; doanh thu 1.500 – 2.000 tỷ VNĐ/năm.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5 năm:** 12,7% / 16,1% / 10,1% / 10,9% / 12,3% (2021 – 2025).
+  - **Tiền ròng dương:** Tiền và tiền gửi 332,4 tỷ VNĐ cuối 2025, vay ngắn hạn chỉ 87,7 tỷ VNĐ; tiền ròng ~245 tỷ VNĐ, lớn hơn vốn hóa.
+  - Cùng nhóm may xuất khẩu đã vào File 5 (M10, BDG, BMG, HNI).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.915,4 | 14,7% | 27,9 | 220,1 | **12,7%** | -196,6 |
+  | 2022 | 1.988,7 | 12,8% | 36,1 | 226,7 | **16,1%** | 182,6 |
+  | 2023 | 1.765,0 | 12,1% | 23,2 | 232,6 | **10,1%** | 47,5 |
+  | 2024 | 1.534,0 | 13,7% | 26,5 | 253,4 | **10,9%** | -85,1 |
+  | 2025 | 1.660,7 | 14,0% | 31,8 | 265,0 | **12,3%** | 188,6 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~6,7x** (LNST 2025: 31,8 tỷ VNĐ; EPS ~3.530 VNĐ/cp trên 9 triệu cp)
+  - **P/B:** **~0,81x** (Giá 23.800 VNĐ/cp so với BVPS ~29.450 VNĐ/cp cuối 2025); vốn hóa ~214 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: May mặc xuất khẩu.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 23,2 / 26,5 / 31,8 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: May FOB xuất khẩu, cùng tiền lệ M10, BDG, BMG.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5/5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Biên ròng mỏng, dòng tiền thất thường:** Biên ròng chỉ ~1,4% – 1,9%; ROE 2023 sát ngưỡng (10,1%). CFO dao động mạnh (-196,6 đến 188,6 tỷ VNĐ) theo phải thu và tồn kho đơn hàng; nợ ngắn hạn 604,6 tỷ VNĐ (~69% tổng tài sản, chủ yếu phải trả và người mua trả trước). Doanh thu 2025 thấp hơn 2019 (2.545,7 tỷ VNĐ) ~35%. Phụ thuộc thuế quan Mỹ.
+- **Hành động tiếp theo:** Theo dõi đơn hàng xuất khẩu Mỹ sau thuế đối ứng và kết quả 2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-07

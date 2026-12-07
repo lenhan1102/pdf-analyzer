@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,132 / 1,641** mã (**68.98%** — Đã rà soát chi tiết đến mã `MEC`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,137 / 1,641** mã (**69.29%** — Đã rà soát chi tiết đến mã `MGG`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **429** mã (26.14%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **39** mã (2.38%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **30** mã (1.83%)
@@ -1179,6 +1179,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1130 | **MDA** | Công ty Cổ phần Môi trường Đô thị Đông Anh | Môi trường đô thị | ✅ Pass | ✅ Pass (LNST 2.2 / 2.5 / 4.2 tỷ) | ✅ Pass (Dịch vụ công ích độc quyền) | ✅ Pass (ROE >= 10% 4/5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1131 | **MDF** | Công ty cổ phần Gỗ MDF VRG Quảng Trị | Ván MDF | ✅ Pass | ✅ Pass (LNST -25.2 / 3.4 / 8.2 tỷ) | ✅ Pass (Ngoại lệ P/B 0.43) | ✅ Pass (ROE 2021 12.2%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1132 | **MEC** | Công ty Cổ phần Cơ khí - lắp máy Sông Đà | Lắp máy thủy điện | ❌ Loại (Nhà thầu lắp máy) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1133 | **MEF** | Công ty cổ phần MEINFA | Dụng cụ y tế | ✅ Pass | ✅ Pass (LNST 34.8 / 44.0 / 44.7 tỷ) | ✅ Pass (Thương hiệu riêng, biên gộp 22-25%) | ✅ Pass (ROE 19-26% 5/5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1134 | **MES** | Công ty cổ phần Cơ điện Công trình | Dịch vụ công ích, xây lắp | ✅ Pass | ✅ Pass (LNST -8.0 / -0.8 / 0.2 tỷ) | — | ❌ Loại (ROE 2021-2025 -4.8% - 0.1%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1135 | **MFS** | Công ty Cổ phần Dịch vụ Kỹ thuật Mobifone | Dịch vụ viễn thông | ✅ Pass | ✅ Pass (LNST 20.3 / 13.5 / 16.0 tỷ) | ✅ Pass (Dịch vụ vận hành mạng MobiFone) | ✅ Pass (ROE >= 10% 2021-2023) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1136 | **MGC** | Công ty cổ phần Địa chất mỏ - TKV | Khoan thăm dò | ✅ Pass | ✅ Pass (LNST 5.7 / 3.1 / 7.3 tỷ) | ✅ Pass (Dịch vụ nội bộ TKV) | ❌ Loại (ROE 2021-2025 2.4% - 6.4%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1137 | **MGG** | Tổng Công ty Đức Giang - Công ty Cổ phần | May mặc xuất khẩu | ✅ Pass | ✅ Pass (LNST 23.2 / 26.5 / 31.8 tỷ) | ✅ Pass (May FOB xuất khẩu) | ✅ Pass (ROE 10-16% 5/5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 
