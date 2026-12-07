@@ -14571,3 +14571,174 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Hoạt động sụp đổ từ Q4/2025:** Lỗ gộp 4 quý liên tiếp, lỗ ròng Q4/2025 – Q3/2026 tổng -42,2 tỷ VNĐ; vốn CSH giảm từ 100,3 (30/09/2025) còn 58,0 tỷ VNĐ (-42%). Doanh thu Q3/2026 chỉ 20,5 tỷ VNĐ, giảm 67,3% so với cùng kỳ; công ty giải trình "tiêu thụ gặp nhiều khó khăn" trong khi vẫn gánh chi phí cố định ([Giải trình 47/CV-MIC](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-11-02/000000017000188_MIC_Giai_trinh_CBTT__Quy_III.2026_Hop_nhat_KS.pdf)). Ngày 14/08/2026 HĐQT giải thể 3 chi nhánh gồm **XN Cát Thăng Bình** (mảng cát trắng cốt lõi) và XN Vàng Punếp ([Nghị quyết 10/NQ2026-HĐQT](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-08-18/000000016762608_MIC_CBTT_giai_the_cac_chi_nhanh_KS.pdf)). Nếu 2026 lỗ cả năm, hồ sơ cần xét lại; tính chất "sở hữu tài nguyên" cũng cần xác minh lại sau khi giải thể xí nghiệp cát.
 - **Hành động tiếp theo:** Xác minh tình trạng giấy phép mỏ cát Thăng Bình, lý do giải thể chi nhánh và kế hoạch tái cấu trúc.
 - **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 450. MLC - Công ty Cổ phần Môi trường Đô thị Tỉnh Lào Cai
+- **Mã cổ phiếu:** `MLC` (Sàn UPCOM — **chỉ 1/272 phiên có khớp lệnh**, phiên gần nhất 03/09/2026; gần như không có thanh khoản)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Thu gom, vận chuyển, xử lý rác thải, chiếu sáng, cây xanh và dịch vụ vệ sinh môi trường cho TP. Lào Cai và các khu vực lân cận; 613 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Công ty Phục vụ Công cộng Thị xã Lào Cai (1993), cổ phần hóa 04/2016, giao dịch UPCOM từ 05/2017. Vốn điều lệ 41,7 tỷ VNĐ. Ngày 20/07/2026 VSDC chuyển 423.000 cp của 191 cổ đông từ hạn chế sang tự do chuyển nhượng ([CBTT 378/MTĐT-TCHC](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-07-23/000000016626923_Cong_bo_thong_tin_bat_thuong_S20260722091004380_Signed.pdf)).
+- **Luận điểm cốt lõi:**
+  - **Hợp đồng công ích địa phương ổn định:** Doanh thu tăng đều từ 129,7 (2021) lên 187,3 tỷ VNĐ (2025); biên gộp cải thiện từ 15,3% lên 20,8%.
+  - **ROE ≥ 10% trong 4/5 năm:** 9,3% / 20,1% / 21,5% / 33,0% / 30,5% (2021 – 2025). ROE 2021 bị kéo thấp vì vốn CSH giảm từ 151,1 xuống 52,8 tỷ VNĐ trong năm (tổng tài sản giảm tương ứng từ 185,3 xuống 83,9 tỷ VNĐ — nhiều khả năng do bàn giao tài sản/nguồn vốn nhà nước; chưa xác minh).
+  - **Không vay nợ, dòng tiền tốt:** Tiền mặt 51,6 tỷ VNĐ cuối 2025, không còn vay; CFO dương liên tục, cổ tức tiền mặt 5,4 – 6,8 tỷ VNĐ/năm.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; công ty không công bố BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 129,7 | 15,3% | 9,5 | 52,8 | 9,3% | 12,5 |
+  | 2022 | 143,9 | 15,7% | 11,0 | 56,6 | **20,1%** | 10,9 |
+  | 2023 | 157,4 | 15,3% | 12,6 | 60,5 | **21,5%** | 13,5 |
+  | 2024 | 181,2 | 17,7% | 22,1 | 73,6 | **33,0%** | 15,0 |
+  | 2025 | 187,3 | 20,8% | 23,7 | 82,0 | **30,5%** | 21,7 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~4,7x** (LNST 2025: 23,7 tỷ VNĐ; EPS ~5.690 VNĐ/cp trên 4,17 triệu cp)
+  - **P/B:** **~1,35x** (Giá 26.600 VNĐ/cp — giá khớp gần nhất 03/09/2026 — so với BVPS ~19.670 VNĐ/cp tại 31/12/2025); vốn hóa ~111 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ môi trường đô thị.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 12,6 / 22,1 / 23,7 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Nhà cung cấp dịch vụ công ích chủ lực của địa phương, biên gộp 15 – 21%.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% trong 2022 – 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Không có thanh khoản, phụ thuộc ngân sách tỉnh:** Chỉ 1 phiên có khớp lệnh trong 272 phiên, giá niêm yết không đại diện. Doanh thu phụ thuộc đơn giá và hợp đồng đặt hàng/đấu thầu dịch vụ công ích của UBND tỉnh Lào Cai; phải thu 61,0 tỷ VNĐ (~33% doanh thu). Lợi nhuận 2024 có 4,8 tỷ VNĐ thu nhập khác. Không công bố BCTC quý.
+- **Hành động tiếp theo:** Xác minh nguyên nhân vốn CSH giảm năm 2021, tỷ lệ sở hữu nhà nước và thời hạn hợp đồng dịch vụ công ích.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 451. MLS - Công ty Cổ phần Chăn nuôi - Mitraco
+- **Mã cổ phiếu:** `MLS` (Sàn UPCOM — 220/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Nông nghiệp / Chăn nuôi lợn giống và lợn thương phẩm tại Hà Tĩnh: 3.500 nái, trong đó 300 nái ông bà; sản lượng ~80.000 con lợn giống thương phẩm, hậu bị/năm; 3 cơ sở nái và hơn 30 trại thương phẩm liên kết; công nghệ chuyển giao từ Thái Lan; 143 lao động
+- **Hoạt động kinh doanh chính:** Tách ra từ Tổng Công ty Khoáng sản và Thương mại Hà Tĩnh (MITRACO — cổ đông lớn nhất), cổ phần hóa 2009. Vốn điều lệ 40 tỷ VNĐ ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-30/000000016044378_BAO_CAO_THUONG_NIEN_2025.pdf)).
+- **Luận điểm cốt lõi:**
+  - **Qua Bước 3 vì ở tầng con giống:** Sở hữu đàn nái ông bà và bán lợn giống/hậu bị cho các trại, không phải gia công nuôi thuê đơn thuần (cùng hướng tiền lệ DBC; khác BAF với >70% doanh thu là buôn nông sản thô).
+  - **ROE ≥ 10% trong 3/5 năm:** 10,3% / -34,7% / -117,4% / 111,6% / 59,0% (2021 – 2025). ROE 2024 – 2025 bị phóng đại do vốn CSH chỉ còn 11,9 tỷ VNĐ cuối 2023.
+  - **Hồi phục mạnh 2024 – 2025:** Giá lợn hơi cao giúp biên gộp lên 10,5 – 11,5%; LNST 30,1 và 35,2 tỷ VNĐ; xóa lỗ lũy kế (LNST chưa phân phối từ -54,4 tỷ VNĐ năm 2023 lên +10,9 tỷ VNĐ năm 2025); vay ngắn hạn giảm từ 34,1 còn 3,0 tỷ VNĐ.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; công ty không công bố BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 400,5 | 5,0% | 8,6 | 72,3 | **10,3%** | 1,5 |
+  | 2022 | 398,1 | -2,6% | -20,5 | 45,8 | -34,7% | -11,9 |
+  | 2023 | 347,1 | -7,3% | -33,9 | 11,9 | -117,4% | 0,9 |
+  | 2024 | 390,7 | 10,5% | 30,1 | 42,0 | **111,6%** | 22,6 |
+  | 2025 | 422,3 | 11,5% | 35,2 | 77,2 | **59,0%** | 37,8 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~1,6x** (LNST 2025: 35,2 tỷ VNĐ; EPS ~8.790 VNĐ/cp trên 4 triệu cp)
+  - **P/B:** **~0,71x** (Giá 13.700 VNĐ/cp ngày 02/12/2026 so với BVPS ~19.300 VNĐ/cp tại 31/12/2025); vốn hóa ~55 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Chăn nuôi.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt -33,9 / 30,1 / 35,2 tỷ VNĐ (không lỗ cả 3 năm).
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn có điều kiện: Nhà sản xuất con giống (nái ông bà), không phải gia công.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021, 2024 và 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Chu kỳ giá lợn khốc liệt, quy mô rất nhỏ:** Biên gộp dao động từ -7,3% đến 28,6% theo giá lợn hơi và dịch tả lợn châu Phi; 2022 – 2023 lỗ tổng -54,4 tỷ VNĐ, vốn CSH gần như về 0 (11,9 tỷ VNĐ cuối 2023). Lợn giống vẫn là hàng hóa nhận giá thị trường; thức ăn chăn nuôi (65% nguyên liệu nhập khẩu) chiếm phần lớn giá vốn. P/E 1,6x phản ánh lợi nhuận đỉnh chu kỳ, không phải mức bền vững. Không công bố BCTC quý nên chưa biết kết quả 2026; một thành viên HĐQT kiêm Phó Giám đốc và một thành viên BKS từ nhiệm 08/2026.
+- **Hành động tiếp theo:** Theo dõi BCTC 2026 khi giá lợn hơi điều chỉnh; xác minh tỷ trọng doanh thu lợn giống so với lợn thịt.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 452. MML - Công ty Cổ phần Masan MEATLife
+- **Mã cổ phiếu:** `MML` (Sàn UPCOM — 272/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Hàng tiêu dùng – Thực phẩm / Chuỗi thịt có thương hiệu thuộc Tập đoàn Masan: trang trại heo công nghệ cao, tổ hợp chế biến thịt mát MEATDeli (Hà Nam, Long An), thịt chế biến Ponnie, Heo Cao Bồi, thịt gà Masan; phân phối qua WinMart/WinMart+ và kênh truyền thống; 2.281 lao động
+- **Hoạt động kinh doanh chính:** Năm 2021 bán mảng thức ăn chăn nuôi (MNS Feed) cho De Heus và chuyển sang mô hình thịt có thương hiệu. Vốn điều lệ 3.451,1 tỷ VNĐ (30/09/2026).
+- **Luận điểm cốt lõi:**
+  - **Thương hiệu tiêu dùng, không phải đáy chuỗi giá trị:** Biên gộp tăng từ 7,2% (2022) lên 28,0% (2025) và 28,4% (9T/2026) nhờ thịt mát và thịt chế biến có thương hiệu.
+  - **ROE ≥ 10% chỉ trong 2 năm, cả hai đều có yếu tố tài chính:** 23,9% / -2,7% / -7,4% / 0,6% / 11,9% (2021 – 2025). ROE 2021 đến từ lãi bán mảng thức ăn chăn nuôi (doanh thu tài chính 1.520,6 tỷ VNĐ) nên **không tính** theo quy tắc lãi bất thường.
+  - **Năm 2025 đạt ROE 11,9%:** Theo giải trình, lợi nhuận tăng chủ yếu nhờ lãi gộp tăng 619 tỷ VNĐ; ngoài ra doanh thu tài chính thuần cải thiện 275 tỷ VNĐ nhờ giảm lãi vay và "tăng thu nhập tài chính khác" ([Giải trình 0103/2026/CV-MML](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-17/000000015988778_VI_GiaiTrinhLienQuanDenBCTC_2025.pdf.pdf)).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm & quý qua VNDirect Finfo; ROE tính trên vốn CSH của cổ đông công ty mẹ):**
+
+  | Năm | Doanh thu thuần | Biên gộp | Doanh thu tài chính | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 18.890,9 | 12,2% | 1.520,6 | 1.330,8 | 5.520,8 | 23,9% (lãi bất thường) | 167,0 |
+  | 2022 | 4.784,6 | 7,2% | 633,2 | -145,3 | 5.384,1 | -2,7% | 1.068,7 |
+  | 2023 | 6.984,4 | 15,1% | 224,3 | -385,5 | 4.998,6 | -7,4% | -437,0 |
+  | 2024 | 7.649,7 | 25,6% | 245,8 | 27,0 | 4.385,8 | 0,6% | 636,9 |
+  | 2025 | 9.230,1 | 28,0% | 467,2 | 563,0 | 5.061,4 | **11,9%** | 543,3 |
+  | 9T/2026 | 7.807,7 | 28,4% | 144,9 | 360,4 | 5.469,8 | — | 285,8 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~13,4x** theo LNST mẹ 2025 (EPS ~1.650 VNĐ/cp); **~15,8x TTM** (LNST mẹ Q4/2025 – Q3/2026: 485,7 tỷ VNĐ trên 345,1 triệu cp).
+  - **P/B:** **~1,40x** (Giá 22.200 VNĐ/cp ngày 07/12/2026 so với BVPS ~15.850 VNĐ/cp tại 30/09/2026); vốn hóa ~7.661 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Thực phẩm tiêu dùng có thương hiệu.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST mẹ 2023 – 2025 lần lượt -385,5 / 27,0 / 563,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Thịt mát, thịt chế biến có thương hiệu, biên gộp ~28%.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ⚠️ Đạt chuẩn tối thiểu, có điều kiện: Chỉ năm 2025 đạt ROE 11,9% (năm 2021 không tính vì lãi bất thường).
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **ROE 2025 phụ thuộc doanh thu tài chính đột biến nửa đầu năm:** Doanh thu tài chính Q1 và Q2/2025 là 142,5 và 233,2 tỷ VNĐ, trong khi 5 quý sau đó chỉ ~45 – 50 tỷ VNĐ/quý. Nếu loại phần vượt mức thường (~284 tỷ VNĐ), ROE 2025 chỉ còn ~5,9%; ROE TTM (Q4/2025 – Q3/2026) ~9,3%. LNST mẹ 9T/2026 giảm 17,7% so với cùng kỳ (360,4 so với 437,7 tỷ VNĐ) dù doanh thu tăng 14,9%; Q3/2026 LNST 98 tỷ VNĐ, chi phí bán hàng và quản lý tăng 22% ([Giải trình Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-23/000000016961980_CV_giai_trinh_bien_dong_vie.pdf)). Lỗ lũy kế -478,8 tỷ VNĐ cuối 2025; vay 3.270,8 tỷ VNĐ (30/09/2026). Nếu xác định được khoản thu nhập tài chính 2025 là một lần, MML phải chuyển sang Bước 4.
+- **Hành động tiếp theo:** Đọc thuyết minh doanh thu tài chính BCTC hợp nhất Q1 và Q2/2025 để xác định bản chất khoản thu nhập; theo dõi ROE cả năm 2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 453. MNB - Tổng Công ty May Nhà Bè - Công ty Cổ phần
+- **Mã cổ phiếu:** `MNB` (Sàn UPCOM — 125/272 phiên có khớp lệnh, khối lượng nhỏ)
+- **Ngành nghề niêm yết:** Dệt may / Sản xuất và xuất khẩu veston, sơ mi, quần âu cho Calvin Klein, Alfani (Mỹ), Betty Barclay (châu Âu), Full Mark (Nhật Bản); thương hiệu nội địa Novelty, Mattana, Den Celso với hơn 200 cửa hàng và đại lý; 12.821 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Xí nghiệp May Nhà Bè (1980); giao dịch UPCOM từ 04/2018. Vốn điều lệ 200 tỷ VNĐ; có nhiều công ty con với cổ đông thiểu số lớn (lợi ích CĐTS 160,4 tỷ VNĐ tại 30/09/2026).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 3/5 năm:** 3,5% / 30,7% / 8,4% / 23,0% / 32,9% (2021 – 2025, tính trên vốn CSH công ty mẹ).
+  - **Tăng trưởng tiếp diễn 2026:** 9T/2026 doanh thu 4.075,9 tỷ VNĐ (+7,9%), LNST mẹ 118,1 tỷ VNĐ (+25,9%).
+  - **Cùng tiền lệ may mặc File 5** (M10, BDG, BMG, HNI, MGG), có thêm kênh bán lẻ thương hiệu riêng. Người có liên quan của Chủ tịch HĐQT mua 140.000 cp (09/2026).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm & quý qua VNDirect Finfo; ROE tính trên vốn CSH của cổ đông công ty mẹ):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 3.081,1 | 16,8% | 10,9 | 303,3 | 3,5% | -5,0 |
+  | 2022 | 4.573,6 | 18,8% | 105,1 | 381,1 | **30,7%** | 121,2 |
+  | 2023 | 3.744,3 | 17,3% | 31,7 | 375,2 | 8,4% | 83,0 |
+  | 2024 | 4.632,2 | 18,7% | 91,0 | 415,1 | **23,0%** | -113,9 |
+  | 2025 | 5.243,8 | 18,7% | 153,9 | 519,6 | **32,9%** | 207,8 |
+  | 9T/2026 | 4.075,9 | 18,4% | 118,1 | 582,3 | — | 131,7 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~3,4x TTM** (LNST mẹ Q4/2025 – Q3/2026: 178,2 tỷ VNĐ; EPS ~8.910 VNĐ/cp); ~3,9x theo LNST mẹ 2025.
+  - **P/B:** **~1,03x** (Giá 30.000 VNĐ/cp ngày 04/12/2026 so với BVPS ~29.120 VNĐ/cp tại 30/09/2026); vốn hóa ~600 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dệt may.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST mẹ 2023 – 2025 lần lượt 31,7 / 91,0 / 153,9 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Hàng veston/sơ mi cao cấp cho thương hiệu quốc tế và thương hiệu bán lẻ riêng, biên gộp ~17 – 19% (tiền lệ may mặc).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2022, 2024 và 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Đòn bẩy cao, dòng tiền thất thường:** Vay 1.752,0 tỷ VNĐ (chủ yếu ngắn hạn) tại 30/09/2026, gấp ~3,0 lần vốn CSH mẹ; phải thu 1.253,3 tỷ VNĐ. CFO âm năm 2021 và 2024, âm 3 quý liên tiếp Q4/2025 – Q2/2026 trước khi dương 292,8 tỷ VNĐ ở Q3/2026. Lợi nhuận biến động theo đơn hàng xuất khẩu (2023 giảm 70%). Đã phát hành trái phiếu chuyển đổi (MNB125035, niêm yết 04/2026) — rủi ro pha loãng.
+- **Hành động tiếp theo:** Xác minh điều kiện chuyển đổi trái phiếu MNB125035 và tỷ trọng lợi nhuận của công ty con có cổ đông thiểu số.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 454. MND - Công ty Cổ phần Môi trường Nam Định
+- **Mã cổ phiếu:** `MND` (Sàn UPCOM — 7/272 phiên có khớp lệnh; **diện cảnh báo từ 10/04/2026** do vốn điều lệ dưới ngưỡng công ty đại chúng)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Thu gom, vận chuyển, xử lý rác thải và vệ sinh môi trường cho TP. Nam Định (nay thuộc tỉnh Ninh Bình) theo đặt hàng của UBND tỉnh; 390 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Công ty Môi trường Nam Định (1997), cổ phần hóa 2016, giao dịch UPCOM từ 08/2017. Vốn điều lệ 21,9 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE tăng dần, vượt 10% hai năm gần nhất:** 8,2% / 9,1% / 9,3% / 11,5% / 12,5% (2021 – 2025). Nguồn kinh phí nhà nước (14300) đã về 0 từ 2023, nên ROE 2024 – 2025 không bị ảnh hưởng bởi cách tính.
+  - **Không vay nợ, tiền mặt và tiền gửi 22,8 tỷ VNĐ** (~89% vốn CSH) cuối 2025; doanh thu tăng 13,3% năm 2025 lên 94,6 tỷ VNĐ.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; công ty không công bố BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 75,0 | 19,4% | 2,2 | 25,9 | 8,2% | 8,1 |
+  | 2022 | 77,4 | 19,2% | 2,4 | 25,6 | 9,1% | 1,8 |
+  | 2023 | 79,7 | 19,7% | 2,4 | 25,2 | 9,3% | 4,3 |
+  | 2024 | 83,5 | 18,7% | 2,9 | 25,5 | **11,5%** | 4,3 |
+  | 2025 | 94,6 | 21,0% | 3,2 | 25,7 | **12,5%** | 3,4 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~6,8x** (LNST 2025: 3,2 tỷ VNĐ; EPS ~1.460 VNĐ/cp trên 2,19 triệu cp)
+  - **P/B:** **~0,85x** (Giá 10.000 VNĐ/cp — giá khớp gần nhất 27/10/2026 — so với BVPS ~11.730 VNĐ/cp tại 31/12/2025); vốn hóa ~22 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ môi trường đô thị.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 2,4 / 2,9 / 3,2 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Nhà cung cấp dịch vụ công ích được tỉnh giao nhiệm vụ.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn tối thiểu: ROE ≥ 10% năm 2024 và 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Sắp mất tư cách công ty đại chúng và hủy đăng ký giao dịch:** HNX đưa MND vào diện cảnh báo từ 10/04/2026 vì vốn điều lệ thực góp và vốn CSH dưới 30 tỷ VNĐ theo Luật 56/2024/QH15 ([QĐ 346/QĐ-SGDHN](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-06/000000016105948_346.pdf)). Công ty giải trình **không có nhu cầu tăng vốn** và đề nghị HNX hướng dẫn thủ tục khi không còn là công ty đại chúng ([Công văn giải trình 04/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-14/000000016138988_CamScanner_14426_09.20.pdf)). Thanh khoản gần như bằng 0; lợi nhuận tuyệt đối rất nhỏ (~3 tỷ VNĐ/năm), biên ròng ~3,4%. Giữ trong File 5 theo dữ liệu, cùng cách xử lý IHK.
+- **Hành động tiếp theo:** Theo dõi quyết định hủy đăng ký giao dịch của HNX.
+- **Ngày tốt nghiệp phễu:** 2026-12-07

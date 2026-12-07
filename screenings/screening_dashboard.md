@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,142 / 1,641** mã (**69.59%** — Đã rà soát chi tiết đến mã `MKP`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,147 / 1,641** mã (**69.90%** — Đã rà soát chi tiết đến mã `MND`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **429** mã (26.14%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **39** mã (2.38%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **30** mã (1.83%)
@@ -1189,6 +1189,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1140 | **MIC** | Công ty Cổ phần Kỹ nghệ Khoáng sản Quảng Nam | Khoáng sản phi kim | ✅ Pass (Có mỏ) | ✅ Pass (LNST 10.8 / 10.4 / 1.5 tỷ) | ✅ Pass (Ngoại lệ tài nguyên) | ✅ Pass (ROE >= 10% 2022-2024) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1141 | **MIE** | Tổng Công ty Máy và Thiết bị Công nghiệp - CTCP | Cơ khí công nghiệp | ✅ Pass | ✅ Pass (LNST 7.1 / 8.0 / 14.8 tỷ) | — | ❌ Loại (ROE 2021-2025 0.0% - 1.0%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1142 | **MKP** | Công ty Cổ phần Hóa - Dược phẩm Mekophar | Dược phẩm | ✅ Pass | ✅ Pass (LNST 25.1 / 40.8 / 4.3 tỷ) | — | ❌ Loại (ROE 2021-2025 0.3% - 3.3%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1143 | **MLC** | Công ty Cổ phần Môi trường Đô thị Tỉnh Lào Cai | Dịch vụ môi trường | ✅ Pass | ✅ Pass (LNST 12.6 / 22.1 / 23.7 tỷ) | ✅ Pass (Dịch vụ công ích chủ lực) | ✅ Pass (ROE >= 10% 2022-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1144 | **MLS** | Công ty cổ phần Chăn nuôi - Mitraco | Chăn nuôi lợn | ✅ Pass | ✅ Pass (LNST -33.9 / 30.1 / 35.2 tỷ) | ✅ Pass có điều kiện (Tầng con giống) | ✅ Pass (ROE >= 10% 2021, 2024, 2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1145 | **MML** | Công ty Cổ phần Masan MEATLife | Thực phẩm (thịt) | ✅ Pass | ✅ Pass (LNST mẹ -385.5 / 27.0 / 563.0 tỷ) | ✅ Pass (Thịt có thương hiệu) | ⚠️ Pass tối thiểu (chỉ ROE 2025 = 11.9%) | 🏆 **Lọt vào File 5** (có điều kiện) | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1146 | **MNB** | Tổng Công ty May Nhà Bè - Công ty Cổ phần | Dệt may | ✅ Pass | ✅ Pass (LNST mẹ 31.7 / 91.0 / 153.9 tỷ) | ✅ Pass (Tiền lệ may mặc, có thương hiệu) | ✅ Pass (ROE >= 10% 2022, 2024, 2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1147 | **MND** | Công ty Cổ phần Môi trường Nam Định | Dịch vụ môi trường | ✅ Pass | ✅ Pass (LNST 2.4 / 2.9 / 3.2 tỷ) | ✅ Pass (Dịch vụ công ích) | ✅ Pass (ROE >= 10% 2024-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 
