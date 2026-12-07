@@ -8,19 +8,19 @@ Tài liệu này theo dõi toàn bộ trạng thái của các mã cổ phiếu 
 
 ```mermaid
 pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị Trường)
-    "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 428
+    "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 430
     "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 38
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 29
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 443
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 441
     "🏆 Đạt Chuẩn File 5" : 703
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,107 / 1,641** mã (**67.46%** — Đã rà soát chi tiết đến mã `LDW`)
-- **Số mã rớt tại Bước 1 (Ngành & VTNL):** **428** mã (26.08%)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,112 / 1,641** mã (**67.76%** — Đã rà soát chi tiết đến mã `LLM`)
+- **Số mã rớt tại Bước 1 (Ngành & VTNL):** **430** mã (26.20%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **38** mã (2.32%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **29** mã (1.77%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **443** mã (27.00%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **441** mã (26.87%)
 - **Số mã đạt chuẩn lọt vào File 5 (Champions):** **703** mã (42.84%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
@@ -33,10 +33,10 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | STT | File Bảng Tóm Tắt Rút Gọn | Nội Dung Trọng Tâm | Số Lượng Mã | Bản Phân Tích Đầy Đủ |
 | :---: | :--- | :--- | :--- | :--- |
 | ⚡ | [00-quick-summary-all.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/00-quick-summary-all.md) | **Bảng Tổng Hợp Siêu Tốc Toàn Bộ Cổ Phiếu** (Cheat-sheet tra cứu) | **1,641** mã | Xem chi tiết từng mã |
-| 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **428** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **430** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **38** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **29** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **443** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **441** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **703** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
@@ -1154,6 +1154,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1105 | **LAW** | Công ty cổ phần Cấp thoát nước Long An | Cấp nước | ✅ Pass | ✅ Pass (LNST 14.8 / 20.3 / 29.8 tỷ) | ✅ Pass (Tiện ích độc quyền vùng) | ✅ Pass (ROE 2024-2025 11.3% / 15.1%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1106 | **LCM** | Công ty Cổ phần Khai thác và Chế biến Khoáng sản Lào Cai | Khai thác chì kẽm | ✅ Pass | ✅ Pass (LNST 3.1 / 1.6 / -2.8 tỷ) | ✅ Pass (Ngoại lệ P/B 0.10) | ❌ Loại (ROE 2021-2025 -61.8% - 2.7%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1107 | **LDW** | Công ty cổ phần Cấp thoát nước Lâm Đồng | Cấp nước | ✅ Pass | ✅ Pass (LNST 79.1 / 99.7 / 80.4 tỷ) | ✅ Pass (Tiện ích độc quyền vùng) | ✅ Pass sát ngưỡng (ROE 2024 10.5%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1108 | **LEC** | Công ty Cổ phần Bất động sản Điện lực Miền Trung | BĐS nhà ở | ❌ Loại (BĐS dân dụng) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1109 | **LG9** | Công ty Cổ phần Cơ giới và Xây lắp số 9 | Xây lắp | ❌ Loại (Nhà thầu xây lắp) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1110 | **LIC** | Tổng Công ty Licogi - Công ty Cổ phần | Xây lắp, BĐS, VLXD | ❌ Loại (Xây lắp + BĐS đô thị) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1111 | **LKW** | CTCP Cấp nước Long Khánh | Cấp nước | ✅ Pass | ✅ Pass (LNST 13.4 / 14.1 / 12.4 tỷ) | ✅ Pass (Tiện ích độc quyền địa bàn) | ✅ Pass (ROE 5/5 năm >= 10%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1112 | **LLM** | Tổng Công ty Lắp máy Việt Nam - CTCP | Tổng thầu EPC | ❌ Loại (Tổng thầu EPC, tiền lệ Lilama) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 
 ---
 

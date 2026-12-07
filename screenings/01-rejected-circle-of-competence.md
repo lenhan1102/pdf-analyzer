@@ -3391,20 +3391,28 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 300. LG9 - Công ty Cổ phần Cơ giới và Xây lắp số 9
-- **Mã cổ phiếu:** `LG9` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LG9` (Sàn UPCOM — 192/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Xây dựng / Thi công cơ giới (đào đắp, khoan nổ mìn, cọc, đường asphalt), xây dựng dân dụng – công nghiệp, khu đô thị (Licogi 9, công ty con của Tổng công ty Licogi); 93 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu thi công xây lắp**, ngoài Vòng tròn năng lực.
+  - **Hiệu quả rất thấp:** Doanh thu 2024 299,6 tỷ VNĐ, biên gộp 7,9%, LNST chỉ 0,6 tỷ VNĐ; ROE 2020 – 2024 từ 0,8% đến 2,1%. Phải thu 269,7 tỷ VNĐ (~63% tổng tài sản), vay ngắn hạn 183,5 tỷ VNĐ (~2,5 lần vốn CSH); CFO âm 5/6 năm. VNDirect chưa có BCTC 2025 và BCTC quý.
+  - Nhiều nhân sự chủ chốt (kế toán trưởng, phụ trách kế toán, thành viên BKS) từ nhiệm trong 2026.
+  - Định giá: Giá 3.600 VNĐ/cp, vốn hóa ~18 tỷ VNĐ, P/B ~0,25x.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu xây lắp. Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 301. LIC - Tổng Công ty Licogi - Công ty Cổ phần
-- **Mã cổ phiếu:** `LIC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LIC` (Sàn UPCOM — 258/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây dựng – BĐS / Thi công công trình công nghiệp, dân dụng, hạ tầng (qua các công ty Licogi 2, 9, 10, 15, 17, 20…), sản xuất VLXD (Tấm lợp Đông Anh), đầu tư khu đô thị
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Xây lắp + BĐS đô thị + VLXD:** Theo BCTC hợp nhất Q3/2026 (thuyết minh 16, 22), chi phí dở dang dài hạn chủ yếu là Dự án Khu đô thị Thịnh Liệt (1.285,4 tỷ VNĐ); dự án thủy điện Cẩm Thủy không còn giá trị. Không có mảng tài nguyên/hạ tầng độc quyền chiếm ưu thế.
+  - **ROE cao chỉ vì vốn CSH bị bào mòn:** ROE 2021 – 2025 lần lượt 26,8% / 9,2% / -0,4% / 16,0% / 18,4%, nhưng tính trên vốn CSH mẹ chỉ ~340 – 475 tỷ VNĐ sau lỗ lũy kế -503,7 tỷ VNĐ (vốn điều lệ 900 tỷ VNĐ). Lợi nhuận phụ thuộc doanh thu tài chính 122 – 275 tỷ VNĐ/năm; biên gộp 8,8% – 11,3%.
+  - **Dòng tiền âm, đòn bẩy cao:** CFO âm 4/5 năm (2021: -435,0; 2025: -443,3 tỷ VNĐ). Vay ngắn hạn 2.033,6 và dài hạn 825,6 tỷ VNĐ (30/09/2026), ~5,9 lần vốn CSH mẹ.
+  - Định giá: Giá 23.200 VNĐ/cp, vốn hóa ~2.088 tỷ VNĐ, P/B ~4,3x. 9T/2026 LNST 31,6 tỷ VNĐ.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã bổ sung đầy đủ. Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
@@ -4750,3 +4758,47 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
   - Vay ngắn hạn 160,4 tỷ VNĐ, ~1,9 lần vốn CSH. Không có BCTC quý trên VNDirect.
   - Định giá: Giá 10.000 VNĐ/cp, vốn hóa ~83 tỷ VNĐ, P/B ~0,98x.
 - **Ngày Phân Tích:** 07/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 1)
+
+---
+
+### 445. LEC - Công ty Cổ phần Bất động sản Điện lực Miền Trung
+- **Mã cổ phiếu:** `LEC` (Sàn UPCOM — giao dịch từ 13/05/2025; 217/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Bất động sản / Đầu tư, kinh doanh BĐS nhà ở tại Đà Nẵng (KDC Phú Lộc An 54 lô đất nền; căn hộ Harmony Tower thuộc dự án EVNLand Central), cho thuê căn hộ, sân bóng mini; 87 lao động
+- **Lý do loại trừ tại Bước 1:**
+  - **BĐS dân dụng (đất nền, căn hộ):** Đúng nhóm loại trừ của Bước 1. Hồ sơ cũ xếp Bước 4 — *(Hiệu đính chuyển từ Bước 4 sang Bước 1 theo đúng thứ tự phễu.)*
+  - **Cũng rớt Bước 2:** Lỗ 4 năm liên tiếp 2022 – 2025 và tiếp tục lỗ 9T/2026.
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST (cổ đông mẹ) | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 534,9 | 6,5% | 2,5 | 315,1 | 0,8% | -22,9 |
+  | 2022 | 181,0 | 16,2% | **-9,6** | 305,5 | -3,1% | -279,6 |
+  | 2023 | 104,3 | 10,3% | **-21,6** | 265,9 | -7,6% | 236,1 |
+  | 2024 | 126,9 | 10,8% | **-36,0** | 258,8 | -13,7% | -34,6 |
+  | 2025 | 96,9 | 8,1% | **-22,4** | 236,5 | -9,0% | 81,3 |
+  | 9T/2026 | 78,0 | — | **-12,9** | 223,8 | — | — |
+
+  - Phải thu 514,8 tỷ VNĐ (~65% tổng tài sản cuối 2025); BCTC hợp nhất 6T/2026 bị kiểm toán soát xét ngoại trừ.
+  - Định giá: Giá 4.000 VNĐ/cp, vốn hóa ~104 tỷ VNĐ, P/B ~0,47x.
+- **Ngày Phân Tích:** 07/12/2026 (Hiệu đính phân loại lại từ Bước 4)
+
+---
+
+### 446. LLM - Tổng Công ty Lắp máy Việt Nam - CTCP
+- **Mã cổ phiếu:** `LLM` (Sàn UPCOM — 255/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây lắp / Tổng thầu EPC, xây lắp và cơ khí chế tạo cho nhà máy điện, lọc dầu, xi măng (công ty mẹ hệ thống Lilama, năng lực cơ khí ~200.000 tấn/năm); 2.051 lao động
+- **Lý do loại trừ tại Bước 1:**
+  - **Tổng thầu EPC/xây lắp theo công trình:** Cùng mô hình với các công ty con Lilama đã xếp Bước 1 (L10, L35, L43, L45, L61, L62, L63). Doanh thu dao động mạnh theo dự án (2.892 – 6.101 tỷ VNĐ/năm), biên gộp chỉ 1,7% – 7,0% trong 2021 – 2025. Hồ sơ cũ xếp Bước 4 — *(Hiệu đính chuyển từ Bước 4 sang Bước 1 cho nhất quán với hệ thống Lilama.)*
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST (cổ đông mẹ) | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 3.826,1 | 5,0% | 15,0 | 1.054,9 | 1,4% | 381,2 |
+  | 2022 | 2.892,1 | 3,1% | -25,2 | 1.013,3 | -2,4% | 1.743,4 |
+  | 2023 | 5.079,0 | 2,4% | 4,2 | 1.001,1 | 0,4% | -442,4 |
+  | 2024 | 6.101,3 | 1,7% | 92,7 | 1.049,3 | 9,0% | 479,0 |
+  | 2025 | 5.432,6 | 7,0% | 492,0 | 1.505,8 | 38,5% | -5,7 |
+  | 9T/2026 | 2.425,7 | — | 695,0 | 2.167,8 | — | 1.231,3 |
+
+  - > [!NOTE]
+    > **Lợi nhuận tăng đột biến từ Q4/2025:** Q4/2025 có thu nhập khác 188,1 tỷ VNĐ; Q2/2026 lợi nhuận gộp 430,4 tỷ VNĐ trên doanh thu 1.184,6 tỷ VNĐ (biên ~36%), khác hẳn mức 2% – 7% các năm trước, nhiều khả năng từ quyết toán công trình hoặc hoàn nhập dự phòng (chưa đọc văn bản giải trình). Nếu coi EPC nằm trong vòng tròn năng lực, LLM sẽ qua Bước 4 nhờ ROE 2025 (38,5%), nhưng cần loại trừ phần lợi nhuận bất thường trước khi kết luận.
+  - Định giá: Giá 42.500 VNĐ/cp, vốn hóa ~3.388 tỷ VNĐ, P/B ~1,56x (BVPS ~27.190 VNĐ/cp tại 30/09/2026), P/E ~3,4x (TTM 1.009,8 tỷ VNĐ). Đang chia cổ tức 2025 bằng cổ phiếu và có phương án thoái vốn tại Lilama 69-1 (10/2026).
+- **Ngày Phân Tích:** 07/12/2026 (Hiệu đính phân loại lại từ Bước 4)

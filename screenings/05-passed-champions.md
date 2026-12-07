@@ -14217,3 +14217,37 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Qua Bước 4 rất sát ngưỡng, dựa nhiều vào lãi tiền gửi:** Năm 2024 là năm duy nhất ROE ≥ 10%, và cũng là năm doanh thu tài chính cao nhất (69,3 tỷ VNĐ). Lãi tiền gửi chiếm ~50% – 70% LNST; nếu chỉ tính mảng nước, ROE dưới 10% cả 5 năm. ROE 4 quý gần nhất ~8,3%; 9T/2026 LNST 63,9 tỷ VNĐ, đi ngang so với cùng kỳ (63,7 tỷ VNĐ). Vốn lớn (788 tỷ VNĐ) chủ yếu nằm ở tiền gửi, hiệu quả sử dụng vốn thấp.
 - **Hành động tiếp theo:** Theo dõi kế hoạch sử dụng ~650 tỷ VNĐ tiền gửi (đầu tư mở rộng hay chi cổ tức), lộ trình giá nước Lâm Đồng và cơ cấu cổ đông nhà nước.
 - **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 440. LKW - CTCP Cấp nước Long Khánh
+- **Mã cổ phiếu:** `LKW` (Sàn UPCOM — 191/272 phiên có khớp lệnh, khối lượng rất nhỏ; **bị đưa vào diện cảnh báo** theo Quyết định 695/QĐ-SGDHN ngày 27/05/2026 do vốn điều lệ dưới 30 tỷ VNĐ)
+- **Ngành nghề niêm yết:** Tiện ích / Đơn vị duy nhất cung cấp nước sạch tại Long Khánh (Đồng Nai), công suất 10.600 m³/ngày đêm, 12.668 khách hàng; công ty con của CTCP Cấp nước Đồng Nai; 64 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân là Xí nghiệp nước Long Khánh (2004), cổ phần hóa 2007, giao dịch UPCOM từ 07/2012. Vốn điều lệ 25 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5/5 năm:** 27,0% / 24,3% / 17,3% / 16,5% / 14,3% (2021 – 2025), dù đang giảm dần.
+  - **Biên gộp rất cao, không nợ vay:** Biên gộp 50% – 60%; không có vay ngân hàng, giữ 34 – 50 tỷ VNĐ tiền gửi.
+  - **Chi trả cổ tức lớn:** Năm 2025 chi 15,0 tỷ VNĐ cổ tức tiền mặt (60% vốn điều lệ), so với 3,7 – 5,0 tỷ VNĐ/năm trước đó.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 52,2 | 57,0% | 16,0 | 63,6 | **27,0%** | 15,8 |
+  | 2022 | 52,8 | 59,9% | 16,6 | 73,2 | **24,3%** | 16,6 |
+  | 2023 | 40,2 | 57,5% | 13,4 | 81,2 | **17,3%** | 10,2 |
+  | 2024 | 45,0 | 55,9% | 14,1 | 89,0 | **16,5%** | 13,4 |
+  | 2025 | 47,3 | 50,2% | 12,4 | 85,1 | **14,3%** | 9,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~5,7x** (LNST 2025: 12,4 tỷ VNĐ; EPS ~4.960 VNĐ/cp trên 2,5 triệu cp)
+  - **P/B:** **~0,83x** (Giá 28.100 VNĐ/cp so với BVPS ~34.050 VNĐ/cp tại 31/12/2025); vốn hóa ~70 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Tiện ích cấp nước.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 13,4 / 14,1 / 12,4 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Cấp nước độc quyền địa bàn.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5/5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Sắp mất tư cách công ty đại chúng:** Vốn điều lệ 25 tỷ VNĐ không đáp ứng điều kiện "vốn điều lệ đã góp từ 30 tỷ đồng trở lên" theo Luật 56/2024/QH15. Theo văn bản giải trình số 32/CV-LKW (06/2026), công ty sẽ làm việc với công ty mẹ (Cấp nước Đồng Nai) để xử lý và tiếp tục nghĩa vụ đại chúng đến khi UBCKNN hủy tư cách. Khả năng cao cổ phiếu sẽ bị hủy đăng ký giao dịch như IHK. ROE giảm 4 năm liền (27,0% xuống 14,3%), doanh thu 2023 giảm 24%; không có BCTC quý trên VNDirect.
+- **Hành động tiếp theo:** Theo dõi quyết định hủy tư cách đại chúng; nếu bị hủy, chuyển sang theo dõi qua công ty mẹ DNW.
+- **Ngày tốt nghiệp phễu:** 2026-12-07

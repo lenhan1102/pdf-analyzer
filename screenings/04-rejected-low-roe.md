@@ -5024,24 +5024,6 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 258. LEC - Công ty Cổ phần Bất động sản Điện lực Miền Trung
-- **Mã cổ phiếu:** `LEC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Chưa phân loại
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.0%, 0.6%, -5.4%, -11.3%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
-### 259. LLM - Tổng Công ty Lắp máy Việt Nam - CTCP
-- **Mã cổ phiếu:** `LLM` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (5.3%, 1.4%, 0.5%, 9.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 260. LNC - Công ty cổ phần Lệ Ninh
 - **Mã cổ phiếu:** `LNC` (Sàn UPCOM)
 - **Ngành nghề niêm yết:** Nông nghiệp
