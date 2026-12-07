@@ -3505,29 +3505,36 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 311. MBT - Công ty cổ phần Bất động sản cho thuê Minh Bảo Tín
-- **Mã cổ phiếu:** `MBT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Chưa phân loại
+- **Mã cổ phiếu:** `MBT` (Sàn UPCOM — giao dịch từ 19/03/2025; 211/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Bất động sản cho thuê / Sở hữu và cho thuê 2 sàn văn phòng (1.294 m²) tại tòa nhà Orient Apartment, lấp đầy 100%; 6 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Chưa phân loại), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **BĐS cho thuê quy mô nhỏ**, ngoài Vòng tròn năng lực.
+  - Doanh thu cho thuê chỉ 2,4 – 3,9 tỷ VNĐ/năm; lợi nhuận chủ yếu từ doanh thu tài chính. ROE 2021 – 2025 từ -3,4% đến 3,7%; năm 2025 lỗ -1,5 tỷ VNĐ.
+  - Định giá: Giá 9.600 VNĐ/cp, vốn hóa ~36 tỷ VNĐ, P/B ~0,82x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
 ### 312. MCG - Công ty Cổ phần Năng Lượng và Bất động sản MCG
-- **Mã cổ phiếu:** `MCG` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `MCG` (Sàn UPCOM — 269/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây lắp – BĐS – Cơ khí / Tiền thân Cơ điện và Xây dựng Việt Nam (MECO, xưởng sửa chữa máy kéo 1956): xây lắp, cơ khí, thương mại xuất nhập khẩu, đầu tư dự án BĐS và cho thuê văn phòng; 52 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Xây lắp + BĐS là trọng tâm:** Tên và chiến lược công ty tập trung vào năng lượng và BĐS; BĐS đầu tư cho thuê 89,4 tỷ VNĐ. Mảng cơ khí truyền thống đã thu hẹp (doanh thu chỉ 38 – 46 tỷ VNĐ/năm từ 2022).
+  - **Lỗ triền miên:** Lỗ 2021, 2022, 2024, 2025 (-50,8 / -84,5 / -3,7 / -7,6 tỷ VNĐ); năm 2023 có lãi 6,9 tỷ VNĐ nhờ doanh thu tài chính 30,9 và thu nhập khác 13,8 tỷ VNĐ. 9T/2026 lỗ -2,9 tỷ VNĐ. Lỗ lũy kế -448,9 tỷ VNĐ trên vốn điều lệ 575,1 tỷ VNĐ; vốn CSH mẹ chỉ còn ~96,6 tỷ VNĐ (30/09/2026).
+  - Định giá: Giá 2.200 VNĐ/cp, vốn hóa ~127 tỷ VNĐ, P/B ~1,3x (trên vốn CSH mẹ).
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
 ### 313. MEC - Công ty Cổ phần Cơ khí - lắp máy Sông Đà
-- **Mã cổ phiếu:** `MEC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `MEC` (Sàn UPCOM — 53/272 phiên có khớp lệnh; **duy trì diện hạn chế giao dịch và bị đưa vào diện cảnh báo** 04/2026)
+- **Ngành nghề niêm yết:** Xây lắp / Chế tạo, lắp đặt thiết bị cơ khí cho thủy điện, đường dây 500 kV (thành viên Tổng công ty Sông Đà, chiếm ~20% thị phần cơ khí lắp máy thủy điện); 211 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình** (cùng tiền lệ hệ thống Lilama: L10, L35, LLM).
+  - **Cũng rớt Bước 2:** Lỗ 7 năm liên tiếp 2019 – 2025 (2023 – 2025: -40,1 / -71,6 / -38,4 tỷ VNĐ). Vốn CSH âm -258,6 tỷ VNĐ, lỗ lũy kế -397,3 tỷ VNĐ trên vốn điều lệ 83,5 tỷ VNĐ; vay ngắn hạn 184,8 tỷ VNĐ.
+  - Định giá: Giá 2.200 VNĐ/cp, vốn hóa ~18 tỷ VNĐ; BVPS âm.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy. Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 

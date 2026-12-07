@@ -14324,3 +14324,72 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Lợi nhuận 2025 có thể bị đẩy lên bởi chi phí quản lý giảm bất thường:** Chi phí quản lý giảm từ 252,6 (2024) xuống 114,0 tỷ VNĐ (2025), có thể do hoàn nhập dự phòng — chưa kiểm chứng. CFO 2025 chỉ 90,5 tỷ VNĐ (so với LNST 179,0 tỷ VNĐ) do tồn kho tăng lên 898 tỷ VNĐ. 9T/2026 LNST 126,1 tỷ VNĐ, chỉ +1,6% so với cùng kỳ dù doanh thu +8,7%. Biên gộp may gia công chỉ ~11%, nhạy với thuế quan Mỹ và đơn hàng.
 - **Hành động tiếp theo:** Đọc thuyết minh chi phí quản lý 2025 và cơ cấu doanh thu FOB/CMT/nội địa.
 - **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 443. MDA - Công ty Cổ phần Môi trường Đô thị Đông Anh
+- **Mã cổ phiếu:** `MDA` (Sàn UPCOM — **chỉ 1/272 phiên có khớp lệnh** (07/01/2026, 236.000 cp); bị đưa vào diện cảnh báo 04/2026)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Đơn vị duy nhất cung cấp dịch vụ môi trường công cộng tại Đông Anh (Hà Nội): thu gom, xử lý rác thải, thoát nước, chăm sóc cây xanh; 495 lao động
+- **Hoạt động kinh doanh chính:** Thành lập 1998 theo Quyết định 450/QĐ-UB của UBND TP Hà Nội, cổ phần hóa 2017, giao dịch UPCOM từ 01/2018. Vốn điều lệ chỉ 12 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 4/5 năm:** 20,0% / 3,8% / 10,7% / 10,5% / 15,7% (2021 – 2025).
+  - **Độc quyền địa bàn:** Doanh thu tăng từ 72,9 (2021) lên 93,6 tỷ VNĐ (2025) nhờ đặt hàng dịch vụ công ích; gần như không vay nợ.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 72,9 | 18,8% | 3,5 | 19,3 | **20,0%** | 3,1 |
+  | 2022 | 85,0 | 11,8% | 0,7 | 18,8 | 3,8% | 7,2 |
+  | 2023 | 72,5 | 17,5% | 2,2 | 22,2 | **10,7%** | -4,2 |
+  | 2024 | 82,2 | 16,0% | 2,5 | 24,7 | **10,5%** | -3,2 |
+  | 2025 | 93,6 | 17,6% | 4,2 | 28,9 | **15,7%** | 1,1 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~1,5x** (LNST 2025: 4,2 tỷ VNĐ; EPS ~3.500 VNĐ/cp trên 1,2 triệu cp)
+  - **P/B:** **~0,22x** (Giá 5.300 VNĐ/cp — giá của phiên khớp duy nhất 07/01/2026 — so với BVPS ~24.100 VNĐ/cp cuối 2025); vốn hóa ~6,4 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ môi trường công ích.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 2,2 / 2,5 / 4,2 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Dịch vụ công ích độc quyền địa bàn; P/B ~0,22.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% trong 4/5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Lợi nhuận chưa thành tiền, cổ phiếu gần như không giao dịch:** Phải thu tăng từ 14,1 (2021) lên 52,5 tỷ VNĐ (2025), ~81% tổng tài sản (chủ yếu là tiền dịch vụ công ích chờ ngân sách thanh toán); CFO âm 2023 – 2024. Chỉ 1 phiên khớp lệnh trong năm. Vốn điều lệ 12 tỷ VNĐ dưới ngưỡng 30 tỷ VNĐ của Luật 56/2024 — nhiều khả năng đây là lý do bị cảnh báo 04/2026 (chưa đọc được văn bản giải trình) và có nguy cơ mất tư cách công ty đại chúng như IHK, LKW.
+- **Hành động tiếp theo:** Xác minh lý do cảnh báo, tiến độ thu hồi công nợ ngân sách và cơ cấu sở hữu.
+- **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 444. MDF - Công ty cổ phần Gỗ MDF VRG Quảng Trị
+- **Mã cổ phiếu:** `MDF` (Sàn UPCOM — 201/272 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Vật liệu – Gỗ / Sản xuất ván MDF (2 nhà máy), keo và formalin tại Quảng Trị; công ty thuộc hệ thống Tập đoàn Công nghiệp Cao su Việt Nam (VRG), xuất khẩu sang Ấn Độ, Pakistan, châu Âu, Nhật Bản; 415 lao động
+- **Hoạt động kinh doanh chính:** Thành lập 2005 từ dự án nhà máy MDF, giao dịch UPCOM từ 02/2011. Vốn điều lệ 551,1 tỷ VNĐ; doanh thu ~1.000 tỷ VNĐ/năm.
+- **Luận điểm cốt lõi:**
+  - **Qua Bước 3 theo ngoại lệ P/B < 0,5:** Ván MDF là sản phẩm công nghiệp đại trà, biên gộp 8,6% – 19,3%, nhưng P/B chỉ ~0,43x.
+  - **Qua Bước 4 nhờ năm 2021:** ROE 12,2% / 0,8% / -3,8% / 0,5% / 1,3% (2021 – 2025) — năm 2021 hưởng lợi giá MDF tăng mạnh (LNST 85,9 tỷ VNĐ).
+  - **Đang phục hồi nhẹ, lãnh đạo mua vào:** 9T/2026 LNST 11,1 tỷ VNĐ (9T/2025: 3,3 tỷ VNĐ); Chủ tịch HĐQT và Tổng Giám đốc mua cổ phiếu nhiều đợt trong 2026. Đã trả hết vay dài hạn từ 2023.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.119,5 | 19,3% | 85,9 | 725,0 | **12,2%** | 40,1 |
+  | 2022 | 1.287,9 | 10,1% | 5,6 | 669,6 | 0,8% | 43,9 |
+  | 2023 | 784,7 | 11,7% | -25,2 | 641,6 | -3,8% | 3,3 |
+  | 2024 | 1.024,3 | 9,9% | 3,4 | 645,0 | 0,5% | 172,0 |
+  | 2025 | 986,5 | 8,6% | 8,2 | 653,2 | 1,3% | 2,5 |
+  | 9T/2026 | 851,5 | — | 11,1 | 664,2 | — | -2,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~17,9x** (LNST 4 quý Q4/2025 – Q3/2026: 16,0 tỷ VNĐ; EPS ~290 VNĐ/cp trên 55,1 triệu cp)
+  - **P/B:** **~0,43x** (Giá 5.200 VNĐ/cp so với BVPS ~12.050 VNĐ/cp tại 30/09/2026); vốn hóa ~287 tỷ VNĐ.
+  - **Nợ vay:** Vay ngắn hạn 313,1 tỷ VNĐ (cuối 2025), ~0,48 lần vốn CSH.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất ván gỗ công nghiệp.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt -25,2 / 3,4 / 8,2 tỷ VNĐ (không lỗ cả 3 năm).
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn theo ngoại lệ P/B ~0,43 < 0,5.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2021 đạt 12,2%.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Qua phễu nhờ hai ngoại lệ, hiệu quả thực tế rất thấp:** Chỉ năm 2021 (đỉnh chu kỳ giá MDF) có ROE ≥ 10%; 2022 – 2025 ROE dưới 1,5%, biên gộp giảm dần xuống 8,6%. ROE 4 quý gần nhất chỉ ~2,4%; CFO 2025 và 9T/2026 gần như bằng 0. Ván MDF cạnh tranh trực tiếp với hàng Trung Quốc, Thái Lan.
+- **Hành động tiếp theo:** Theo dõi biên gộp và giá MDF xuất khẩu; kế hoạch thoái vốn của VRG (nếu có).
+- **Ngày tốt nghiệp phễu:** 2026-12-07

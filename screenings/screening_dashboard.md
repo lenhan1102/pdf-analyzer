@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,127 / 1,641** mã (**68.68%** — Đã rà soát chi tiết đến mã `MBN`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,132 / 1,641** mã (**68.98%** — Đã rà soát chi tiết đến mã `MEC`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **429** mã (26.14%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **39** mã (2.38%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **30** mã (1.83%)
@@ -1174,6 +1174,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1125 | **M10** | Tổng Công ty May 10 - Công ty cổ phần | May mặc | ✅ Pass | ✅ Pass (LNST 103.2 / 97.8 / 179.0 tỷ) | ✅ Pass (May FOB có thương hiệu) | ✅ Pass (ROE 5/5 năm >= 10%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1126 | **MA1** | Công ty cổ phần Thiết bị | BĐS cho thuê | ❌ Loại (BĐS cho thuê & nhà ở) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 1127 | **MBN** | Công ty cổ phần Môi trường và Công trình Đô thị Bắc Ninh | Môi trường đô thị | ✅ Pass | ✅ Pass (LNST 1.3 / -4.5 / 1.8 tỷ) | ✅ Pass (Ngoại lệ P/B 0.33) | ❌ Loại (ROE 2021-2025 -7.6% - 7.2%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1128 | **MBT** | Công ty cổ phần Bất động sản cho thuê Minh Bảo Tín | Cho thuê văn phòng | ❌ Loại (BĐS cho thuê) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1129 | **MCG** | Công ty Cổ phần Năng Lượng và Bất động sản MCG | Xây lắp, BĐS | ❌ Loại (Xây lắp + BĐS) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1130 | **MDA** | Công ty Cổ phần Môi trường Đô thị Đông Anh | Môi trường đô thị | ✅ Pass | ✅ Pass (LNST 2.2 / 2.5 / 4.2 tỷ) | ✅ Pass (Dịch vụ công ích độc quyền) | ✅ Pass (ROE >= 10% 4/5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1131 | **MDF** | Công ty cổ phần Gỗ MDF VRG Quảng Trị | Ván MDF | ✅ Pass | ✅ Pass (LNST -25.2 / 3.4 / 8.2 tỷ) | ✅ Pass (Ngoại lệ P/B 0.43) | ✅ Pass (ROE 2021 12.2%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1132 | **MEC** | Công ty Cổ phần Cơ khí - lắp máy Sông Đà | Lắp máy thủy điện | ❌ Loại (Nhà thầu lắp máy) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 
 ---
 
