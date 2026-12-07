@@ -14288,3 +14288,39 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Lợi nhuận mỏng, phụ thuộc thương mại:** Biên gộp chỉ 3% – 9% từ 2022 khi mảng thương mại nhựa chiếm phần lớn doanh thu; tồn kho ~80 tỷ VNĐ đứng yên từ 2023. Mảng lái xe chịu thay đổi chính sách (chuyển quản lý sát hạch sang Bộ Công an từ 03/2025, áp VAT từ 07/2025). Chủ tịch HĐQT mua 520.250 cp (10/2026).
 - **Hành động tiếp theo:** Chờ BCTC 2026 do kiểm toán khác thực hiện; tách lợi nhuận theo mảng lái xe và thương mại.
 - **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 442. M10 - Tổng Công ty May 10 - Công ty cổ phần
+- **Mã cổ phiếu:** `M10` (Sàn UPCOM — 250/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Hàng tiêu dùng / Sản xuất, xuất khẩu may mặc (sơ mi, veston, quần âu) sang châu Âu, Nhật Bản, Mỹ và bán lẻ thương hiệu May 10 trong nước; 11 nhà máy từ Hà Nội đến Quảng Bình, công suất trên 23 triệu sản phẩm/năm; 7.261 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân là Xưởng May 10 (1952), cổ phần hóa 2005, giao dịch UPCOM từ 01/2018. Doanh thu tăng từ 3.467 (2021) lên 5.011 tỷ VNĐ (2025).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5/5 năm:** 18,7% / 27,4% / 20,2% / 17,7% / 28,6% (2021 – 2025).
+  - **Thương hiệu nội địa lâu đời và khách hàng xuất khẩu ổn định:** Cùng nhóm doanh nghiệp may FOB/ODM đã qua phễu (MSH, TNG, TCM); có kênh bán lẻ thương hiệu May 10 riêng.
+  - **Cổ tức tiền mặt đều đặn:** 30 – 54 tỷ VNĐ/năm; giữ 436,5 tỷ VNĐ tiền gửi ngắn hạn (cuối 2025).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 3.467,3 | 11,8% | 75,8 | 414,9 | **18,7%** | -59,8 |
+  | 2022 | 4.548,2 | 10,9% | 123,8 | 489,5 | **27,4%** | 240,4 |
+  | 2023 | 4.139,1 | 10,5% | 103,2 | 533,8 | **20,2%** | 176,1 |
+  | 2024 | 4.646,6 | 11,9% | 97,8 | 568,5 | **17,7%** | 324,6 |
+  | 2025 | 5.010,7 | 10,8% | 179,0 | 685,0 | **28,6%** | 90,5 |
+  | 9T/2026 | 4.047,8 | — | 126,1 | 785,4 | — | 47,9 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~3,5x** (LNST 4 quý Q4/2025 – Q3/2026: 181,0 tỷ VNĐ; EPS ~5.700 VNĐ/cp trên 31,75 triệu cp)
+  - **P/B:** **~0,80x** (Giá 19.900 VNĐ/cp so với BVPS ~24.740 VNĐ/cp tại 30/09/2026); vốn hóa ~632 tỷ VNĐ.
+  - **Nợ vay:** Ngắn hạn 564,9 và dài hạn 173,8 tỷ VNĐ (cuối 2025), ~1,1 lần vốn CSH, phần lớn được bù bởi 537 tỷ VNĐ tiền và tiền gửi.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất may mặc.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 103,2 / 97,8 / 179,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Doanh nghiệp may FOB có thương hiệu nội địa (tiền lệ MSH, TNG, TCM).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5/5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!NOTE]
+    > **Lợi nhuận 2025 có thể bị đẩy lên bởi chi phí quản lý giảm bất thường:** Chi phí quản lý giảm từ 252,6 (2024) xuống 114,0 tỷ VNĐ (2025), có thể do hoàn nhập dự phòng — chưa kiểm chứng. CFO 2025 chỉ 90,5 tỷ VNĐ (so với LNST 179,0 tỷ VNĐ) do tồn kho tăng lên 898 tỷ VNĐ. 9T/2026 LNST 126,1 tỷ VNĐ, chỉ +1,6% so với cùng kỳ dù doanh thu +8,7%. Biên gộp may gia công chỉ ~11%, nhạy với thuế quan Mỹ và đơn hàng.
+- **Hành động tiếp theo:** Đọc thuyết minh chi phí quản lý 2025 và cơ cấu doanh thu FOB/CMT/nội địa.
+- **Ngày tốt nghiệp phễu:** 2026-12-07

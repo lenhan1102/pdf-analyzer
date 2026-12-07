@@ -5050,20 +5050,51 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 261. LTC - Công ty cổ phần Điện nhẹ Viễn thông
-- **Mã cổ phiếu:** `LTC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Năng lượng
+- **Mã cổ phiếu:** `LTC` (Sàn UPCOM — chỉ 34/272 phiên có khớp lệnh; **bị đưa vào diện cảnh báo** 07/2026)
+- **Ngành nghề niêm yết:** Viễn thông – Xây lắp / Tư vấn, lắp đặt, bảo trì hệ thống điện nhẹ viễn thông, BMS; kinh doanh vật tư chuyên ngành (thành viên hệ sinh thái VNPT); 65 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass (giữ nguyên phân loại cũ; bản chất là nhà thầu lắp đặt M&E, có thể xếp Bước 1).
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2022 – 2024 lần lượt -4,4 / 0,5 / -2,4 tỷ VNĐ (năm 2023 có lãi nhờ thu nhập khác 6,2 tỷ VNĐ).
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ P/B ~0,16.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | Phải thu |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 4,4 | -4,1 | 42,1 | -9,2% | 172,6 |
+  | 2022 | 2,1 | -4,4 | 37,7 | -11,0% | 172,6 |
+  | 2023 | 2,4 | 0,5 | 38,2 | 1,3% | 170,3 |
+  | 2024 | 16,6 | -2,4 | 36,6 | -6,4% | 182,1 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-11.8%, -9.7%, 1.3%, -6.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2024 từ -11,0% đến 1,3%; doanh thu chỉ 2 – 17 tỷ VNĐ/năm. BCTC 2025 mới công bố 25/11/2026, VNDirect chưa cập nhật.
+  - Phải thu 182,1 tỷ VNĐ (~80% tổng tài sản) gần như không thu hồi được nhiều năm; Chủ tịch HĐQT cho công ty vay (Nghị quyết 09/2026).
+  - Định giá: Giá 1.300 VNĐ/cp, vốn hóa ~6 tỷ VNĐ, P/B ~0,16x.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 262. MBN - Công ty cổ phần Môi trường và Công trình Đô thị Bắc Ninh
-- **Mã cổ phiếu:** `MBN` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `MBN` (Sàn UPCOM — **0/272 phiên có khớp lệnh**, cổ phiếu không có thanh khoản)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Vệ sinh môi trường, quản lý bảo trì công trình đô thị tại Bắc Ninh (tiền thân Công ty Quản lý đô thị Bắc Ninh, 1993); 645 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Dịch vụ môi trường đô thị.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 1,3 / -4,5 / 1,8 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ P/B ~0,33.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn và các quỹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 182,4 | 8,0% | 4,7 | 64,7 | 7,2% | 7,9 |
+  | 2022 | 149,4 | 5,5% | 0,3 | 61,0 | 0,5% | -19,1 |
+  | 2023 | 144,4 | 7,3% | 1,3 | 62,1 | 2,1% | 14,6 |
+  | 2024 | 76,5 | 10,8% | -4,5 | 56,4 | -7,6% | 15,6 |
+  | 2025 | 81,7 | 8,4% | 1,8 | 58,2 | 3,1% | -0,3 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (4.2%, 3.3%, 0.9%, -3.3%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE tính trên "Vốn và các quỹ" (mục 14100), loại 78,6 tỷ VNĐ nguồn kinh phí nhà nước hình thành TSCĐ (mục 14300) theo cách đã áp dụng cho HEP — vẫn dưới 10% cả 5 năm (cao nhất 7,2% năm 2021). Tính trên toàn bộ vốn CSH thì ROE còn thấp hơn (0,2% – 3,3%).
+  - Doanh thu giảm gần một nửa từ 2024 (mất hợp đồng dịch vụ công ích); biên gộp 5% – 11%.
+  - Định giá: Giá tham chiếu 7.900 VNĐ/cp, vốn hóa ~45 tỷ VNĐ, P/B ~0,33x (~0,78x trên vốn và các quỹ).
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

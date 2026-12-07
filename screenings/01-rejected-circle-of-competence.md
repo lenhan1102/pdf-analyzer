@@ -3493,11 +3493,14 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 310. LUT - Công ty Cổ phần Đầu tư Xây dựng Lương Tài
-- **Mã cổ phiếu:** `LUT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LUT` (Sàn UPCOM — **bị đình chỉ giao dịch** từ 06/2026 và đưa vào diện cảnh báo 07/2026; phiên khớp gần nhất 19/06/2026)
+- **Ngành nghề niêm yết:** Xây dựng / Thi công công trình dân dụng, hạ tầng, giao thông; cho thuê nhà ở, văn phòng (tiền thân Đội thi công cơ giới và duy tu đường bộ, 1987); 22 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu xây dựng + BĐS**, ngoài Vòng tròn năng lực.
+  - **Đã ngừng hoạt động:** VNDirect chỉ có BCTC đến 2023; doanh thu giảm từ 253,3 (2020) còn 0 (2023); năm 2022 lỗ -74,8 tỷ VNĐ. Hàng tồn kho 294,0 tỷ VNĐ (~61% tổng tài sản) và vay ngắn hạn 115,3 tỷ VNĐ đứng yên.
+  - Định giá: Giá 500 VNĐ/cp, vốn hóa ~7,5 tỷ VNĐ, P/B ~0,07x.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã bổ sung đầy đủ. Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
@@ -4806,3 +4809,23 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
     > **Lợi nhuận tăng đột biến từ Q4/2025:** Q4/2025 có thu nhập khác 188,1 tỷ VNĐ; Q2/2026 lợi nhuận gộp 430,4 tỷ VNĐ trên doanh thu 1.184,6 tỷ VNĐ (biên ~36%), khác hẳn mức 2% – 7% các năm trước, nhiều khả năng từ quyết toán công trình hoặc hoàn nhập dự phòng (chưa đọc văn bản giải trình). Nếu coi EPC nằm trong vòng tròn năng lực, LLM sẽ qua Bước 4 nhờ ROE 2025 (38,5%), nhưng cần loại trừ phần lợi nhuận bất thường trước khi kết luận.
   - Định giá: Giá 42.500 VNĐ/cp, vốn hóa ~3.388 tỷ VNĐ, P/B ~1,56x (BVPS ~27.190 VNĐ/cp tại 30/09/2026), P/E ~3,4x (TTM 1.009,8 tỷ VNĐ). Đang chia cổ tức 2025 bằng cổ phiếu và có phương án thoái vốn tại Lilama 69-1 (10/2026).
 - **Ngày Phân Tích:** 07/12/2026 (Hiệu đính phân loại lại từ Bước 4)
+
+---
+
+### 447. MA1 - Công ty cổ phần Thiết bị
+- **Mã cổ phiếu:** `MA1` (Sàn UPCOM — 168/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Bất động sản / Cho thuê văn phòng, kho bãi, trung tâm thương mại Mac Plaza; chủ dự án chung cư Grande Park Hà Đông (39.767 m² đất, 5 tháp 25 tầng, 2.242 căn hộ); xuất nhập khẩu máy móc, nông sản (mảng truyền thống); 40 lao động
+- **Lý do loại trừ tại Bước 1:**
+  - **BĐS cho thuê và BĐS nhà ở:** Doanh thu chủ yếu từ cho thuê BĐS đầu tư (nguyên giá còn lại 173,5 tỷ VNĐ, cuối 2025), cộng với dự án chung cư Grande Park. Mac Plaza là TTTM – văn phòng thông thường tại Hà Nội, không phải TTTM độc quyền theo ngoại lệ của Bước 1. Hồ sơ cũ xếp File 5 với ngành "Nguyên vật liệu" là sai ngành — *(Hiệu đính chuyển từ File 5 sang Bước 1.)*
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 84,6 | 29,3% | 12,0 | 125,8 | 9,8% | 31,8 |
+  | 2022 | 102,6 | 50,7% | 31,3 | 151,4 | 22,6% | 51,0 |
+  | 2023 | 122,8 | 51,4% | 41,5 | 181,0 | 25,0% | 67,0 |
+  | 2024 | 134,1 | 59,3% | 56,9 | 221,4 | 28,3% | 67,1 |
+  | 2025 | 130,3 | 60,2% | 59,6 | 265,0 | 24,5% | 72,8 |
+
+  - > [!NOTE]
+    > **Hiệu quả tài chính rất tốt nếu được miễn Bước 1:** ROE 22,6% – 28,3% (2022 – 2025), biên gộp ~60%, đã trả hết nợ vay từ 2024, CFO 67 – 73 tỷ VNĐ/năm, tiền gửi 117,5 tỷ VNĐ. Định giá: Giá 32.200 VNĐ/cp, vốn hóa ~324 tỷ VNĐ, P/E ~5,4x (2025), P/B ~1,22x. Không có BCTC quý trên VNDirect.
+- **Ngày Phân Tích:** 07/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 1)

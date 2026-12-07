@@ -307,7 +307,7 @@
 | 306 | `LO5` | Công ty Cổ phần Lilama 5 | UPCOM | Xây lắp, lắp máy công trình (Lilama) | Nhà thầu lắp máy; lỗ 7 năm liên tiếp 2019-2025, vốn CSH âm -126.1 tỷ | 07/12/2026 |
 | 308 | `LQN` | Công ty cổ phần Licogi Quảng Ngãi | UPCOM | Xây lắp, BĐS, mỏ cát & đá xây dựng | Xây lắp + BĐS + VLXD đại trà; lỗ 6 năm liên tiếp, vốn CSH âm; vốn điều lệ 18.9 tỷ dưới ngưỡng đại chúng | 07/12/2026 |
 | 309 | `LSG` | Công ty cổ phần Bất động sản Sài Gòn VINA | UPCOM | BĐS dân cư (Dragon Riverside City) | BĐS dân dụng; doanh thu cốt lõi gần 0, ROE 0.3-1.9%, P/B ~2.86 | 07/12/2026 |
-| 310 | `LUT` | Công ty Cổ phần Đầu tư Xây dựng Lương Tài | UPCOM | Bất động sản và Xây dựng | Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực. | 13/09/2026 |
+| 310 | `LUT` | Công ty Cổ phần Đầu tư Xây dựng Lương Tài | UPCOM (đình chỉ GD) | Thi công xây dựng, cho thuê nhà | Nhà thầu xây dựng đã ngừng hoạt động (doanh thu 0 năm 2023), bị đình chỉ giao dịch 06/2026 | 07/12/2026 |
 | 311 | `MBT` | Công ty cổ phần Bất động sản cho thuê Minh Bảo Tín | UPCOM | Chưa phân loại | Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Chưa phân loại), ngoài Vòng tròn năng lực. | 13/09/2026 |
 | 312 | `MCG` | Công ty Cổ phần Năng Lượng và Bất động sản MCG | UPCOM | Bất động sản và Xây dựng | Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực. | 13/09/2026 |
 | 313 | `MEC` | Công ty Cổ phần Cơ khí - lắp máy Sông Đà | UPCOM | Bất động sản và Xây dựng | Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực. | 13/09/2026 |
@@ -439,3 +439,4 @@
 | 439 | `L63` | CTCP Lilama 69-3 | UPCOM (diện cảnh báo) | Chế tạo, lắp đặt thiết bị công trình (Lilama) | Nhà thầu lắp máy (tiền lệ L10, L35); năm ROE cao duy nhất (2024) bị kiểm toán ngoại trừ vì chưa trích dự phòng 15.28 tỷ (hiệu đính từ File 5) | 07/12/2026 |
 | 440 | `LEC` | Công ty Cổ phần Bất động sản Điện lực Miền Trung | UPCOM | BĐS nhà ở Đà Nẵng (EVNLand Central) | BĐS dân dụng (đất nền, căn hộ); cũng lỗ 4 năm liên tiếp 2022-2025 (hiệu đính từ Bước 4) | 07/12/2026 |
 | 441 | `LLM` | Tổng Công ty Lắp máy Việt Nam - CTCP | UPCOM | Tổng thầu EPC, xây lắp, cơ khí (Lilama) | Tổng thầu EPC theo công trình, nhất quán với các công ty con Lilama; lợi nhuận 2025-2026 tăng đột biến cần kiểm chứng (hiệu đính từ Bước 4) | 07/12/2026 |
+| 442 | `MA1` | Công ty cổ phần Thiết bị | UPCOM | Cho thuê văn phòng, kho, TTTM Mac Plaza; dự án chung cư Grande Park | BĐS cho thuê và nhà ở (không phải TTTM độc quyền); ROE 22.6-28.3% nếu được miễn B1 (hiệu đính từ File 5) | 07/12/2026 |
