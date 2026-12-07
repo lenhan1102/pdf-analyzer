@@ -47,6 +47,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 35 | **HTM** | Tổng Công ty Thương mại Hà Nội - CTCP | Thương mại XNK, bán lẻ & hạ tầng thương mại (Hapro) | Lỗ 4 năm liên tiếp 2022-2025 (2023-2025: -30,7 / -23,1 / -33,2 tỷ), 9T/2026 lỗ -6,1 tỷ | 2026-11-20 |
 | 36 | **JOS** | Công ty Cổ phần Chế biến Thủy sản Xuất khẩu Minh Hải | Chế biến thủy sản xuất khẩu (Cà Mau) | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -33,8 / -39,5 / -189,5 tỷ), vốn CSH âm -503,9 tỷ, nợ quá hạn ngân hàng 217 tỷ | 2026-12-01 |
 | 37 | **KVC** | CTCP Sản xuất Xuất nhập khẩu Inox Kim Vĩ | Sản xuất ống, cuộn inox | Lỗ 6 năm liên tiếp 2020-2025 (2023-2025: -14,0 / -1,0 / -28,5 tỷ), lợi nhuận gộp âm, tồn kho ~62% tổng tài sản | 2026-12-04 |
+| 38 | **LMH** | Công ty Cổ phần Quốc tế Holding | Thương mại dung môi, hóa chất, xăng dầu | Lỗ liên tục từ 2019 (2022-2024: -22,2 / -70,8 / -5,9 tỷ; 9T/2025 -4,2 tỷ), doanh thu bằng 0 từ 2024, vốn CSH âm -54,2 tỷ | 2026-12-07 |
 
 ---
 
@@ -766,3 +767,24 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). Hồ sơ cũ xếp Bước 4 (ROE âm) — *(Hiệu đính chuyển từ Bước 4 sang Bước 2 theo đúng thứ tự phễu.)*
   - Định giá: Giá 900 VNĐ/cp, vốn hóa ~45 tỷ VNĐ, P/B ~0,10x.
 - **Ngày Phân Tích:** 04/12/2026 (Hiệu đính phân loại lại từ Bước 4)
+
+---
+
+### 39. LMH - Công ty Cổ phần Quốc tế Holding
+- **Mã cổ phiếu:** `LMH` (Sàn UPCOM — 54/272 phiên có khớp lệnh; **duy trì diện hạn chế giao dịch** theo Quyết định 1294 của SGDHN, 10/2026)
+- **Ngành nghề niêm yết:** Thương mại / Kinh doanh dung môi, hóa chất (Naphtha, Solmix, Ethanol), xăng dầu và BĐS (tiền thân CTCP Dịch vụ Tổng hợp Dầu khí Thăng Long, 2012); 16 lao động
+- **Lý do loại trừ tại Bước 2 (Lỗ liên tục từ 2019):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo; chưa có BCTC năm 2025):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 22,0 | -19,6 | **-112,8** | 37,6 | **Lỗ** |
+    | 2022 | 25,4 | 2,4 | **-22,2** | 26,9 | **Lỗ** |
+    | 2023 | 54,7 | 1,7 | **-70,8** | -44,0 | **Lỗ** |
+    | 2024 | 0,0 | 0,0 | **-5,9** | -49,9 | **Lỗ** |
+    | 9T/2025 | 0,0 | 0,0 | **-4,2** | -54,2 | **Lỗ** |
+
+  - **Ngừng kinh doanh, vốn CSH âm:** Doanh thu giảm từ 1.544,4 tỷ VNĐ (2019) về 0 từ 2024; lỗ lũy kế -306,2 tỷ VNĐ trên vốn điều lệ 256,3 tỷ VNĐ. Phải thu giảm từ 428,6 (2019) còn 4,9 tỷ VNĐ — phần lớn đã bị trích lập/xóa.
+  - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất có số liệu (2022, 2023, 2024) và tiếp tục lỗ 9T/2025. Hồ sơ cũ xếp Bước 1 ("BĐS dân dụng"), nhưng BĐS không phải mảng chính — *(Hiệu đính chuyển từ Bước 1 sang Bước 2.)*
+  - Thành viên HĐQT và BKS từ nhiệm 08/2026; công ty đổi tên tiếng Anh và trụ sở 10/2026. Định giá: Giá 800 VNĐ/cp, vốn hóa ~20 tỷ VNĐ; BVPS âm.
+- **Ngày Phân Tích:** 07/12/2026 (Hiệu đính phân loại lại từ Bước 1)

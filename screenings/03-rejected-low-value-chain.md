@@ -531,3 +531,30 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
   - Thực tế: P/B = 1.28 >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ tài sản Net-Net.
 - **Lý do bị loại:** 80% doanh thu 2025 là thương mại hàng hóa biên gộp ~8%, mảng tự sản xuất H2O2 đại trà biên gộp 4% – 10% (trừ năm giá cao 2022), không có quyền định giá; P/B ~1,28 lần nên bị loại tại Bước 3. *(Hiệu đính chuyển từ Bước 4 sang Bước 3. Lưu ý: ROE 2022 đạt 12,4% nhờ giá H2O2 tăng đột biến — nếu được xét tiếp sẽ qua Bước 4 theo tiêu chí "1 năm ≥ 10%".)*
 - **Ngày sàng lọc:** 2026-11-16
+
+---
+
+### 30. LMC - Công ty Cổ phần Long Beach LMC
+- **Mã cổ phiếu:** `LMC` (Sàn UPCOM — 183/272 phiên có khớp lệnh, khối lượng rất nhỏ). Nay đổi tên thành **CTCP LUMI Holdings**.
+- **Ngành nghề niêm yết:** Nguyên vật liệu (cũ) / Thương mại, xuất khẩu bột canxi cacbonat và đá vôi trắng mua từ các mỏ ở Yên Bái; ngành nghề chính hiện đăng ký là hoạt động hỗ trợ dịch vụ tài chính (mã 6619), sản phẩm chính "tư vấn đầu tư"; 5 lao động
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Không thuộc nhóm BĐS/xây lắp/VLXD.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 1,6 / 2,8 / 0,4 tỷ VNĐ.
+- **Vị thế chuỗi giá trị:**
+  - Không sở hữu mỏ: hồ sơ công ty mô tả nguồn đá "nhập từ các công ty khai thác" tại mỏ Mông Sơn và Lục Yên — tức là trung gian thương mại, không phải chủ mỏ như các trường hợp được giữ theo ngoại lệ tài nguyên (KCB).
+  - Quy mô rất nhỏ và thu hẹp: doanh thu giảm từ 39,0 (2019) còn 5,6 tỷ VNĐ (2025); 5 lao động. Biên gộp cao lên (36,9% – 41,9% năm 2024 – 2025) chỉ trên nền doanh thu vài tỷ VNĐ.
+  - Đang chuyển hướng: theo Báo cáo kết quả chào bán số 2711/2026/BC-LMC (27/11/2026), công ty đã đổi ngành nghề chính sang tư vấn đầu tư và chào bán riêng lẻ 3,5 triệu cp giá 10.000 VNĐ/cp (thu 35 tỷ VNĐ), nâng vốn điều lệ từ 15 lên 50 tỷ VNĐ; một quỹ đầu tư thuộc Vietinbank mua 1,5 triệu cp (30%).
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 29,3 | 10,1% | 2,3 | 21,4 | 11,1% | -12,2 |
+  | 2022 | 7,0 | 16,4% | 1,3 | 22,7 | 5,8% | 18,6 |
+  | 2023 | 12,2 | 19,0% | 1,6 | 24,3 | 6,9% | 1,6 |
+  | 2024 | 13,8 | 36,9% | 2,8 | 27,0 | 10,8% | 0,8 |
+  | 2025 | 5,6 | 41,9% | 0,4 | 27,4 | 1,5% | -22,4 |
+
+- **Định giá P/B thực tế:** **~0,88 lần** sau đợt chào bán (Giá 11.000 VNĐ/cp; BVPS ước ~12.470 VNĐ/cp = (27,4 + 35,0 tỷ VNĐ) / 5 triệu cp); trước chào bán ~0,60 lần. Vốn hóa ~55 tỷ VNĐ sau phát hành.
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Trung gian thương mại bột đá không sở hữu mỏ, doanh thu chỉ vài tỷ VNĐ/năm, nay chuyển sang mô hình tư vấn đầu tư chưa có kết quả; P/B >= 0,5. Ghi chú: ROE 2021 (11,1%) và 2024 (10,8%) vượt 10% nhưng trên LNST chỉ 2,3 – 2,8 tỷ VNĐ. *(Hiệu đính chuyển từ File 5 sang Bước 3.)*
+- **Ngày sàng lọc:** 2026-12-07

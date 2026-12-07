@@ -3417,38 +3417,40 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 302. LM3 - Công ty Cổ phần Lilama 3
-- **Mã cổ phiếu:** `LM3` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LM3` (Sàn UPCOM — chỉ 36/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây lắp / Lắp máy công trình nhiệt điện, thủy điện, xi măng; kinh doanh vật tư, VLXD (thành viên hệ thống Lilama, tiền thân thành lập 1960); 96 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình**, ngoài Vòng tròn năng lực.
+  - **Vốn CSH âm nhiều năm:** Vốn CSH -136,7 tỷ VNĐ (2024), lỗ lũy kế -188,2 tỷ VNĐ trên vốn điều lệ 51,5 tỷ VNĐ; vay ngắn hạn 176,7 tỷ VNĐ. Năm 2022 có lãi 40,5 tỷ VNĐ nhờ thu nhập khác 45,2 tỷ VNĐ; các năm khác lỗ hoặc lãi xấp xỉ 0 (2023: 0,5; 2024: 0,1 tỷ VNĐ). Doanh thu 2024 chỉ 27,8 tỷ VNĐ. VNDirect chưa có BCTC 2025 và BCTC quý.
+  - Phó Tổng Giám đốc bán 117.000 cp (06/2026); Chủ tịch HĐQT đăng ký bán 600.000 cp nhưng không bán được.
+  - Định giá: Giá 1.400 VNĐ/cp, vốn hóa ~7 tỷ VNĐ; BVPS âm.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy (cùng tiền lệ L10, L35, LLM). Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 303. LM7 - Công ty Cổ phần Lilama 7
-- **Mã cổ phiếu:** `LM7` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LM7` (Sàn UPCOM — chỉ 32/272 phiên có khớp lệnh; **bị đưa vào diện cảnh báo và duy trì diện hạn chế giao dịch** từ 04/2026)
+- **Ngành nghề niêm yết:** Xây lắp / Chế tạo, lắp đặt thiết bị cơ điện, kết cấu thép, bồn bể áp lực cho thủy điện, xi măng, lọc hóa dầu (thành viên hệ thống Lilama); 151 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
-### 304. LMH - Công ty Cổ phần Quốc tế Holding
-- **Mã cổ phiếu:** `LMH` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
-- **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Nguyên vật liệu), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình**, ngoài Vòng tròn năng lực.
+  - **Cũng rớt Bước 2:** Lỗ 6 năm liên tiếp 2020 – 2025 (2023 – 2025: -21,1 / -20,4 / -32,3 tỷ VNĐ). Doanh thu giảm từ 108,2 (2019) còn 10,0 tỷ VNĐ (2025), lỗ gộp -24,3 tỷ VNĐ năm 2025.
+  - Vốn CSH âm -71,5 tỷ VNĐ, lỗ lũy kế -129,5 tỷ VNĐ trên vốn điều lệ 50 tỷ VNĐ; vay ngắn hạn 66,9 tỷ VNĐ. Không có BCTC quý trên VNDirect.
+  - Định giá: Giá 2.400 VNĐ/cp, vốn hóa ~12 tỷ VNĐ; BVPS âm.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy (cùng tiền lệ L10, L35, LLM). Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
 ### 305. LMI - Công ty Cổ phần Đầu tư Xây dựng Lắp máy IDICO
-- **Mã cổ phiếu:** `LMI` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `LMI` (Sàn UPCOM — chỉ 39/272 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây lắp / Chế tạo, lắp đặt thiết bị máy móc công nghệ cho xi măng, thủy điện, đường dây 110 – 500 kV (hệ thống IDICO); 241 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Nhà thầu lắp máy theo công trình**, ngoài Vòng tròn năng lực.
+  - **Hiệu quả thấp:** ROE 2021 – 2025 chỉ 2,9% / 3,6% / 6,2% / 8,9% / 3,0%; biên gộp 9,4% – 16,4%. Doanh thu 2025 giảm 67% còn 85,6 tỷ VNĐ (LNST 2,6 tỷ VNĐ). Không có BCTC quý trên VNDirect.
+  - Định giá: Giá 7.900 VNĐ/cp (phiên khớp gần nhất 07/10/2026), vốn hóa ~43 tỷ VNĐ, P/B ~0,50x.
+  - Ghi chú: Hồ sơ cũ ghi lý do "BĐS dân dụng"; đã hiệu đính thành nhà thầu lắp máy (cùng tiền lệ L10, L35, LLM). Kết quả không đổi.
+- **Ngày Phân Tích:** 07/12/2026 (Thẩm định lại, giữ Bước 1; hiệu đính lý do)
 
 ---
 
