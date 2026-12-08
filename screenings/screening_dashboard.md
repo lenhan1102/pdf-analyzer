@@ -9,18 +9,18 @@ Tài liệu này theo dõi toàn bộ trạng thái của các mã cổ phiếu 
 ```mermaid
 pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị Trường)
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 429
-    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 39
+    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 40
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 30
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 441
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 440
     "🏆 Đạt Chuẩn File 5" : 702
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,147 / 1,641** mã (**69.90%** — Đã rà soát chi tiết đến mã `MND`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,152 / 1,641** mã (**70.20%** — Đã rà soát chi tiết đến mã `MQN`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **429** mã (26.14%)
-- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **39** mã (2.38%)
+- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **40** mã (2.44%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **30** mã (1.83%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **441** mã (26.87%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **440** mã (26.81%)
 - **Số mã đạt chuẩn lọt vào File 5 (Champions):** **702** mã (42.78%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
@@ -34,9 +34,9 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | :---: | :--- | :--- | :--- | :--- |
 | ⚡ | [00-quick-summary-all.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/00-quick-summary-all.md) | **Bảng Tổng Hợp Siêu Tốc Toàn Bộ Cổ Phiếu** (Cheat-sheet tra cứu) | **1,641** mã | Xem chi tiết từng mã |
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **429** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
-| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **39** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **40** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **30** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **441** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **440** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **702** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
@@ -1194,6 +1194,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1145 | **MML** | Công ty Cổ phần Masan MEATLife | Thực phẩm (thịt) | ✅ Pass | ✅ Pass (LNST mẹ -385.5 / 27.0 / 563.0 tỷ) | ✅ Pass (Thịt có thương hiệu) | ⚠️ Pass tối thiểu (chỉ ROE 2025 = 11.9%) | 🏆 **Lọt vào File 5** (có điều kiện) | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1146 | **MNB** | Tổng Công ty May Nhà Bè - Công ty Cổ phần | Dệt may | ✅ Pass | ✅ Pass (LNST mẹ 31.7 / 91.0 / 153.9 tỷ) | ✅ Pass (Tiền lệ may mặc, có thương hiệu) | ✅ Pass (ROE >= 10% 2022, 2024, 2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1147 | **MND** | Công ty Cổ phần Môi trường Nam Định | Dịch vụ môi trường | ✅ Pass | ✅ Pass (LNST 2.4 / 2.9 / 3.2 tỷ) | ✅ Pass (Dịch vụ công ích) | ✅ Pass (ROE >= 10% 2024-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1148 | **MPC** | Công ty Cổ phần Tập đoàn Thủy sản Minh Phú | Thủy sản | ✅ Pass | ✅ Pass (LNST mẹ -98.2 / -197.0 / 523.5 tỷ) | ✅ Pass (Tôm chế biến, tiền lệ FMC, CAT) | ✅ Pass (ROE >= 10% 2021, 2022, 2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1149 | **MPT** | Công ty cổ phần Tập đoàn Trường Tiền | Dệt may | ✅ Pass | ❌ Loại (LNST -2.5 / -17.5 / -0.7 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 1150 | **MPY** | Công ty Cổ phần Môi trường Đô thị Phú Yên | Dịch vụ môi trường | ✅ Pass | ✅ Pass (LNST 8.1 / 8.5 / 9.5 tỷ) | ✅ Pass (Dịch vụ công ích) | ✅ Pass (ROE >= 10% 2022-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1151 | **MQB** | Công ty Cổ phần Môi trường và phát triển Đô thị Quảng Bình | Dịch vụ môi trường | ✅ Pass | ✅ Pass (LNST 3.1 / 3.3 / 3.4 tỷ) | — | ❌ Loại (ROE 2021-2025 6.7% - 7.7%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1152 | **MQN** | Công ty Cổ phần Môi trường đô thị Quảng Ngãi | Dịch vụ môi trường | ✅ Pass (Cốt lõi môi trường) | ✅ Pass (LNST mẹ 37.9 / 38.3 / 56.0 tỷ) | ✅ Pass (Dịch vụ công ích) | ✅ Pass (ROE >= 10% 2021, 2023-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 

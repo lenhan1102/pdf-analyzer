@@ -48,6 +48,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 36 | **JOS** | Công ty Cổ phần Chế biến Thủy sản Xuất khẩu Minh Hải | Chế biến thủy sản xuất khẩu (Cà Mau) | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -33,8 / -39,5 / -189,5 tỷ), vốn CSH âm -503,9 tỷ, nợ quá hạn ngân hàng 217 tỷ | 2026-12-01 |
 | 37 | **KVC** | CTCP Sản xuất Xuất nhập khẩu Inox Kim Vĩ | Sản xuất ống, cuộn inox | Lỗ 6 năm liên tiếp 2020-2025 (2023-2025: -14,0 / -1,0 / -28,5 tỷ), lợi nhuận gộp âm, tồn kho ~62% tổng tài sản | 2026-12-04 |
 | 38 | **LMH** | Công ty Cổ phần Quốc tế Holding | Thương mại dung môi, hóa chất, xăng dầu | Lỗ liên tục từ 2019 (2022-2024: -22,2 / -70,8 / -5,9 tỷ; 9T/2025 -4,2 tỷ), doanh thu bằng 0 từ 2024, vốn CSH âm -54,2 tỷ | 2026-12-07 |
+| 39 | **MPT** | Công ty cổ phần Tập đoàn Trường Tiền | Dệt may (ngừng hoạt động) | Lỗ 4 năm liên tiếp 2022-2025 (2023-2025: -2,5 / -17,5 / -0,7 tỷ), doanh thu bằng 0 từ 2022, kiểm toán nghi ngờ khả năng hoạt động liên tục | 2026-12-08 |
 
 ---
 
@@ -788,3 +789,26 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất có số liệu (2022, 2023, 2024) và tiếp tục lỗ 9T/2025. Hồ sơ cũ xếp Bước 1 ("BĐS dân dụng"), nhưng BĐS không phải mảng chính — *(Hiệu đính chuyển từ Bước 1 sang Bước 2.)*
   - Thành viên HĐQT và BKS từ nhiệm 08/2026; công ty đổi tên tiếng Anh và trụ sở 10/2026. Định giá: Giá 800 VNĐ/cp, vốn hóa ~20 tỷ VNĐ; BVPS âm.
 - **Ngày Phân Tích:** 07/12/2026 (Hiệu đính phân loại lại từ Bước 1)
+
+---
+
+### 40. MPT - Công ty cổ phần Tập đoàn Trường Tiền
+- **Mã cổ phiếu:** `MPT` (Sàn UPCOM — 53/273 phiên có khớp lệnh; **duy trì diện hạn chế giao dịch**, thông báo gần nhất 06/2026)
+- **Ngành nghề niêm yết:** Dệt may / Tên hiện tại CTCP Tập đoàn MPT, tiền thân CTCP May Phú Thành (2008): may mặc, dệt bít tất, sợi, phụ liệu may và giày dép; chỉ còn 5 lao động
+- **Lý do loại trừ tại Bước 2 (Lỗ 4 năm liên tiếp 2022 – 2025):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 49,7 | 5,0 | 0,1 | 188,5 | Lãi xấp xỉ 0 |
+    | 2022 | 0,0 | 0,0 | **-1,6** | 186,8 | **Lỗ** |
+    | 2023 | 0,0 | 0,0 | **-2,5** | 184,3 | **Lỗ** |
+    | 2024 | 0,0 | -16,7 | **-17,5** | 166,8 | **Lỗ** |
+    | 2025 | 0,0 | 0,0 | **-0,7** | 166,1 | **Lỗ** |
+    | 9T/2026 | 0,0 | 0,0 | **-0,6** | 165,6 | **Lỗ** |
+
+  - **Ngừng sản xuất kinh doanh:** Không phát sinh doanh thu từ 2022; năm 2024 lỗ gộp -16,7 tỷ VNĐ do giảm giá hàng tồn kho (37,0 xuống 20,3 tỷ VNĐ).
+  - **Tài sản gần như không xác minh được:** Theo giải trình BCTC bán niên 2026, kiểm toán không thể xác nhận 118,97 tỷ VNĐ phải thu và 37,2 tỷ VNĐ đầu tư tài chính; các khoản có rủi ro khó thu hồi chiếm 93,37% tổng tài sản, dẫn đến **nghi ngờ đáng kể về khả năng hoạt động liên tục**. Ban điều hành mới cho biết không nhận được đầy đủ hồ sơ bàn giao từ HĐQT và ban điều hành cũ ([Công văn giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-08-18/000000016742104_VI_CV_giai_trinh_LNST_va_y_kien_kiem_toan.pdf)).
+  - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025) và tiếp tục lỗ 9T/2026. *(Hiệu đính chuyển từ Bước 4 sang Bước 2.)*
+  - Định giá: Giá 500 VNĐ/cp, vốn hóa ~8,6 tỷ VNĐ, P/B ~0,05x — giá trị sổ sách phần lớn là phải thu không xác minh được.
+- **Ngày Phân Tích:** 08/12/2026 (Hiệu đính phân loại lại từ Bước 4)

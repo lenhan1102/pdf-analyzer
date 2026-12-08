@@ -5198,21 +5198,28 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 267. MPT - Công ty cổ phần Tập đoàn Trường Tiền
-- **Mã cổ phiếu:** `MPT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Hàng tiêu dùng
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-0.6%, -1.4%, -10.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 268. MQB - Công ty Cổ phần Môi trường và phát triển Đô thị Quảng Bình
-- **Mã cổ phiếu:** `MQB` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `MQB` (Sàn UPCOM — **chỉ 2/273 phiên có khớp lệnh**)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Vệ sinh môi trường; quản lý, vận hành 203 km chiếu sáng công cộng, ~163,7 km thoát nước và hệ thống xử lý nước thải 7.200 m³/ngày đêm tại Đồng Hới (tỉnh Quảng Bình cũ, nay thuộc Quảng Trị); 237 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 3,1 / 3,3 / 3,4 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH (14000) | Vốn và các quỹ (14100) | ROE trên 14000 | ROE trên 14100 (cách tính HEP) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 47,8 | 21,1% | 2,8 | 76,5 | 41,7 | 3,4% | 6,7% | -3,0 |
+  | 2022 | 59,7 | 17,5% | 3,1 | 70,2 | 42,5 | 4,2% | 7,4% | -19,1 |
+  | 2023 | 61,8 | 18,8% | 3,1 | 61,1 | 42,7 | 4,7% | 7,3% | 1,2 |
+  | 2024 | 67,8 | 20,8% | 3,3 | 58,5 | 44,2 | 5,5% | 7,6% | 6,9 |
+  | 2025 | 66,2 | 19,9% | 3,4 | 55,7 | 43,6 | 5,9% | 7,7% | 2,6 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (3.7%, 3.3%, 5.0%, 5.7%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - Vốn CSH 14000 bao gồm nguồn kinh phí nhà nước hình thành TSCĐ (14300: 12,1 tỷ VNĐ cuối 2025, giảm dần từ 48,2 tỷ VNĐ năm 2020). Ngay cả khi loại khoản này (cách tính HEP), ROE 2021 – 2025 vẫn chỉ 6,7% – 7,7%, dưới ngưỡng 10%.
+  - LNST đi ngang ~3 tỷ VNĐ/năm; chi phí quản lý (~11 tỷ VNĐ) ăn phần lớn lợi nhuận gộp. Không công bố BCTC quý.
+  - Định giá: Giá 3.100 VNĐ/cp (phiên khớp gần nhất 28/10/2026), vốn hóa ~11 tỷ VNĐ, P/B ~0,26x (trên vốn và các quỹ).
+- **Ngày Phân Tích:** 08/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

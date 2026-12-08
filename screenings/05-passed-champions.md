@@ -14742,3 +14742,105 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Sắp mất tư cách công ty đại chúng và hủy đăng ký giao dịch:** HNX đưa MND vào diện cảnh báo từ 10/04/2026 vì vốn điều lệ thực góp và vốn CSH dưới 30 tỷ VNĐ theo Luật 56/2024/QH15 ([QĐ 346/QĐ-SGDHN](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-06/000000016105948_346.pdf)). Công ty giải trình **không có nhu cầu tăng vốn** và đề nghị HNX hướng dẫn thủ tục khi không còn là công ty đại chúng ([Công văn giải trình 04/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-14/000000016138988_CamScanner_14426_09.20.pdf)). Thanh khoản gần như bằng 0; lợi nhuận tuyệt đối rất nhỏ (~3 tỷ VNĐ/năm), biên ròng ~3,4%. Giữ trong File 5 theo dữ liệu, cùng cách xử lý IHK.
 - **Hành động tiếp theo:** Theo dõi quyết định hủy đăng ký giao dịch của HNX.
 - **Ngày tốt nghiệp phễu:** 2026-12-07
+
+---
+
+### 455. MPC - Công ty Cổ phần Tập đoàn Thủy sản Minh Phú
+- **Mã cổ phiếu:** `MPC` (Sàn UPCOM — 273/273 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Thủy sản / Nuôi, chế biến và xuất khẩu tôm (tôm đông lạnh, tôm chế biến giá trị gia tăng) sang Mỹ, Nhật Bản, EU, Canada, Hàn Quốc; doanh nghiệp thủy sản đầu tiên đạt chuẩn Global GAP; 13.098 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Xí nghiệp cung ứng hàng xuất khẩu Minh Phú (1992), cổ phần hóa 2006. Vốn điều lệ 4.010,9 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **Doanh nghiệp xuất khẩu tôm lớn nhất Việt Nam**, có chuỗi từ giống, nuôi đến chế biến sâu — cùng tiền lệ tôm chế biến FMC, CAT trong File 5.
+  - **ROE ≥ 10% trong 3/5 năm:** 12,2% / 15,0% / -1,8% / -3,9% / 10,5% (2021 – 2025, tính trên vốn CSH của cổ đông công ty mẹ).
+  - **Phục hồi rõ nét 2025 – 2026:** Biên gộp từ 7,8% (2024) lên 12,4% (2025); 9T/2026 doanh thu 12.297,3 tỷ VNĐ (+20,0%), LNST hợp nhất 553,7 tỷ VNĐ (+36,7%).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 13.577,5 | 14,3% | 641,8 | 5.356,9 | **12,2%** | -686,9 |
+  | 2022 | 16.425,2 | 16,8% | 822,6 | 5.643,8 | **15,0%** | 575,8 |
+  | 2023 | 10.767,4 | 10,1% | -98,2 | 5.323,3 | -1,8% | 284,7 |
+  | 2024 | 14.735,2 | 7,8% | -197,0 | 4.780,4 | -3,9% | 1.010,1 |
+  | 2025 | 14.598,2 | 12,4% | 523,5 | 5.221,9 | **10,5%** | -473,6 |
+  | 9T/2026 | 12.297,3 | 13,6% | 530,7 | 5.646,5 | — | -840,1 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~7,7x TTM** (LNST mẹ Q4/2025 – Q3/2026: 652,5 tỷ VNĐ; EPS ~1.630 VNĐ/cp trên 400,9 triệu cp); ~9,6x theo LNST mẹ 2025.
+  - **P/B:** **~0,89x** (Giá 12.500 VNĐ/cp ngày 08/12/2026 so với BVPS ~14.080 VNĐ/cp tại 30/09/2026); vốn hóa ~5.012 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Thủy sản chế biến xuất khẩu.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST mẹ 2023 – 2025 lần lượt -98,2 / -197,0 / 523,5 tỷ VNĐ (không lỗ cả 3 năm).
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Tôm chế biến giá trị gia tăng, thương hiệu xuất khẩu dẫn đầu (tiền lệ FMC, CAT).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021, 2022 và 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Vốn lưu động phình to, dòng tiền âm:** Tồn kho tăng từ 3.934,3 (2024) lên 6.218,4 tỷ VNĐ (30/09/2026); vay ngắn hạn 5.882,6 tỷ VNĐ (~1,1 lần vốn CSH mẹ). CFO âm năm 2025 (-473,6 tỷ VNĐ) và cả 3 quý 2026 (lũy kế -840,1 tỷ VNĐ). Lợi nhuận Q3/2026 giảm còn 130,9 tỷ VNĐ (Q3/2025: 228,2 tỷ VNĐ) do chi phí nguyên liệu tăng ([Giải trình Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-11-05/000000017021057_EN_Giaitrinhchenhlechloinhuan_Hopnhat_Q3.2026.pdf)). Ngành tôm chịu chu kỳ giá, thuế chống bán phá giá/chống trợ cấp của Mỹ; ROE âm 2023 – 2024.
+- **Hành động tiếp theo:** Theo dõi vòng quay tồn kho và CFO quý 4/2026; tác động thuế của Mỹ lên biên gộp.
+- **Ngày tốt nghiệp phễu:** 2026-12-08
+
+---
+
+### 456. MPY - Công ty Cổ phần Môi trường Đô thị Phú Yên
+- **Mã cổ phiếu:** `MPY` (Sàn UPCOM — chỉ 31/273 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Thu gom, vận chuyển, xử lý rác thải, chăm sóc cây xanh công cộng, chiếu sáng cho TP. Tuy Hòa và các khu vực lân cận (tỉnh Phú Yên cũ, nay thuộc tỉnh Đắk Lắk); 460 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Công ty Quản lý Nhà và Công trình Đô thị thuộc Sở Xây dựng Phú Yên (1989), cổ phần hóa 01/2014. Vốn điều lệ 61,4 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 4/5 năm và tăng dần:** 9,5% / 10,1% / 11,5% / 11,7% / 12,8% (2021 – 2025).
+  - **Tăng trưởng đều, không vay:** Doanh thu tăng từ 138,0 (2021) lên 215,5 tỷ VNĐ (2025); tiền mặt và tiền gửi 40,2 tỷ VNĐ cuối 2025; cổ tức tiền mặt ~3,7 tỷ VNĐ/năm (~600 VNĐ/cp).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; công ty không công bố BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 138,0 | 16,2% | 6,6 | 69,0 | 9,5% | 8,2 |
+  | 2022 | 156,5 | 15,2% | 7,0 | 69,9 | **10,1%** | 13,5 |
+  | 2023 | 184,9 | 13,5% | 8,1 | 72,0 | **11,5%** | -9,5 |
+  | 2024 | 196,2 | 14,2% | 8,5 | 73,7 | **11,7%** | 15,4 |
+  | 2025 | 215,5 | 14,3% | 9,5 | 75,6 | **12,8%** | 23,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~5,3x** (LNST 2025: 9,5 tỷ VNĐ; EPS ~1.550 VNĐ/cp trên 6,14 triệu cp)
+  - **P/B:** **~0,67x** (Giá tham chiếu 8.200 VNĐ/cp ngày 08/12/2026 so với BVPS ~12.300 VNĐ/cp tại 31/12/2025); vốn hóa ~50 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ môi trường đô thị.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 8,1 / 8,5 / 9,5 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Nhà cung cấp dịch vụ công ích chủ lực của địa phương.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% trong 2022 – 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Biên mỏng, thanh khoản thấp, phụ thuộc ngân sách địa phương:** Biên ròng chỉ ~4,4%; ROE vừa qua ngưỡng (10 – 13%). Doanh thu phụ thuộc hợp đồng đặt hàng dịch vụ công ích sau khi sáp nhập tỉnh (Phú Yên vào Đắk Lắk), có thể thay đổi đơn giá hoặc phạm vi phục vụ. Chỉ 31/273 phiên có giao dịch. Không công bố BCTC quý.
+- **Hành động tiếp theo:** Xác minh tỷ lệ sở hữu nhà nước và hợp đồng dịch vụ công ích sau sáp nhập tỉnh.
+- **Ngày tốt nghiệp phễu:** 2026-12-08
+
+---
+
+### 457. MQN - Công ty Cổ phần Môi trường đô thị Quảng Ngãi
+- **Mã cổ phiếu:** `MQN` (Sàn UPCOM — 177/273 phiên có khớp lệnh, khối lượng nhỏ)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Thu gom, vận chuyển, xử lý rác thải; chăm sóc cây xanh; chiếu sáng công cộng, đèn tín hiệu; thoát nước đô thị; dịch vụ tang lễ tại Quảng Ngãi; mở rộng ra Việt Trì (Phú Thọ) qua công ty con CTCP Môi trường và Dịch vụ Đô thị Việt Trì (97,86%); 1.128 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Công ty Công trình đô thị thị xã Quảng Ngãi (1989). Vốn điều lệ 82,1 tỷ VNĐ cuối 2025, tăng lên ~93,2 tỷ VNĐ (9,32 triệu cp) sau đợt trả cổ tức 2025 bằng cổ phiếu (12/2026).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 4/5 năm:** 11,7% / 9,2% / 17,8% / 15,6% / 19,6% (2021 – 2025, tính trên vốn CSH 14000 trừ lợi ích CĐTS). Nếu loại nguồn kinh phí nhà nước 30,7 tỷ VNĐ (14300, cách tính HEP) thì ROE còn cao hơn: 14,5% / 11,0% / 20,8% / 17,9% / 22,0%.
+  - **Tăng trưởng nhờ mở rộng địa bàn:** Doanh thu tăng từ 152,2 (2020) lên 732,1 tỷ VNĐ (2025) sau khi mua lại Môi trường Việt Trì (2021).
+  - **Người nội bộ gom cổ phiếu:** CTCP Đầu tư Mầm Xanh (người có liên quan của Phó Tổng Giám đốc) mua 1.621.927 cp (09/2026); một người có liên quan khác mua thêm nhiều đợt.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm qua VNDirect Finfo; công ty không công bố BCTC quý):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 312,3 | 16,5% | 18,8 | 182,1 | **11,7%** | 3,7 |
+  | 2022 | 375,4 | 16,9% | 17,4 | 197,0 | 9,2% | -18,2 |
+  | 2023 | 573,9 | 15,7% | 37,9 | 228,3 | **17,8%** | 8,9 |
+  | 2024 | 596,6 | 18,2% | 38,3 | 261,4 | **15,6%** | 20,7 |
+  | 2025 | 732,1 | 17,1% | 56,0 | 310,1 | **19,6%** | 254,1 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~3,1x** (LNST mẹ 2025: 56,0 tỷ VNĐ; EPS ~6.010 VNĐ/cp trên 9,32 triệu cp sau chia cổ tức cổ phiếu)
+  - **P/B:** **~0,56x** (Giá 18.500 VNĐ/cp ngày 08/12/2026 so với BVPS ~33.270 VNĐ/cp tính trên 9,32 triệu cp; ~0,62x nếu loại nguồn kinh phí nhà nước); vốn hóa ~172 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ môi trường đô thị là mảng cốt lõi; mảng nhà ở xã hội mới phát sinh doanh thu từ 2025 (~17,7% doanh thu).
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST mẹ 2023 – 2025 lần lượt 37,9 / 38,3 / 56,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Nhà cung cấp dịch vụ công ích chủ lực tại Quảng Ngãi và Việt Trì.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021 và 2023 – 2025 (2023 – 2024 chưa có doanh thu nhà ở xã hội).
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Lấn sang BĐS, BCTC 2025 bị kiểm toán ngoại trừ:** Công ty con gián tiếp Công ty TNHH Nhà ở xã hội Minh Phương (Phú Thọ) tạm ghi nhận 129,9 tỷ VNĐ doanh thu bán, cho thuê nhà ở xã hội lô NO2 năm 2025 theo giá tạm tính khi giá bán chưa được phê duyệt; kiểm toán đưa ý kiến ngoại trừ vì chưa xác định được số điều chỉnh ([Giải trình 75/CTMTĐT](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-30/000000016045948_GIAI_TRINH_BCTC.pdf)). CFO 2025 tăng đột biến lên 254,1 tỷ VNĐ chủ yếu nhờ bán nhà. Năm 2026 tiếp tục góp vốn vào công ty con Phát triển nhà Quảng Ngãi, công ty nghĩa trang Thiên An Vĩnh Hằng Viên và cho công ty con vay 25 tỷ VNĐ. Nếu mảng BĐS trở thành động lực chính, cần xét lại Bước 1. Phải thu 201,5 tỷ VNĐ; capex 103,5 tỷ VNĐ năm 2025.
+- **Hành động tiếp theo:** Đọc báo cáo bộ phận BCTC hợp nhất 2025 để tách lợi nhuận mảng nhà ở xã hội; theo dõi giá bán được phê duyệt.
+- **Ngày tốt nghiệp phễu:** 2026-12-08
