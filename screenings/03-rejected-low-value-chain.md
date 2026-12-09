@@ -558,3 +558,32 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
   - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
 - **Lý do bị loại:** Trung gian thương mại bột đá không sở hữu mỏ, doanh thu chỉ vài tỷ VNĐ/năm, nay chuyển sang mô hình tư vấn đầu tư chưa có kết quả; P/B >= 0,5. Ghi chú: ROE 2021 (11,1%) và 2024 (10,8%) vượt 10% nhưng trên LNST chỉ 2,3 – 2,8 tỷ VNĐ. *(Hiệu đính chuyển từ File 5 sang Bước 3.)*
 - **Ngày sàng lọc:** 2026-12-07
+
+---
+
+### 31. MTG - Công ty Cổ phần MT Gas
+- **Mã cổ phiếu:** `MTG` (Sàn UPCOM — 81/274 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Năng lượng / Chiết nạp và phân phối khí dầu mỏ hóa lỏng (LPG) cho khu vực miền Tây, TP.HCM và Đông Nam Bộ; kiểm định, sơn sửa vỏ bình gas; cho thuê kho bãi. 74 lao động; vốn điều lệ 104,5 tỷ VNĐ.
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Không thuộc nhóm BĐS/xây lắp/VLXD.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 1,4 / 9,1 / 4,4 tỷ VNĐ.
+- **Vị thế chuỗi giá trị:**
+  - **Nhà phân phối LPG nhỏ trong nhóm An Pha:** Báo cáo thường niên 2023 gọi CTCP Tập đoàn Dầu khí An Pha (ASP — đã rớt Bước 3) là công ty mẹ; năm 2023 MT Gas phân phối cho cả hai thương hiệu "MT Gas" và "Gia đình Gas" nên doanh thu tăng 320% lên 695,6 tỷ VNĐ, phần lớn bán qua các công ty cùng tập đoàn (phải thu 147,7 tỷ VNĐ cuối 2023) ([BCTN 2023](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/crawler/upcom/2024/04/annual_report/VN/file.2024.04.23.07.070.5569016012368675.1.MTG_2024.4.23_e1efc97_2024.04.19_Cong_bo_Bao_cao_thuong_nien_2023_MT_Gasks.pdf)). Chủ tịch HĐQT từng là Tổng Giám đốc kiêm Phó Chủ tịch An Pha.
+  - **Sản lượng sụt mạnh:** 34.755 tấn (2023) → 29.684 tấn (2024) → 10.365 tấn (2025, -65%). Theo BCTN 2025, mảng LPG "mất cân đối giữa chi phí và doanh thu", lợi nhuận năm 2025 chủ yếu đến từ kiểm định, sơn sửa vỏ bình (9,1 tỷ VNĐ) ([BCTN 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-09/000000016122553_CBTT_Bao_cao_thuong_nien_MT_Gas_2025fn.pdf)).
+  - Biên gộp chỉ 3,2% – 10,1%; ngành chịu cạnh tranh về giá, chiết khấu và gas sang chiết trái phép — cùng nhóm ASP, HFC.
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 180,8 | 10,1% | 1,1 | 36,5 | 3,1% | 0,6 |
+  | 2022 | 165,6 | 7,4% | 31,2 | 67,7 | 59,9%* | -16,4 |
+  | 2023 | 695,6 | 3,2% | 1,4 | 69,1 | 2,0% | 32,9 |
+  | 2024 | 634,2 | 5,3% | 9,1 | 127,8 | 9,2% | 80,7 |
+  | 2025 | 225,5 | 10,1% | 4,4 | 120,4 | 3,5% | -27,1 |
+
+  *\*Năm 2022 lỗ từ hoạt động kinh doanh -1,6 tỷ VNĐ; LNST 31,2 tỷ VNĐ đến từ lợi nhuận khác 40,6 tỷ VNĐ (trong năm thu 18,2 tỷ VNĐ từ thanh lý TSCĐ) — khoản bất thường, không lặp lại.*
+
+- **Định giá P/B thực tế:** **~0,69 lần** (Giá 8.000 VNĐ/cp, phiên khớp gần nhất 26/11/2026, so với BVPS ~11.526 VNĐ/cp cuối 2025); vốn hóa ~84 tỷ VNĐ; P/E 2025 ~19x.
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Phân phối LPG đại trà quy mô nhỏ, phụ thuộc tập đoàn mẹ An Pha (cùng tiền lệ ASP), sản lượng giảm 65% năm 2025 và mảng LPG thua lỗ; P/B >= 0,5. Ghi chú: kể cả xét tiếp, mã cũng rớt Bước 4 vì ROE 2021 – 2025 đều < 10% khi loại khoản lãi bất thường năm 2022. *(Hiệu đính chuyển từ File 5 sang Bước 3.)*
+- **Ngày sàng lọc:** 2026-12-09

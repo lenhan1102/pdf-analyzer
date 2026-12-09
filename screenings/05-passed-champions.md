@@ -14844,3 +14844,40 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Lấn sang BĐS, BCTC 2025 bị kiểm toán ngoại trừ:** Công ty con gián tiếp Công ty TNHH Nhà ở xã hội Minh Phương (Phú Thọ) tạm ghi nhận 129,9 tỷ VNĐ doanh thu bán, cho thuê nhà ở xã hội lô NO2 năm 2025 theo giá tạm tính khi giá bán chưa được phê duyệt; kiểm toán đưa ý kiến ngoại trừ vì chưa xác định được số điều chỉnh ([Giải trình 75/CTMTĐT](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-30/000000016045948_GIAI_TRINH_BCTC.pdf)). CFO 2025 tăng đột biến lên 254,1 tỷ VNĐ chủ yếu nhờ bán nhà. Năm 2026 tiếp tục góp vốn vào công ty con Phát triển nhà Quảng Ngãi, công ty nghĩa trang Thiên An Vĩnh Hằng Viên và cho công ty con vay 25 tỷ VNĐ. Nếu mảng BĐS trở thành động lực chính, cần xét lại Bước 1. Phải thu 201,5 tỷ VNĐ; capex 103,5 tỷ VNĐ năm 2025.
 - **Hành động tiếp theo:** Đọc báo cáo bộ phận BCTC hợp nhất 2025 để tách lợi nhuận mảng nhà ở xã hội; theo dõi giá bán được phê duyệt.
 - **Ngày tốt nghiệp phễu:** 2026-12-08
+
+---
+
+### 458. MRF - Công ty cổ phần Merufa
+- **Mã cổ phiếu:** `MRF` (Sàn UPCOM — 56/274 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Y tế / Sản xuất bao cao su tránh thai, găng tay phẫu thuật, nút chai, ống truyền và vật tư y tế từ cao su, nhựa, kim loại
+- **Hoạt động kinh doanh chính:** Tiền thân Xí nghiệp Cao su Y tế, thành lập năm 1987 từ dự án hợp tác giữa Chính phủ Việt Nam và Quỹ Dân số Liên Hợp Quốc (UNFPA). Một dây chuyền bao cao su công suất 120 triệu chiếc/năm; 170 lao động. Vốn điều lệ 68,0 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **Qua Bước 4 ở mức tối thiểu:** ROE ≥ 10% chỉ trong 2 năm 2021 – 2022 (27,5% và 13,5%), giai đoạn nhu cầu găng tay y tế tăng vọt do Covid-19. Các năm 2023 – 2025 chỉ còn 6,0% / -8,9% / 1,8%.
+  - **Sản phẩm y tế có thương hiệu lâu năm:** Giữ được thị trường găng tay, nút chai và bao cao su; vật tư y tế phải đạt chuẩn cấp phép, không phải hàng gia công thuần túy.
+  - **Phục hồi nhẹ 2025:** LNST 1,3 tỷ VNĐ sau khi lỗ 7,1 tỷ VNĐ năm 2024 (năm 2024 phải xử lý hàng tồn từ thời Covid-19, size lớn dành cho xuất khẩu khó bán trong nước). Kế hoạch 2026: doanh thu 140,5 tỷ VNĐ, LNTT 4,2 tỷ VNĐ ([Tài liệu ĐHĐCĐ 2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-06-16/000000016473941_HNX_CBTTDaihoicodong_2026Dakyso.pdf)).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 284,5 | 19,7% | 23,7 | 94,5 | **27,5%** | -0,5 |
+  | 2022 | 202,3 | 19,3% | 12,7 | 93,2 | **13,5%** | 24,7 |
+  | 2023 | 139,5 | 18,2% | 5,4 | 86,6 | 6,0% | 26,2 |
+  | 2024 | 139,7 | 7,0% | -7,1 | 74,2 | -8,9% | 20,5 |
+  | 2025 | 130,4 | 12,6% | 1,3 | 75,2 | 1,8% | -1,8 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~134x** theo LNST 2025 (EPS ~194 VNĐ/cp trên 6,80 triệu cp); ~53x nếu đạt kế hoạch LNTT 2026.
+  - **P/B:** **~2,35x** (Giá 26.000 VNĐ/cp, phiên khớp gần nhất 01/12/2026, so với BVPS ~11.063 VNĐ/cp cuối 2025); vốn hóa ~177 tỷ VNĐ.
+  - Không vay dài hạn; vay ngắn hạn 5,0 tỷ VNĐ cuối 2025. Cổ tức 30% năm 2021 – 2022, 6,5% năm 2023, không chia năm 2024 – 2025.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất vật tư y tế.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 5,4 / -7,1 / 1,3 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Vật tư y tế có thương hiệu và giấy phép (bao cao su, găng phẫu thuật).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn tối thiểu: ROE ≥ 10% năm 2021 và 2022.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Xáo trộn lãnh đạo và thay đổi cổ đông lớn:** Tháng 10/2026, Chủ tịch HĐQT, Tổng Giám đốc và Phó Tổng Giám đốc cùng nộp đơn từ nhiệm; tháng 11/2026 thêm một thành viên HĐQT, Trưởng BKS và một thành viên BKS từ nhiệm; tháng 12/2026 HĐQT thông báo đề cử nhân sự mới. Cùng giai đoạn, các công ty liên quan đến thành viên HĐQT bán ra (Thiên Hải ~0,9 triệu cp, Vi Na 0,2 triệu cp) và nhiều cổ đông lớn mới xuất hiện.
+  - > [!WARNING]
+    > **Hiệu quả 2021 – 2022 khó lặp lại:** Doanh thu giảm từ 284,5 (2021) còn 130,4 tỷ VNĐ (2025); ROE 3 năm gần nhất đều dưới 10%. Ở mức P/B ~2,35x và P/E ~134x, định giá không có biên an toàn.
+- **Hành động tiếp theo:** Theo dõi nhân sự HĐQT/BKS mới, kết quả cả năm 2026 so với kế hoạch LNTT 4,2 tỷ VNĐ. Nếu ROE 2026 vẫn < 10%, mã sẽ rớt Bước 4 khi khung 5 năm chuyển sang 2022 – 2026 chỉ còn năm 2022 đạt chuẩn.
+- **Ngày tốt nghiệp phễu:** 2026-12-09

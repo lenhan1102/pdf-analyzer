@@ -5224,29 +5224,80 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 269. MSR - Công ty cổ phần Masan High-Tech Materials
-- **Mã cổ phiếu:** `MSR` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+- **Mã cổ phiếu:** `MSR` (Sàn UPCOM — 274/274 phiên có khớp lệnh; HĐQT đã thông qua chủ trương chuyển niêm yết sang HOSE/HNX, 10/2026)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Khai thác và chế biến sâu vonfram, florit, bismuth, đồng tại mỏ Núi Pháo (Thái Nguyên, giấy chứng nhận đầu tư đến 02/2044); nhà máy APT và Sodium Tungstate. Đã thoái vốn H.C. Starck năm 2024; 2.237 lao động.
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Khai thác khoáng sản sở hữu mỏ.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST mẹ 2023 – 2025 lần lượt -1.575,9 / -1.638,5 / 11,3 tỷ VNĐ (không lỗ cả 3 năm).
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Chủ mỏ vonfram quy mô lớn ngoài Trung Quốc, có khâu chế biến sâu.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 13.564,3 | 16,7% | 195,6 | 14.220,3 | 1,4% | -592,1 |
+  | 2022 | 15.549,5 | 15,3% | 69,0 | 15.081,4 | 0,5% | 1.126,3 |
+  | 2023 | 14.093,3 | 5,6% | -1.575,9 | 13.411,9 | -11,1% | -156,0 |
+  | 2024 | 14.336,3 | 6,2% | -1.638,5 | 12.163,7 | -12,8% | 1.772,1 |
+  | 2025 | 7.442,7 | 18,5% | 11,3 | 12.181,7 | 0,1% | 1.054,5 |
+  | 9T/2026 | 25.687,5 | 22,3% | **4.350,3** | 15.504,0 | — | 1.270,2 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.3%, 1.4%, -11.6%, -13.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 đều dưới 10% (cao nhất 1,4%); lỗ lớn 2023 – 2024 do H.C. Starck và chi phí lãi vay ~1.000 – 1.500 tỷ VNĐ/năm.
+  - Định giá: Giá 57.000 VNĐ/cp ngày 09/12/2026, vốn hóa ~62.983 tỷ VNĐ (1.104,97 triệu cp); **P/E TTM ~13,8x** (LNST mẹ Q4/2025 – Q3/2026: 4.572,8 tỷ VNĐ); **P/B ~4,06x** (vốn CSH 15.504,0 tỷ VNĐ tại 30/09/2026).
+  - > [!IMPORTANT]
+    > **Ứng viên xét lại khi có BCTC năm 2026:** LNST mẹ 9T/2026 đạt 4.350,3 tỷ VNĐ (Q2: 1.665,7; Q3: 2.147,9), ROE TTM ~33%. Theo công văn giải trình Q2/2026, lợi nhuận gộp tăng 1.691 tỷ VNĐ so với cùng kỳ chủ yếu nhờ **giá bán vonfram cao hơn** ([Công văn 258/2026/CV-MHT](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-07-28/000000016652481_VI_EN_GiaiTrinhLienQuanDenBCTC_Q2_2026_sign.pdf)). Khi khung 5 năm chuyển sang 2022 – 2026, năm 2026 nhiều khả năng đạt ROE ≥ 10% và mã sẽ qua Bước 4 — nhưng lợi nhuận phụ thuộc chu kỳ giá hàng hóa. Lưu ý thêm: tồn kho tăng lên 8.955,6 tỷ VNĐ và vay ngắn hạn lên 7.133,9 tỷ VNĐ (30/09/2026); Masan (Tầm nhìn Masan) và một Phó Tổng Giám đốc đang bán bớt cổ phiếu.
+- **Ngày Phân Tích:** 09/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 270. MTA - Tổng Công ty Khoáng sản và Thương mại Hà Tĩnh - CTCP
-- **Mã cổ phiếu:** `MTA` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+- **Mã cổ phiếu:** `MTA` (Sàn UPCOM — 272/274 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / MITRACO: khai thác, chế biến sâu titan (tiền thân Công ty Khai thác, chế biến và xuất khẩu Titan Hà Tĩnh, 1996), sản xuất vật liệu xây dựng, khai thác cảng; cổ phần hóa năm 2014; 183 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Cốt lõi là khoáng sản titan (ngoại lệ tài nguyên).
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST mẹ 2023 – 2025 lần lượt -25,8 / 47,9 / 32,6 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.575,4 | 9,2% | -5,1 | 1.126,2 | -0,4% | 101,1 |
+  | 2022 | 1.346,9 | 5,3% | -11,1 | 1.094,6 | -1,0% | 26,9 |
+  | 2023 | 1.315,1 | 4,1% | -25,8 | 1.047,2 | -2,4% | -50,6 |
+  | 2024 | 1.460,6 | 14,3% | 47,9 | 1.087,2 | 4,5% | 99,8 |
+  | 2025 | 1.418,4 | 15,7% | 32,6 | 1.365,6 | 2,7% | 361,3 |
+  | 9T/2026 | 734,0 | 10,4% | 16,2 | 1.351,7 | — | -19,5 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (6.0%, -0.4%, -2.2%, 3.9%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất chỉ 4,5% (2024). Doanh thu 9T/2026 giảm còn 734,0 tỷ VNĐ (9T/2025: 1.075,1 tỷ VNĐ), LNST mẹ 9T/2026 chỉ 16,2 tỷ VNĐ.
+  - Năm 2025 vốn CSH mẹ tăng ~278 tỷ VNĐ trong khi LNST mẹ chỉ 32,6 tỷ VNĐ, đi cùng việc một công ty con chuyển thành công ty liên kết (đầu tư liên kết tăng từ 9,0 lên 404,5 tỷ VNĐ, lợi ích cổ đông không kiểm soát giảm từ 153,2 xuống 45,5 tỷ VNĐ) — phần tăng này không đi qua kết quả kinh doanh nên không làm thay đổi kết luận.
+  - Định giá: Giá 9.900 VNĐ/cp ngày 09/12/2026, vốn hóa ~1.090 tỷ VNĐ; P/B ~0,81x (vốn CSH mẹ 30/09/2026); P/E TTM ~68x.
+- **Ngày Phân Tích:** 09/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 271. MTB - CTCP Môi trường và Công trình Đô thị tỉnh Thái Bình
-- **Mã cổ phiếu:** `MTB` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `MTB` (Sàn UPCOM — **0/274 phiên có khớp lệnh**; bị đưa vào diện hạn chế giao dịch 04/2024, được đưa ra khỏi diện này 19/03/2026; đổi tên công ty 05/2026)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Vệ sinh môi trường đô thị trên địa bàn TP. Thái Bình và vùng lân cận; cổ đông lớn là UBND tỉnh; 375 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Cốt lõi là dịch vụ môi trường.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 0,6 / -15,1 / 0,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 93,4 | 8,3% | 2,3 | 65,1 | 3,5% | -0,6 |
+  | 2022 | 82,7 | 9,4% | 0,7 | 63,5 | 1,0% | -0,0 |
+  | 2023 | 82,6 | 11,6% | 0,6 | 63,5 | 1,0% | -0,4 |
+  | 2024 | 83,1 | -6,6% | -15,1 | 47,8 | -27,1% | -2,4 |
+  | 2025 | 98,8 | 11,4% | 0,5 | 48,3 | 1,1% | 4,3 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (2.7%, 1.0%, -31.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 3,5%; năm 2024 lỗ gộp, mất ~24% vốn CSH.
+  - Chất lượng BCTC yếu: kiểm toán **từ chối đưa ra ý kiến** với BCTC 2023 (dẫn tới hạn chế giao dịch) và đưa ý kiến ngoại trừ với BCTC 2024.
+  - Định giá: Giá tham chiếu 9.800 VNĐ/cp (không có giao dịch), vốn hóa danh nghĩa ~61,5 tỷ VNĐ, P/B ~1,27x. Không công bố BCTC quý.
+- **Ngày Phân Tích:** 09/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
