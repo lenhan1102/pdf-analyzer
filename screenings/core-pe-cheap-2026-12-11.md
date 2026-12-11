@@ -49,7 +49,7 @@ Sau đó trừ thuế theo thuế suất thực tế 4 quý (dùng 20% nếu s�
 - Thu nhập khác dưới 20% lãi cốt lõi.
 
 > [!WARNING]
-> - **604 mã không được xét** vì thiếu ít nhất một quý BCTC (chủ yếu là mã UPCOM chỉ nộp báo cáo bán niên hoặc nộp chậm). Mã rẻ trong nhóm này cần lọc riêng bằng số liệu năm.
+> - **604 mã không được xét** vì thiếu ít nhất một quý BCTC (chủ yếu là mã UPCOM chỉ nộp báo cáo bán niên hoặc nộp chậm). Nhóm này đã được lọc riêng bằng số liệu năm trong [core-pe-cheap-annual-2026-12-11.md](core-pe-cheap-annual-2026-12-11.md) (26 mã đạt, 4 mã nhóm A).
 > - **Công thức không tách được lãi gộp đột biến** từ bàn giao bất động sản hay quyết toán công trình. Bộ lọc 3 và 5 đã loại BTH, L10, BCE, PNJ, nhưng mã có cờ "lãi gộp đột biến" trong CSV vẫn cần đọc thuyết minh.
 > - **Số liệu cần đối chiếu:** vốn hóa VNDirect của ALC (1.039 tỷ) và ABT (702 tỷ) lệch hơn 20% so với giá × vốn điều lệ (706 và 863 tỷ). Doanh thu 4 quý của GDH (3.200 tỷ) cao hơn nhiều so với doanh thu cả năm 2025 (1.839 tỷ).
 > - Đây là danh sách sàng lọc định lượng, không phải khuyến nghị đầu tư. Các ngưỡng ở trên do tôi tự đặt.
@@ -209,7 +209,7 @@ Các mã này rẻ theo lãi cốt lõi nhưng vướng ít nhất một điểm
 
 1. **Chạy phễu lọc sớm cho 16 mã chưa lọc trong nhóm B**, ưu tiên các mã có thanh khoản: QTP, TV1, VGG, PPH, VCP, VGT, SAS, TOS, TCW, SWC.
 2. **Đọc thuyết minh BCTC** của các mã có cờ "lãi gộp đột biến" (HII, EID, QTP, POS, UDJ, PJT) để tách phần lãi một lần mà công thức chưa loại được.
-3. **Xây phiên bản theo số liệu năm** cho 604 mã thiếu BCTC quý.
+3. ✅ **Bản lọc theo số liệu năm** cho 604 mã thiếu BCTC quý: [core-pe-cheap-annual-2026-12-11.md](core-pe-cheap-annual-2026-12-11.md).
 4. **Rà lại hồ sơ phễu lọc đã lỗi thời** (phát hiện khi xem danh sách P/E thấp):
    - **BNA (File 5):** cổ phiếu bị kiểm soát và cảnh báo, chỉ giao dịch thứ Sáu; nộp trễ BCTC 2025; CFO âm 4/5 năm. VCSH thực tế 577 tỷ, không phải 330 tỷ như hồ sơ ghi.
    - **VVS (Loại B4):** ROE 2025 khoảng 64%, lý do loại không còn đúng.
