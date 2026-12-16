@@ -587,3 +587,59 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
   - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
 - **Lý do bị loại:** Phân phối LPG đại trà quy mô nhỏ, phụ thuộc tập đoàn mẹ An Pha (cùng tiền lệ ASP), sản lượng giảm 65% năm 2025 và mảng LPG thua lỗ; P/B >= 0,5. Ghi chú: kể cả xét tiếp, mã cũng rớt Bước 4 vì ROE 2021 – 2025 đều < 10% khi loại khoản lãi bất thường năm 2022. *(Hiệu đính chuyển từ File 5 sang Bước 3.)*
 - **Ngày sàng lọc:** 2026-12-09
+
+---
+
+### 32. MTP - Công ty Cổ phần Dược Medipharco
+- **Mã cổ phiếu:** `MTP` (Sàn UPCOM — 136/279 phiên có khớp lệnh). Tên đầy đủ: CTCP Dược Trung ương Medipharco – Tenamyd.
+- **Ngành nghề niêm yết:** Y tế / Sản xuất thuốc (5 dây chuyền: kem – mỡ – nước đạt GMP-ASEAN; viên – cốm – bột đạt GMP-WHO) và **thương mại, nhập khẩu, phân phối dược phẩm** qua kênh bệnh viện, đấu thầu; tiền thân Công ty Dược Trung ương Huế, cổ phần hóa 2005; 211 lao động cuối 2025
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Không thuộc nhóm BĐS/xây lắp/VLXD.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 16,0 / 17,8 / 18,1 tỷ VNĐ.
+- **Vị thế chuỗi giá trị:**
+  - **Thương mại chiếm phần lớn doanh thu:** Theo BCTN 2025, giá trị sản lượng hàng tự sản xuất đạt 320 tỷ VNĐ (48 triệu sản phẩm quy đổi) trong khi doanh thu thuần là 890,0 tỷ VNĐ — tức khoảng 2/3 doanh thu vẫn đến từ kinh doanh hàng nhập khẩu và hàng nội địa của hãng khác. Năm 2025 công ty chủ động giảm mảng thương mại nên doanh thu giảm 30,8% ([BCTN 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-16/000000015990462_Bao_cao_thuong_nien_nam_2025.signed.pdf)).
+  - **Biên gộp chỉ 5,6% – 9,9%** (2021 – 2025), cùng đặc điểm với DPP (thương mại dược 70 – 80% doanh thu, biên gộp < 9%) đã rớt Bước 3.
+  - Vốn lưu động dựa vào vay: vay ngắn hạn 370,9 tỷ VNĐ, gấp ~3,1 lần vốn CSH; chi phí lãi vay 22,8 tỷ VNĐ năm 2025, gần bằng LNTT 23,3 tỷ VNĐ.
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.294,0 | 5,6% | 13,0 | 88,5 | 15,2% | 4,7 |
+  | 2022 | 1.328,5 | 7,0% | 4,6 | 89,4 | 5,1% | -21,2 |
+  | 2023 | 1.245,8 | 7,3% | 16,0 | 101,7 | 16,8% | -9,4 |
+  | 2024 | 1.286,9 | 7,9% | 17,8 | 110,7 | 16,8% | 48,5 |
+  | 2025 | 890,0 | 9,9% | 18,1 | 120,9 | 15,7% | 65,1 |
+
+- **Định giá P/B thực tế:** **~0,91 lần** (Giá 14.800 VNĐ/cp ngày 16/12/2026, so với BVPS ~16.215 VNĐ/cp cuối 2025); vốn hóa ~110 tỷ VNĐ; P/E 2025 ~6,1x.
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Khoảng 2/3 doanh thu là thương mại dược, biên gộp < 10%, vốn lưu động phụ thuộc vay ngắn hạn; P/B >= 0,5 (cùng tiền lệ DPP). Ghi chú: ROE 15 – 17% trong 4/5 năm nên mã sẽ qua Bước 4 nếu được xét tiếp; xu hướng tăng tỷ trọng hàng tự sản xuất (biên gộp tăng từ 5,6% lên 9,9%) là điểm cần theo dõi để xét lại. *(Hiệu đính chuyển từ File 5 sang Bước 3.)*
+- **Ngày sàng lọc:** 2026-12-16
+
+---
+
+### 33. MTS - Công ty cổ phần Vật tư - TKV
+- **Mã cổ phiếu:** `MTS` (Sàn UPCOM — 74/279 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Thương mại / Cung cấp xăng dầu, vật tư, thiết bị, dầu nhờn Cominlub, ống gió và bảo hộ lao động cho ngành than; vận tải, bốc xếp than; công ty con của Tập đoàn Than – Khoáng sản Việt Nam (TKV); 786 lao động
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Không thuộc nhóm BĐS/xây lắp/VLXD.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 15,3 / 15,0 / 21,7 tỷ VNĐ.
+- **Vị thế chuỗi giá trị:**
+  - **Đại lý cung ứng nội bộ tập đoàn:** Hồ sơ công ty cho biết MTS cung cấp khoảng 95% lượng nhiên liệu (xăng, dầu DO, FO) cho các đơn vị khai thác của TKV; BCTN 2025 nêu rủi ro phụ thuộc hoàn toàn vào sản lượng ngành than và biến động giá xăng dầu, hàng hóa đầu vào ([BCTN 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-25/000000016022814_MTS_AnnualReport_2025_KS.pdf)).
+  - **Biên gộp chỉ 3,9% – 4,8%** trên doanh thu ~4.100 – 5.400 tỷ VNĐ/năm; biên ròng ~0,4% – 0,5% — cùng nhóm phân phối xăng dầu COM, CMV, HFC đã rớt Bước 3.
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 3.946,8 | 4,8% | 17,1 | 176,1 | 9,7% | 250,3 |
+  | 2022 | 5.399,9 | 4,0% | 16,1 | 179,5 | 9,1% | 9,4 |
+  | 2023 | 4.339,3 | 3,9% | 15,3 | 178,1 | 8,6% | 56,0 |
+  | 2024 | 4.080,6 | 4,3% | 15,0 | 176,3 | 8,5% | 9,2 |
+  | 2025 | 4.132,9 | 4,8% | 21,7 | 182,4 | 12,1%* | -10,3 |
+  | 9T/2026 | 3.977,4 | 5,5% | 20,2 | 180,9 | — | — |
+
+  *\*LNTT 2025 là 27,6 tỷ VNĐ, trong đó lợi nhuận khác 16,5 tỷ VNĐ (riêng Q3/2025: 15,2 tỷ VNĐ); lợi nhuận từ hoạt động kinh doanh chỉ 11,0 tỷ VNĐ. Loại khoản này, ROE 2025 còn khoảng 5%.*
+
+- **Định giá P/B thực tế:** **~0,72 lần** (Giá 8.800 VNĐ/cp, phiên khớp gần nhất 09/12/2026, so với BVPS ~12.161 VNĐ/cp cuối 2025); vốn hóa ~132 tỷ VNĐ; P/E 2025 ~6,1x.
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Phân phối xăng dầu, vật tư cho nội bộ TKV với biên gộp < 5%, không có sản phẩm hay vị thế định giá riêng; P/B >= 0,5. Ghi chú: ROE 2021 – 2024 đều < 10%, năm 2025 vượt ngưỡng nhờ lợi nhuận khác. *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
+- **Ngày sàng lọc:** 2026-12-16

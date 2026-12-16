@@ -14881,3 +14881,72 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Hiệu quả 2021 – 2022 khó lặp lại:** Doanh thu giảm từ 284,5 (2021) còn 130,4 tỷ VNĐ (2025); ROE 3 năm gần nhất đều dưới 10%. Ở mức P/B ~2,35x và P/E ~134x, định giá không có biên an toàn.
 - **Hành động tiếp theo:** Theo dõi nhân sự HĐQT/BKS mới, kết quả cả năm 2026 so với kế hoạch LNTT 4,2 tỷ VNĐ. Nếu ROE 2026 vẫn < 10%, mã sẽ rớt Bước 4 khi khung 5 năm chuyển sang 2022 – 2026 chỉ còn năm 2022 đạt chuẩn.
 - **Ngày tốt nghiệp phễu:** 2026-12-09
+
+---
+
+### 459. MTH - Công ty Cổ phần Môi trường Đô thị Hà Đông
+- **Mã cổ phiếu:** `MTH` (Sàn UPCOM — 88/279 phiên có khớp lệnh, phiên gần nhất 05/08/2026; **diện cảnh báo từ 10/04/2026**)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Thu gom, vận chuyển, xử lý rác thải; quản lý cây xanh, chiếu sáng công cộng; quản lý nghĩa trang và dịch vụ tang lễ tại khu vực Hà Đông (Hà Nội)
+- **Hoạt động kinh doanh chính:** Tiền thân doanh nghiệp nhà nước công ích thành lập năm 1986, cổ phần hóa năm 2007; ~600 lao động. Vốn điều lệ 47,9 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE vượt 10% hai năm gần nhất:** 7,1% / 5,7% / 8,5% / 11,3% / 10,9% (2021 – 2025, tính trên vốn CSH của cổ đông công ty mẹ).
+  - **Tăng trưởng đều, dòng tiền tốt:** Doanh thu tăng từ 104,1 (2021) lên 171,2 tỷ VNĐ (2025); biên gộp lên 20,8%; CFO 27 – 33 tỷ VNĐ/năm giai đoạn 2023 – 2025, cao hơn LNST. Cổ tức tiền mặt 9,6 tỷ VNĐ năm 2025 (gấp đôi các năm trước).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 104,1 | 19,3% | 8,5 | 122,1 | 7,1% | 23,4 |
+  | 2022 | 128,5 | 12,4% | 7,1 | 124,2 | 5,7% | -13,6 |
+  | 2023 | 156,3 | 14,5% | 10,8 | 130,0 | 8,5% | 27,0 |
+  | 2024 | 170,5 | 19,3% | 15,2 | 140,1 | **11,3%** | 31,7 |
+  | 2025 | 171,2 | 20,8% | 15,3 | 138,8 | **10,9%** | 32,7 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~7,8x** (EPS 2025 ~3.188 VNĐ/cp trên 4,79 triệu cp).
+  - **P/B:** **~0,86x** (Giá 25.000 VNĐ/cp so với BVPS ~29.004 VNĐ/cp cuối 2025); vốn hóa ~120 tỷ VNĐ.
+  - Vay ngắn hạn 6,5 tỷ VNĐ, không vay dài hạn.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ môi trường đô thị.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST mẹ 2023 – 2025 lần lượt 10,8 / 15,2 / 15,3 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Dịch vụ công ích có địa bàn ổn định.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2024 và 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **BCTC bị kiểm toán ngoại trừ 3 năm liên tiếp:** Sở GDCK Hà Nội đưa cổ phiếu vào diện cảnh báo từ 10/04/2026 vì BCTC năm bị ý kiến ngoại trừ từ 3 năm liên tiếp trở lên ([Quyết định 371/QĐ-SGDHN](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-08/000000016080446_371.pdf)). Chưa đọc được nội dung giải trình ý kiến ngoại trừ (tệp bị chặn).
+  - > [!WARNING]
+    > **Biến động nhân sự và cổ đông:** Năm 2026 có nhiều thông báo thay đổi nhân sự, một thành viên HĐQT và hai thành viên BKS từ nhiệm; một số cổ đông lớn thoái hết và cổ đông lớn mới xuất hiện. Công ty con lỗ (lợi ích cổ đông không kiểm soát âm 2,2 tỷ VNĐ cuối 2025).
+- **Hành động tiếp theo:** Đọc nội dung ngoại trừ của BCTC 2025 khi truy cập được; theo dõi BCTC 2026 có thoát ý kiến ngoại trừ không.
+- **Ngày tốt nghiệp phễu:** 2026-12-16
+
+---
+
+### 460. MTV - Công ty Cổ phần Dịch vụ Môi trường và Công trình Đô thị Vũng Tàu
+- **Mã cổ phiếu:** `MTV` (Sàn UPCOM — 76/279 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Vệ sinh đô thị; quản lý nghĩa trang, dịch vụ mai táng; quản lý hệ thống chiếu sáng; cho thuê mặt bằng kho bãi tại Vũng Tàu (nay thuộc TP.HCM)
+- **Hoạt động kinh doanh chính:** Tiền thân Công ty Công trình Đô thị Vũng Tàu (1980), cổ phần hóa năm 2010; ~550 lao động. Vốn điều lệ 54,0 tỷ VNĐ; UBND TP.HCM nắm 65,00%, CTCP Cấp nước Bà Rịa – Vũng Tàu nắm 9,55% ([BCTN 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-31/000000016057894_CBTTBAO_CAO_THUONG_NIEN_NAM_2025.pdf)).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 3/5 năm, sát ngưỡng:** 11,7% / 8,7% / 10,1% / 8,8% / 10,8% (2021 – 2025).
+  - **Ổn định, không nợ vay:** Doanh thu đi ngang 106 – 117 tỷ VNĐ/năm, biên gộp ~18 – 23%; cổ tức tiền mặt đều (7% năm 2025). Năm 2025 doanh thu đạt 89,3% kế hoạch nhưng LNST 10,6 tỷ VNĐ, vượt 4,8% kế hoạch.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 107,3 | 22,9% | 11,3 | 99,6 | **11,7%** | 15,7 |
+  | 2022 | 106,7 | 20,2% | 8,5 | 97,4 | 8,7% | 21,6 |
+  | 2023 | 117,1 | 19,2% | 9,9 | 98,7 | **10,1%** | 5,1 |
+  | 2024 | 110,0 | 18,3% | 8,7 | 97,5 | 8,8% | 5,9 |
+  | 2025 | 107,2 | 21,8% | 10,7 | 99,5 | **10,8%** | 8,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~5,6x** (EPS 2025 ~1.972 VNĐ/cp trên 5,40 triệu cp).
+  - **P/B:** **~0,60x** (Giá 11.000 VNĐ/cp, phiên khớp gần nhất 07/12/2026, so với BVPS ~18.421 VNĐ/cp cuối 2025); vốn hóa ~59 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ môi trường đô thị (mảng cho thuê kho bãi là phụ).
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 9,9 / 8,7 / 10,7 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Dịch vụ công ích.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021, 2023 và 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Hiệu quả sát ngưỡng và lãnh đạo thay đổi:** ROE chỉ dao động 8,7% – 11,7%; CFO 2023 – 2025 thấp hơn LNST. Năm 2026 công ty bổ nhiệm Chủ tịch HĐQT và Tổng Giám đốc (07/2026), sau đó Tổng Giám đốc Nguyễn Xuân Hậu nộp đơn từ nhiệm (11/2026). Phụ thuộc hợp đồng dịch vụ công ích của địa phương.
+- **Hành động tiếp theo:** Theo dõi nhân sự điều hành mới và kết quả năm 2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-16

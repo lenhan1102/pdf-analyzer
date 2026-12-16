@@ -5302,20 +5302,26 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 272. MTL - CTCP Dịch vụ Môi trường Đô thị Từ Liêm
-- **Mã cổ phiếu:** `MTL` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.5%, 0.3%, 1.4%, 1.4%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `MTL` (Sàn UPCOM — 155/279 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Thu gom rác thải, nạo vét thoát nước, chăm sóc cây xanh tại khu vực Từ Liêm (Hà Nội); đơn vị thành viên của Công ty TNHH MTV Môi trường Đô thị Hà Nội (URENCO); 88 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 0,8 / 0,8 / 1,0 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
 
----
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 22,6 | 7,2% | 0,2 | 58,7 | 0,3% | -4,2 |
+  | 2022 | 26,9 | 5,1% | 0,2 | 59,0 | 0,4% | -2,2 |
+  | 2023 | 24,6 | 7,5% | 0,8 | 59,8 | 1,4% | -4,6 |
+  | 2024 | 25,9 | 7,5% | 0,8 | 60,6 | 1,4% | 0,6 |
+  | 2025 | 23,1 | 14,1% | 1,0 | 61,7 | 1,7% | -2,2 |
 
-### 273. MTS - Công ty cổ phần Vật tư - TKV
-- **Mã cổ phiếu:** `MTS` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (9.3%, 9.7%, 8.6%, 8.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất chỉ 1,7%: doanh thu ~23 – 27 tỷ VNĐ/năm không đủ bù chi phí quản lý (~3 – 4 tỷ VNĐ) trên nền vốn 60 tỷ VNĐ; CFO âm 4/5 năm. Không chia cổ tức.
+  - Định giá: Giá 4.800 VNĐ/cp ngày 16/12/2026, vốn hóa ~29 tỷ VNĐ, P/B ~0,47x. Không công bố BCTC quý.
+- **Ngày Phân Tích:** 16/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
