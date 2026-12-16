@@ -14950,3 +14950,106 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Hiệu quả sát ngưỡng và lãnh đạo thay đổi:** ROE chỉ dao động 8,7% – 11,7%; CFO 2023 – 2025 thấp hơn LNST. Năm 2026 công ty bổ nhiệm Chủ tịch HĐQT và Tổng Giám đốc (07/2026), sau đó Tổng Giám đốc Nguyễn Xuân Hậu nộp đơn từ nhiệm (11/2026). Phụ thuộc hợp đồng dịch vụ công ích của địa phương.
 - **Hành động tiếp theo:** Theo dõi nhân sự điều hành mới và kết quả năm 2026.
 - **Ngày tốt nghiệp phễu:** 2026-12-16
+
+---
+
+### 461. MVC - Công ty Cổ phần Vật liệu và Xây dựng Bình Dương
+- **Mã cổ phiếu:** `MVC` (Sàn UPCOM — 278/279 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Vật liệu xây dựng / Khai thác, chế biến đá xây dựng (mỏ đá Tân Lập – chi nhánh Bình Phước), sản xuất gạch ngói đất sét nung (thương hiệu M&C Bình Dương, mỏ sét Long Nguyên), kinh doanh xăng dầu, xây dựng và dự án nhà ở
+- **Hoạt động kinh doanh chính:** Tiền thân Xí nghiệp Sản xuất và Xuất nhập khẩu Vật liệu Xây dựng tỉnh Sông Bé (1975); 510 lao động. Vốn điều lệ 1.000 tỷ VNĐ. Cổ đông lớn: CTCP Thương mại XNK Thanh Lễ 25%, bà Phạm Kim Oanh 24,9%, CTCP Đá Núi Nhỏ 10,3%, ông Nguyễn Xuân Thuận 9,6% ([BCTN 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-24/000000016021744_EN_AnnualReport_2025.pdf)).
+- **Luận điểm cốt lõi:**
+  - **Sở hữu mỏ đá — qua Bước 1 theo ngoại lệ tài nguyên** (tiền lệ KSB, DHA, C32 trong File 5): BCTN 2025 cho biết mảng đá xây dựng hưởng lợi từ đầu tư công và nhu cầu vật liệu cho công trình trọng điểm, trong khi mảng gạch khó khăn (tạm dừng nhà máy Mỹ Phước).
+  - **Lợi nhuận bứt phá:** LNST 2025 đạt 179,2 tỷ VNĐ (+108%); 9T/2026 đạt 231,7 tỷ VNĐ, biên gộp 38,1% (2025: 25,0%). ROE 4 quý gần nhất ~21%.
+  - Không vay dài hạn; đầu tư tài chính ngắn hạn 349,0 tỷ VNĐ và đầu tư liên kết 464,1 tỷ VNĐ cuối 2025.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 304,5 | 15,4% | -26,8 | 1.114,4 | -2,4% | -194,5 |
+  | 2022 | 525,7 | 23,7% | 86,4 | 1.142,3 | 7,7% | 80,9 |
+  | 2023 | 557,8 | 20,6% | 71,6 | 1.185,8 | 6,2% | 68,8 |
+  | 2024 | 600,9 | 20,4% | 86,3 | 1.222,2 | 7,2% | 53,9 |
+  | 2025 | 747,3 | 25,0% | 179,2 | 1.389,2 | **13,7%** | 252,3 |
+  | 9T/2026 | 659,4 | 38,1% | 231,7 | 1.546,0 | — | 155,0 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~4,1x TTM** (LNST Q4/2025 – Q3/2026: 306,8 tỷ VNĐ); ~7,1x theo LNST 2025.
+  - **P/B:** **~0,82x** (Giá 12.700 VNĐ/cp ngày 16/12/2026 so với BVPS ~15.460 VNĐ/cp tại 30/09/2026); vốn hóa ~1.270 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn có điều kiện: VLXD nhưng sở hữu mỏ đá và mỏ sét (ngoại lệ tài nguyên).
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 71,6 / 86,3 / 179,2 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Chủ mỏ đá (tiền lệ KCB, KSB).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2025 đạt 13,7%.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Đang mở rộng sang BĐS nhà ở:** Công ty triển khai các dự án khu dân cư M&C Lai Hưng (6,1 ha), M&C Mỹ Phước (3,1 ha), nhà ở xã hội M&C Mỹ Phước (2,4 ha) và dự án ICD Hoa Lư. Nếu mảng này lớn lên, cần xét lại Bước 1. Sản lượng đá bị giới hạn theo công suất giấy phép; ROE 2021 – 2024 chỉ -2,4% đến 7,7%.
+- **Hành động tiếp theo:** Theo dõi cơ cấu lợi nhuận đá/gạch/BĐS và thời hạn, công suất giấy phép mỏ Tân Lập. *(Hiệu đính chuyển từ Bước 1 sang File 5.)*
+- **Ngày tốt nghiệp phễu:** 2026-12-16
+
+---
+
+### 462. MVN - Tổng Công ty Hàng hải Việt Nam - CTCP
+- **Mã cổ phiếu:** `MVN` (Sàn UPCOM — 279/279 phiên có khớp lệnh; **duy trì diện cảnh báo** theo Thông báo 1151/TB-SGDHN, 03/2026)
+- **Ngành nghề niêm yết:** Vận tải biển, cảng biển, dịch vụ hàng hải / VIMC (Vinalines) — mạng lưới cảng gồm Cảng Hải Phòng và nhiều cảng con khác; đội tàu container, hàng rời, tàu dầu; 1.201 lao động. Nhà nước là cổ đông chi phối.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5 năm:** 31,8% / 21,0% / 11,3% / 17,3% / 14,6% (2021 – 2025, trên vốn CSH của cổ đông công ty mẹ).
+  - **Tăng trưởng 2026:** 9T/2026 doanh thu 20.981,5 tỷ VNĐ (+54%), LNST mẹ 2.323,2 tỷ VNĐ (+61%).
+  - Nợ vay giảm mạnh từ 7.362 (2019) xuống ~5.453 tỷ VNĐ (2025); tiền và đầu tư ngắn hạn ~9.767 tỷ VNĐ.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 13.266,8 | 27,3% | 2.191,4 | 7.607,5 | **31,8%** | 3.465,5 |
+  | 2022 | 14.343,0 | 27,7% | 1.832,2 | 9.807,7 | **21,0%** | 2.609,1 |
+  | 2023 | 12.815,0 | 18,8% | 1.162,3 | 10.794,9 | **11,3%** | 2.066,0 |
+  | 2024 | 16.961,2 | 16,6% | 2.021,0 | 12.514,8 | **17,3%** | 2.798,1 |
+  | 2025 | 19.016,5 | 18,3% | 1.947,0 | 14.095,0 | **14,6%** | 1.021,2 |
+  | 9T/2026 | 20.981,5 | — | 2.323,2 | 15.856,0 | — | 1.946,0 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~21,9x TTM** (LNST mẹ Q4/2025 – Q3/2026: 2.827,0 tỷ VNĐ); ~31,8x theo LNST mẹ 2025.
+  - **P/B:** **~3,90x** (Giá 51.500 VNĐ/cp ngày 16/12/2026, 1.200,6 triệu cp, so với vốn CSH mẹ 15.856,0 tỷ VNĐ tại 30/09/2026); vốn hóa ~61.830 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Cảng biển và vận tải biển.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST mẹ 2023 – 2025 lần lượt 1.162,3 / 2.021,0 / 1.947,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu hệ thống cảng biển lớn.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Ý kiến ngoại trừ trên BCTC hợp nhất 2025** xuất phát từ Công ty TNHH MTV Vận tải Biển Đông (tiếp nhận từ Vinashin năm 2010, còn tồn tại về tái cơ cấu nợ). Công ty cho biết đã khắc phục ngoại trừ tại Cảng Hải Phòng so với năm 2024 và BCTC riêng 2025 được chấp nhận toàn phần ([Công văn 400/HHVN-TCKT](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-03/000000016074466_signed.400.pdf)).
+  - Định giá cao (P/B ~3,9x); lợi nhuận 2024 có 1.356,2 tỷ VNĐ lợi nhuận khác; biên gộp giảm từ ~27% (2021 – 2022) về ~18%. Vận tải biển mang tính chu kỳ.
+- **Hành động tiếp theo:** Theo dõi tiến độ xử lý Biển Đông và Nghị quyết Chính phủ số 46 về chia cổ tức (11/2026).
+- **Ngày tốt nghiệp phễu:** 2026-12-16
+
+---
+
+### 463. NAS - Công ty Cổ phần Dịch vụ Hàng không Sân bay Nội Bài
+- **Mã cổ phiếu:** `NAS` (Sàn UPCOM — 183/279 phiên có khớp lệnh). Tên hiện tại: CTCP Dịch vụ Hàng không Sân bay Việt Nam (NASCO).
+- **Ngành nghề niêm yết:** Dịch vụ hàng không / Phòng chờ thương gia, vận chuyển hành khách và các dịch vụ thương mại phi hàng không tại sân bay; chiếm ~36% diện tích mặt bằng kinh doanh phi hàng không tại nhà ga T1 Nội Bài; 778 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Công ty Dịch vụ Cụm cảng Hàng không sân bay miền Bắc (1993), cổ phần hóa 2006. Vốn điều lệ 83,2 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE rất cao sau Covid:** 26,1% / 40,7% / 28,6% (2023 – 2025); biên gộp > 50% nhờ vị trí kinh doanh trong nhà ga.
+  - **Doanh thu phục hồi vượt trước Covid:** 636,0 tỷ VNĐ năm 2025 so với 595,4 tỷ VNĐ năm 2019.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 251,3 | 35,6% | -91,5 | 40,3 | -108,5% | -7,5 |
+  | 2022 | 406,3 | 43,4% | 1,6 | 41,9 | 4,0% | -13,4 |
+  | 2023 | 481,5 | 51,7% | 12,6 | 54,5 | **26,1%** | 54,1 |
+  | 2024 | 524,9 | 53,7% | 27,9 | 82,3 | **40,7%** | 29,9 |
+  | 2025 | 636,0 | 53,3% | 27,5 | 109,9 | **28,6%** | 2,8 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~8,9x** (EPS 2025 ~3.311 VNĐ/cp trên 8,32 triệu cp).
+  - **P/B:** **~2,22x** (Giá 29.300 VNĐ/cp ngày 16/12/2026 so với BVPS ~13.217 VNĐ/cp cuối 2025); vốn hóa ~244 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ sân bay.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST mẹ 2023 – 2025 lần lượt 12,6 / 27,9 / 27,5 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Mặt bằng kinh doanh trong nhà ga, khó thay thế.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2023 – 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Phụ thuộc hợp đồng mặt bằng sân bay và lãnh đạo thay đổi:** Lợi thế đến từ quyền khai thác mặt bằng tại nhà ga — rủi ro khi đấu thầu lại hoặc nhà ga mới đi vào hoạt động. Tổng Giám đốc thôi giữ chức (03/2026), một Phó Tổng Giám đốc chấm dứt nhiệm vụ (11/2026). Vốn CSH mỏng sau khoản lỗ Covid năm 2021 nên ROE được phóng đại; CFO 2025 chỉ 2,8 tỷ VNĐ; vay nợ tăng lên 144,2 tỷ VNĐ cuối 2025.
+- **Hành động tiếp theo:** Theo dõi thời hạn hợp đồng mặt bằng tại Nội Bài và dòng tiền 2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-16

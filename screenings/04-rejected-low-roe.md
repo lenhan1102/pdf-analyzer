@@ -5326,11 +5326,26 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 274. NAU - Công ty cổ phần Môi trường và Công trình đô thị Nghệ An
-- **Mã cổ phiếu:** `NAU` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `NAU` (Sàn UPCOM — 32/279 phiên có khớp lệnh; **duy trì diện cảnh báo**, quyết định gần nhất 01/10/2026)
+- **Ngành nghề niêm yết:** Dịch vụ công ích / Vệ sinh môi trường, thu gom, xử lý rác thải sinh hoạt, công nghiệp, nguy hại; quản lý nghĩa trang, công viên, cây xanh tại Nghệ An; 543 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 1,8 / 2,3 / 3,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH (14000) | Vốn và các quỹ (14100) | ROE trên 14000 | ROE trên 14100 (cách tính HEP) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 121,5 | 17,1% | 0,6 | 117,2 | 37,5 | 0,5% | 1,6% | 18,1 |
+  | 2022 | 141,5 | 20,5% | 1,5 | 113,9 | 38,1 | 1,3% | 4,0% | 24,3 |
+  | 2023 | 162,6 | 22,8% | 1,8 | 144,7 | 39,2 | 1,4% | 4,7% | 7,0 |
+  | 2024 | 179,4 | 17,6% | 2,3 | 165,8 | 39,9 | 1,5% | 5,8% | -4,9 |
+  | 2025 | 230,2 | 16,8% | 3,5 | 167,9 | 41,5 | 2,1% | 8,6% | 6,2 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.5%, 0.6%, 4.6%, 1.4%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - Vốn CSH 14000 chủ yếu là nguồn kinh phí nhà nước hình thành TSCĐ (14300: 126,4 tỷ VNĐ cuối 2025). Ngay cả khi loại khoản này (cách tính HEP), ROE 2021 – 2025 vẫn chỉ 1,6% – 8,6%, dưới ngưỡng 10% — dù đang cải thiện theo đà doanh thu tăng (+28% năm 2025).
+  - Định giá: Giá 6.200 VNĐ/cp ngày 16/12/2026, vốn hóa ~23 tỷ VNĐ; P/B ~0,55x trên vốn và các quỹ; P/E ~6,5x. Không công bố BCTC quý.
+- **Ngày Phân Tích:** 16/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

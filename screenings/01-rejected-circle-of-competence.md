@@ -3549,21 +3549,15 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 
 ---
 
-### 315. MVC - Công ty Cổ phần Vật liệu và Xây dựng Bình Dương
-- **Mã cổ phiếu:** `MVC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
-- **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 316. NAC - Công ty Cổ phần Tư vấn Xây dựng Tổng hợp
-- **Mã cổ phiếu:** `NAC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `NAC` (Sàn UPCOM — **chỉ 1/279 phiên có khớp lệnh**; **diện cảnh báo từ 05/10/2026**)
+- **Ngành nghề niêm yết:** Tư vấn xây dựng / Lập dự án, thiết kế, tư vấn đấu thầu, giám sát thi công, quản lý dự án, khảo sát địa chất (tiền thân Viện Thiết kế Tổng hợp – Bộ Xây dựng, 1975; cổ phần hóa 2007); 417 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Tư vấn thiết kế, giám sát xây dựng** — phụ thuộc chu kỳ đầu tư xây dựng, cùng tiền lệ INC, SDC, CCV, CNN, VGV, TV1 tại Bước 1.
+  - Kết quả kinh doanh vẫn ổn định: doanh thu 191,9 – 299,3 tỷ VNĐ/năm, LNST 5,6 – 9,5 tỷ VNĐ, ROE 2021 – 2025 lần lượt 19,2% / 20,6% / 15,6% / 25,8% / 22,9% trên vốn CSH chỉ ~38 tỷ VNĐ; không vay nợ.
+  - **Bị cảnh báo vì vốn điều lệ dưới 30 tỷ VNĐ:** vốn điều lệ 28,4 tỷ VNĐ không đáp ứng điều kiện công ty đại chúng theo Luật Chứng khoán sửa đổi bởi Luật 56/2024/QH15 ([Quyết định 1201/QĐ-SGDHN](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-01/000000016893364_1201QD_0001.pdf)) — cùng tình huống MND, IHK.
+  - Định giá: Giá tham chiếu 1.800 VNĐ/cp gần như không có giao dịch; vốn hóa danh nghĩa ~5 tỷ VNĐ (P/B ~0,13x) — không phản ánh giá trị thực.
+- **Ngày Phân Tích:** 16/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
