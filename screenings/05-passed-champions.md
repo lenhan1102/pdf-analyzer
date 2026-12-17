@@ -15226,3 +15226,38 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - Thanh khoản rất thấp; sản phẩm OTC/thực phẩm chức năng chịu cạnh tranh và quy định quảng cáo ngày càng chặt.
 - **Hành động tiếp theo:** Theo dõi BCTC năm 2026 và kế hoạch sử dụng lượng tiền nhàn rỗi.
 - **Ngày tốt nghiệp phễu:** 2026-12-17
+
+---
+
+### 469. NHD - Công ty cổ phần Dược phẩm Nam Hà
+- **Mã cổ phiếu:** `NHD` (Sàn UPCOM — giao dịch từ 05/06/2026; 104/136 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Y tế / Sản xuất thuốc đông dược, tân dược và thực phẩm bảo vệ sức khỏe (thương hiệu Bổ phế Nam Hà, Nam Hà Pharma); nhà máy GMP-WHO tại Nam Định; công ty con TNHH MTV Dược liệu xanh Nam Hà (100%); 513 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân xưởng dược Nam Hà thành lập năm 1960, cổ phần hóa năm 2000. Vốn điều lệ 52,0 tỷ VNĐ; 350 cổ đông, trong đó 346 cổ đông nhỏ nắm 22,17% — sở hữu tập trung ([Bản công bố thông tin đăng ký giao dịch](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-05-08/2.%20CBTT%20Duoc%20Nam%20Ha.pdf)).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 4/5 năm:** 11,7% / 28,6% / 11,2% / 8,9% / 12,2% (2021 – 2025).
+  - **Thương hiệu lâu đời, biên gộp cải thiện:** Biên gộp tăng từ ~31% (2019 – 2020) lên 39,5% (2025); doanh thu ổn định quanh 1.000 – 1.100 tỷ VNĐ. CFO dương cả 5 năm; tiền và đầu tư ngắn hạn 203,4 tỷ VNĐ cuối 2025.
+  - **Định giá thấp:** P/E ~4,7x, P/B ~0,54x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.072,7 | 32,4% | 30,0 | 261,0 | **11,7%** | 15,6 |
+  | 2022 | 999,6 | 40,2% | 86,2 | 342,1 | **28,6%** | 92,1 |
+  | 2023 | 991,0 | 36,4% | 40,0 | 371,2 | **11,2%** | 67,2 |
+  | 2024 | 1.033,4 | 38,2% | 34,2 | 398,8 | 8,9% | 64,5 |
+  | 2025 | 1.098,1 | 39,5% | 51,4 | 445,0 | **12,2%** | 51,4 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~4,7x** (EPS 2025 ~9.886 VNĐ/cp trên 5,20 triệu cp).
+  - **P/B:** **~0,54x** (Giá 46.000 VNĐ/cp ngày 17/12/2026 so với BVPS ~85.570 VNĐ/cp cuối 2025); vốn hóa ~239 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất dược phẩm.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 40,0 / 34,2 / 51,4 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Tự sản xuất, sở hữu thương hiệu lâu đời.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021 – 2023 và 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Lợi nhuận mỏng so với doanh thu, thiếu thông tin kỳ giữa:** Biên lợi nhuận ròng chỉ ~3 – 5% (riêng 2022 là 8,6%) do chi phí bán hàng ~21% và quản lý ~12% doanh thu. LNTT 2024 có 18,0 tỷ VNĐ lợi nhuận khác. Mới đăng ký giao dịch, chưa có BCTC quý/bán niên 2026 trên VNDirect.
+  - Nợ vay 289,8 tỷ VNĐ cuối 2025 (chủ yếu ngắn hạn), phải thu 274,5 tỷ VNĐ; HĐQT thông qua hợp đồng dịch vụ với người có liên quan (07/2026) và góp vốn lập công ty con Dược DNH Hà Nội (10/2026).
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026, chất lượng phải thu và các giao dịch với bên liên quan.
+- **Ngày tốt nghiệp phễu:** 2026-12-17

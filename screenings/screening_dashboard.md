@@ -11,17 +11,17 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 427
     "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 41
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 33
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 439
-    "🏆 Đạt Chuẩn File 5" : 701
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 441
+    "🏆 Đạt Chuẩn File 5" : 699
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,177 / 1,641** mã (**71.72%** — Đã rà soát chi tiết đến mã `NDW`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,182 / 1,641** mã (**72.03%** — Đã rà soát chi tiết đến mã `NHV`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **41** mã (2.50%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **33** mã (2.01%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **439** mã (26.75%)
-- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **701** mã (42.72%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **441** mã (26.87%)
+- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **699** mã (42.60%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
 ---
@@ -36,8 +36,8 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **427** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **41** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **33** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **439** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
-| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **701** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **441** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **699** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
 
@@ -1224,6 +1224,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1175 | **NDP** | Công ty Cổ phần Dược phẩm 2/9 | Dược phẩm | ✅ Pass | ✅ Pass (LNST 16.0 / 18.3 / 22.8 tỷ) | — | ❌ Loại (ROE 2021-2025 tối đa 9.7%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1176 | **NDT** | Tổng Công ty cổ phần Dệt may Nam Định | Dệt may | ✅ Pass | ❌ Loại (LNST mẹ -133.4 / -96.5 / -4.8 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 1177 | **NDW** | CTCP Cấp nước Nam Định | Cấp nước | ✅ Pass | ✅ Pass (LNST 33.0 / 33.4 / 31.1 tỷ) | — | ❌ Loại (ROE 2021-2025 tối đa 9.7%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1178 | **NED** | Công ty cổ phần Đầu tư và Phát triển Điện Tây Bắc | Thủy điện | ✅ Pass (Ngoại lệ thủy điện) | ✅ Pass (LNST 3.4 / 27.9 / 38.5 tỷ) | ✅ Pass (Chủ nhà máy thủy điện) | ❌ Loại (ROE 2021-2025 tối đa 9.2%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1179 | **NEM** | Công ty cổ phần Thiết bị điện miền Bắc | Thiết bị điện | ✅ Pass | — (Thiếu BCTC 2022, 2025) | — | ❌ Loại (ROE < 5%, đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1180 | **NGC** | Công ty Cổ phần Chế biến Thủy sản Xuất khẩu Ngô Quyền | Chế biến thủy sản | ✅ Pass | — (Không có BCTC 2023-2025) | — | ❌ Loại (Vốn CSH âm, đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1181 | **NHD** | Công ty cổ phần Dược phẩm Nam Hà | Dược phẩm | ✅ Pass | ✅ Pass (LNST 40.0 / 34.2 / 51.4 tỷ) | ✅ Pass (Tự sản xuất, thương hiệu) | ✅ Pass (ROE >= 10% 4/5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1182 | **NHV** | Công ty cổ phần Sức Khỏe Hồi Sinh Việt Nam | Khoáng sản, cơ khí | ✅ Pass | ✅ Pass hình thức (lãi/lỗ ~0) | — | ❌ Loại (ROE 2021-2025 tối đa 9.6%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 
 ---
 

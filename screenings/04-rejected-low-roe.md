@@ -5455,21 +5455,103 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 279. NEM - Công ty cổ phần Thiết bị điện miền Bắc
-- **Mã cổ phiếu:** `NEM` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Chưa phân loại
+### 278a. NED - Công ty cổ phần Đầu tư và Phát triển Điện Tây Bắc
+- **Mã cổ phiếu:** `NED` (Sàn UPCOM — 278/280 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất điện: vận hành thủy điện Nậm Chiến 2 (Mường La) và Nậm Công, Nậm Sọi (Sông Mã), tỉnh Sơn La, tổng công suất hơn 50 MW; thành lập 2006; 55 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass (ngoại lệ thủy điện).
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 3,4 / 27,9 / 38,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Chủ nhà máy thủy điện.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 65,0 | 39,0% | 39,1* | 423,4 | 9,2% | 39,4 |
+  | 2022 | 95,6 | 66,0% | 25,4 | 455,2 | 5,8% | 0,7 |
+  | 2023 | 72,7 | 53,9% | 3,4 | 458,6 | 0,8% | 32,1 |
+  | 2024 | 87,0 | 59,9% | 27,9 | 486,4 | 5,9% | 45,1 |
+  | 2025 | 94,9 | 60,0% | 38,5 | 503,8 | 7,8% | 43,9 |
+  | 9T/2026 | 64,1 | 30,3% | 8,3 | 511,0 | — | 23,5 |
+
+  *\*LNST 2021 gồm 65,3 tỷ VNĐ doanh thu tài chính (năm 2020: 141,9 tỷ VNĐ) — lợi nhuận cốt lõi từ bán điện thấp hơn nhiều.*
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-0.1%, -25.6%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 9,2% (năm 2021 nhờ doanh thu tài chính). Doanh thu bán điện chỉ ~65 – 96 tỷ VNĐ/năm trên vốn CSH ~500 tỷ VNĐ; quy mô nhà máy nhỏ, phụ thuộc thủy văn.
+  - 9T/2026 LNST chỉ 8,3 tỷ VNĐ (cùng kỳ 26,5 tỷ VNĐ), Q2/2026 lỗ gộp. Công ty đang mở rộng: góp vốn lập CTCP Thủy điện Ayun 2 (05/2026), mua cổ phần Thủy điện Tây Bắc Bảo (06/2026), phát hành cổ phiếu trả cổ tức (09/2026).
+  - Định giá: Giá 4.500 VNĐ/cp, vốn hóa ~182 tỷ VNĐ (40,5 triệu cp tại 30/09/2026), P/B ~0,36x, P/E TTM ~9,0x.
+- **Ngày Phân Tích:** 17/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 4: hồ sơ cũ ghi nhầm "Doanh nghiệp đầu ngành… Vượt B4")
+
+---
+
+### 279. NEM - Công ty cổ phần Thiết bị điện miền Bắc
+- **Mã cổ phiếu:** `NEM` (**Đã hủy đăng ký giao dịch trên UPCOM từ 18/09/2025** do hủy tư cách công ty đại chúng — [Thông báo HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2025-08-27/000000015364587_NEM.pdf))
+- **Ngành nghề niêm yết:** Công nghiệp / Sản xuất thiết bị điện (tiền thân liên doanh giữa Công ty Điện lực 1 và đối tác Trung Quốc, thành lập 2004); chỉ còn 5 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* Không đủ dữ liệu (thiếu BCTC 2022, 2025); 2023 – 2024 lỗ -0,1 / -18,1 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2020 | 63,5 | 4,4 | 0,8 | 85,8 | — |
+  | 2021 | 70,0 | 6,4 | 3,9 | 89,7 | 4,4% |
+  | 2023 | 39,1 | 0,9 | -0,1 | 88,8 | ~-0,1% |
+  | 2024 | 0,7 | -5,9 | -18,1 | 70,7 | -22,7% |
+
+- **Lý do loại trừ tại Bước 4:**
+  - ROE các năm có dữ liệu đều dưới 5%; doanh thu gần như bằng 0 năm 2024, lỗ 18,1 tỷ VNĐ — công ty gần như ngừng sản xuất.
+  - Đã hủy tư cách công ty đại chúng (công văn UBCKNN 4508/UBCK-GSĐC ngày 19/08/2025); không còn giao dịch.
+- **Ngày Phân Tích:** 17/12/2026 (Thẩm định lại, giữ Bước 4)
+
+---
+
+### 279a. NGC - Công ty Cổ phần Chế biến Thủy sản Xuất khẩu Ngô Quyền
+- **Mã cổ phiếu:** `NGC` (**Đã hủy đăng ký giao dịch trên UPCOM từ 02/11/2026**, ngày giao dịch cuối 30/10/2026 — [Thông báo HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-27/000000016979604_4744tb_0001.pdf); trước đó bị đình chỉ giao dịch từ 06/2026 và hạn chế giao dịch nhiều năm)
+- **Ngành nghề niêm yết:** Thủy sản / Chế biến, xuất khẩu ghẹ, mực, cá (Kiên Giang); cổ phần hóa 2005; 110 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* Không đủ dữ liệu — không có BCTC 2023 – 2025 trên hệ thống; các năm 2019, 2020, 2022 đều lỗ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4 (vốn CSH âm, không có năm nào ROE ≥ 10% kiểm chứng được).**
+
+  | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | ROE |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2019 | 133,0 | -1,5 | -15,6 | 8,9 | Âm |
+  | 2020 | 18,0 | -15,8 | -16,9 | -8,0 | Âm (VCSH âm) |
+  | 2021 | 175,7 | 13,7 | 8,1 | 0,1 | Không có ý nghĩa (VCSH ~0) |
+  | 2022 | 84,1 | -0,9 | -6,4 | -6,3 | Âm (VCSH âm) |
+
+- **Lý do loại trừ tại Bước 4:**
+  - Vốn CSH âm từ 2020 (lỗ lũy kế -29,3 tỷ VNĐ trên vốn điều lệ 23,0 tỷ VNĐ cuối 2022); lợi nhuận gộp âm 3/4 năm; phải thu 84,1 tỷ VNĐ chiếm 66% tổng tài sản.
+  - Không công bố BCTC từ năm 2023; đã hủy tư cách công ty đại chúng (công văn UBCKNN 10439/UBCK-GSĐC ngày 20/10/2026).
+- **Ngày Phân Tích:** 17/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 4: hồ sơ cũ ghi nhầm "Doanh nghiệp đầu ngành… Vượt B4")
 
 ---
 
 ### 280. NHV - Công ty cổ phần Sức Khỏe Hồi Sinh Việt Nam
-- **Mã cổ phiếu:** `NHV` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+- **Mã cổ phiếu:** `NHV` (Sàn UPCOM — **diện hạn chế giao dịch**, 0/280 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tên cũ CTCP Đầu tư NHV (tiền thân CTCP Nam Hà Việt Thái, 2009): khai thác chế biến khoáng sản, nhà máy khuôn mẫu, phụ tùng xe máy và muối molypden; hiện chỉ còn 9 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass về hình thức: 2023 lỗ 1,6 triệu VNĐ, 2024 lỗ 0,6 triệu VNĐ, 2025 lãi 650 VNĐ — thực chất công ty không hoạt động.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | LNST | Vốn CSH cuối kỳ | ROE (bình quân) |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 5,2 | 5,3 | 57,5 | 9,6% |
+  | 2022 | 1,4 | -2,4 | 52,9 | -4,3% |
+  | 2023 | 0,0 | ~0,0 | 52,9 | ~0% |
+  | 2024 | 0,0 | ~0,0 | 52,9 | ~0% |
+  | 2025 | 0,0 | ~0,0 | 52,9 | ~0% |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (4.5%, 9.2%, -4.5%, 0.0%, 0.0%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - Không phát sinh doanh thu từ 2023; tài sản gần như chỉ còn phải thu 54,9 tỷ VNĐ (90% tổng tài sản) đứng im nhiều năm.
+  - > [!CAUTION]
+    > **Kiểm toán từ chối đưa ra ý kiến với BCTC 2025:** Theo giải trình của công ty, kiểm toán không thu thập được đủ bằng chứng do hồ sơ kế toán các kỳ trước bị gián đoạn, thất lạc khi thay đổi nhân sự ([BCTC 2025 và giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-16/000000016155049_BCTC_2025__GIAI_TRINH.pdf)). BCTC 2022 – 2024 đến 03/2026 mới công bố. Công ty đang chuyển hướng sang đầu tư tài chính, tư vấn (ĐHĐCĐ bất thường 10/2026).
+  - Định giá: Giá tham chiếu 600 VNĐ/cp, vốn hóa ~3,3 tỷ VNĐ, P/B ~0,06x — không có giao dịch.
+- **Ngày Phân Tích:** 17/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
