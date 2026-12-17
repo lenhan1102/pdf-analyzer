@@ -15156,3 +15156,73 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Phụ thuộc một sân bay và khách hàng chính:** Doanh thu tập trung tại Nội Bài, phụ thuộc lượng khách và hợp đồng với Vietnam Airlines (cổ đông lớn nhất); biên gộp chỉ ~15 – 17%. ROE cao một phần do vốn CSH bị bào mòn sau khoản lỗ Covid 2020 – 2021.
 - **Hành động tiếp theo:** Theo dõi sản lượng suất ăn và giá hợp đồng với các hãng bay năm 2027.
 - **Ngày tốt nghiệp phễu:** 2026-12-17
+
+---
+
+### 467. ND2 - Công ty Cổ phần Đầu tư Phát triển điện Miền Bắc 2
+- **Mã cổ phiếu:** `ND2` (Sàn UPCOM — 208/280 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất điện: sở hữu và vận hành thủy điện Ngòi Phát (72 MW) và Ngòi Phát mở rộng (84 MW) tại Bát Xát, Lào Cai; cổ đông lớn Vinaconex 51,1%, Toyota Tsusho 35%; 69 lao động
+- **Hoạt động kinh doanh chính:** Thành lập năm 2004, đơn vị thành viên đầu tiên của Vinaconex trong lĩnh vực năng lượng. Vốn điều lệ 499,9 tỷ VNĐ. Toàn bộ doanh thu đến từ bán điện: sản lượng thương phẩm 2025 đạt 452,7 triệu kWh, bằng 112% kế hoạch ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-20/000000016009053_EN_AnnualReport_2025.signed.pdf)).
+- **Luận điểm cốt lõi:**
+  - **Hiệu đính phân loại từ Bước 1:** Hồ sơ cũ xếp ND2 vào nhóm "Bất động sản và Xây dựng" theo mã ngành niêm yết. Thực tế ND2 là nhà sản xuất thủy điện thuần túy — thuộc ngoại lệ thủy điện của Bước 1. Dự án Khu đô thị – Thương mại Thủy Hoa (Lào Cai) chỉ còn được nhắc trong hồ sơ công ty; BCTN 2025 ghi "không có dự án mới" và không phát sinh doanh thu bất động sản.
+  - **ROE ≥ 10% cả 5 năm:** 20,5% / 29,3% / 13,8% / 20,0% / 24,3% (2021 – 2025).
+  - **Biên gộp ~63 – 71%, dòng tiền mạnh:** CFO 177 – 321 tỷ VNĐ/năm, luôn cao hơn LNST; nợ vay dài hạn giảm từ 1.064,7 (2019) còn 358,2 tỷ VNĐ (2025). Cổ tức tiền mặt 2025 là 35% mệnh giá.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 400,1 | 66,0% | 151,3 | 760,0 | **20,5%** | 239,7 |
+  | 2022 | 462,1 | 71,4% | 224,6 | 773,5 | **29,3%** | 300,3 |
+  | 2023 | 325,5 | 62,6% | 107,1 | 777,4 | **13,8%** | 176,8 |
+  | 2024 | 365,0 | 65,6% | 161,8 | 839,1 | **20,0%** | 256,4 |
+  | 2025 | 408,7 | 69,2% | 214,6 | 928,8 | **24,3%** | 320,8 |
+  | 9T/2026 | 279,0 | 66,6% | 138,2 | 892,0 | — | 172,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~7,9x TTM** (LNST Q4/2025 – Q3/2026: 192,0 tỷ VNĐ); ~7,1x theo LNST 2025.
+  - **P/B:** **~1,71x** (Giá 30.500 VNĐ/cp ngày 17/12/2026 so với BVPS ~17.843 VNĐ/cp tại 30/09/2026); vốn hóa ~1.525 tỷ VNĐ. Cổ tức 3.500 VNĐ/cp cho năm 2025 tương đương tỷ suất ~11,5%.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn (ngoại lệ thủy điện): Sở hữu 2 nhà máy thủy điện 156 MW.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 107,1 / 161,8 / 214,6 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Nhà sản xuất điện sở hữu tài nguyên nước, 98% sản lượng bán theo hợp đồng.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Phụ thuộc thủy văn:** Năm 2023 khô hạn, doanh thu giảm 29,6% và LNST giảm 52,3%. 9T/2026 LNST 138,2 tỷ VNĐ, thấp hơn cùng kỳ (160,9 tỷ VNĐ). Quý 1 hằng năm là mùa khô, thường lỗ nhẹ.
+  - Dự án Khu đô thị Thủy Hoa vẫn nằm trong hồ sơ công ty — nếu tái khởi động mảng bất động sản cần xét lại Bước 1. Nợ vay ngắn hạn tăng lại lên 191,1 tỷ VNĐ tại 30/09/2026.
+- **Hành động tiếp theo:** Theo dõi sản lượng mùa lũ 2026 và chính sách cổ tức; theo dõi định hướng của Vinaconex với phần vốn 51,1%.
+- **Ngày tốt nghiệp phễu:** 2026-12-17 (Hiệu đính phân loại lại từ Bước 1)
+
+---
+
+### 468. NDC - Công ty Cổ phần Nam Dược
+- **Mã cổ phiếu:** `NDC` (Sàn UPCOM — **chỉ 76/280 phiên có khớp lệnh**, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Y tế / Sản xuất thuốc đông dược, tân dược và thực phẩm chức năng từ dược liệu: các thương hiệu Siro ho Ích Nhi, Livecool, Đại tràng, Giải độc gan, Hoạt huyết; nhà máy GMP-WHO tại KCN Hòa Xá (Nam Định) và vùng trồng dược liệu GACP-WHO; 730 lao động
+- **Hoạt động kinh doanh chính:** Thành lập năm 2004. Vốn điều lệ 59,6 tỷ VNĐ; không vay nợ ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-22/000000016185355_NDC._Signed._Bao_cao_thuong_nien_nam_2025.1.pdf)).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5 năm:** 22,0% / 33,6% / 20,1% / 17,9% / 14,6% (2021 – 2025).
+  - **Thương hiệu tiêu dùng mạnh, biên cao:** Biên gộp ổn định ~51 – 54%; chi phí bán hàng ~30% doanh thu cho xây dựng thương hiệu. Tiền và đầu tư ngắn hạn 281,4 tỷ VNĐ (34% tổng tài sản) cuối 2025; CFO 55 – 115 tỷ VNĐ/năm.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 640,4 | 51,2% | 68,2 | 333,0 | **22,0%** | 54,7 |
+  | 2022 | 907,2 | 53,0% | 130,8 | 445,5 | **33,6%** | 107,0 |
+  | 2023 | 830,3 | 51,0% | 96,5 | 514,0 | **20,1%** | 72,5 |
+  | 2024 | 949,7 | 50,6% | 98,7 | 587,4 | **17,9%** | 115,3 |
+  | 2025 | 928,0 | 51,8% | 90,1 | 649,7 | **14,6%** | 104,7 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~6,0x** (EPS 2025 ~15.102 VNĐ/cp trên 5,96 triệu cp).
+  - **P/B:** **~0,83x** (Giá 90.000 VNĐ/cp ngày 17/12/2026 so với BVPS ~108.930 VNĐ/cp cuối 2025); vốn hóa ~537 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dược phẩm, thực phẩm chức năng.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 96,5 / 98,7 / 90,1 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Tự sản xuất, sở hữu thương hiệu và vùng dược liệu.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **ROE giảm dần, thiếu thông tin kỳ giữa:** ROE giảm từ 33,6% (2022) còn 14,6% (2025) do lợi nhuận đi ngang trong khi vốn CSH tích lũy (cổ tức chỉ ~20% LNST). Không tìm thấy BCTC quý/bán niên 2026 trên hệ thống công bố thông tin VNDirect — chưa đánh giá được kết quả năm 2026.
+  - Thanh khoản rất thấp; sản phẩm OTC/thực phẩm chức năng chịu cạnh tranh và quy định quảng cáo ngày càng chặt.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026 và kế hoạch sử dụng lượng tiền nhàn rỗi.
+- **Ngày tốt nghiệp phễu:** 2026-12-17

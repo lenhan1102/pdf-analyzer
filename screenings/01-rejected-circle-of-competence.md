@@ -3561,15 +3561,6 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 
 ---
 
-### 317. ND2 - Công ty Cổ phần Đầu tư Phát triển điện Miền Bắc 2
-- **Mã cổ phiếu:** `ND2` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
-- **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 318. NXT - CTCP Sản xuất và Cung ứng vật liệu xây dựng Kon Tum
 - **Mã cổ phiếu:** `NXT` (Sàn UPCOM)
 - **Ngành nghề niêm yết:** Bất động sản và Xây dựng

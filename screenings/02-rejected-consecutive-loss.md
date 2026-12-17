@@ -49,6 +49,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 37 | **KVC** | CTCP Sản xuất Xuất nhập khẩu Inox Kim Vĩ | Sản xuất ống, cuộn inox | Lỗ 6 năm liên tiếp 2020-2025 (2023-2025: -14,0 / -1,0 / -28,5 tỷ), lợi nhuận gộp âm, tồn kho ~62% tổng tài sản | 2026-12-04 |
 | 38 | **LMH** | Công ty Cổ phần Quốc tế Holding | Thương mại dung môi, hóa chất, xăng dầu | Lỗ liên tục từ 2019 (2022-2024: -22,2 / -70,8 / -5,9 tỷ; 9T/2025 -4,2 tỷ), doanh thu bằng 0 từ 2024, vốn CSH âm -54,2 tỷ | 2026-12-07 |
 | 39 | **MPT** | Công ty cổ phần Tập đoàn Trường Tiền | Dệt may (ngừng hoạt động) | Lỗ 4 năm liên tiếp 2022-2025 (2023-2025: -2,5 / -17,5 / -0,7 tỷ), doanh thu bằng 0 từ 2022, kiểm toán nghi ngờ khả năng hoạt động liên tục | 2026-12-08 |
+| 40 | **NDT** | Tổng Công ty cổ phần Dệt may Nam Định | Dệt may (sợi – dệt – nhuộm – may) | Lỗ 3 năm liên tiếp 2023-2025 (-133,4 / -96,5 / -4,8 tỷ), vốn CSH mẹ còn 47,3 tỷ trên vốn điều lệ 156,4 tỷ; 9T/2026 lãi 33,7 tỷ | 2026-12-17 |
 
 ---
 
@@ -812,3 +813,27 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025) và tiếp tục lỗ 9T/2026. *(Hiệu đính chuyển từ Bước 4 sang Bước 2.)*
   - Định giá: Giá 500 VNĐ/cp, vốn hóa ~8,6 tỷ VNĐ, P/B ~0,05x — giá trị sổ sách phần lớn là phải thu không xác minh được.
 - **Ngày Phân Tích:** 08/12/2026 (Hiệu đính phân loại lại từ Bước 4)
+
+---
+
+### 41. NDT - Tổng Công ty cổ phần Dệt may Nam Định
+- **Mã cổ phiếu:** `NDT` (Sàn UPCOM — 239/280 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Dệt may / Sản xuất sợi, vải, hàng may sẵn theo chuỗi khép kín sợi – dệt – nhuộm – may; tiền thân Nhà máy Sợi Nam Định (1889), cổ phần hóa 2007; đơn vị thành viên Vinatex; 2.903 lao động
+- **Lý do loại trừ tại Bước 2 (Lỗ 3 năm liên tiếp 2023 – 2025):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST mẹ | Vốn CSH mẹ cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 1.450,9 | 194,2 | 82,7 | 274,2 | Lãi |
+    | 2022 | 1.316,7 | 79,1 | 17,6 | 282,6 | Lãi |
+    | 2023 | 1.488,1 | -23,2 | **-133,4** | 148,9 | **Lỗ** |
+    | 2024 | 1.409,8 | 20,3 | **-96,5** | 52,2 | **Lỗ** |
+    | 2025 | 1.111,5 | 75,0 | **-4,8** | 47,3 | **Lỗ** |
+    | 9T/2026 | 944,8 | 86,6 | 33,7 | 81,1 | Lãi |
+
+  - **Biên gộp mỏng, vốn CSH bị bào mòn:** Biên gộp chỉ -1,6% đến 13,4%; lỗ lũy kế -205,7 tỷ VNĐ cuối 2025 khiến vốn CSH mẹ còn 47,3 tỷ VNĐ trên vốn điều lệ 156,4 tỷ VNĐ, trong khi nợ vay ~671 tỷ VNĐ.
+  - **Điều chỉnh theo Kiểm toán Nhà nước không đổi kết luận:** Ngày 11/11/2026 công ty điều chỉnh BCTC 2025 theo Thông báo 463/TB-KTNN; lợi nhuận chưa phân phối chỉ tăng ~0,15 tỷ VNĐ, năm 2025 vẫn lỗ ([Công văn giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-11-17/000000017033564_CV_182_giai_trinh_bctc_sau_ktnn_VN.pdf)).
+  - **Quy chuẩn loại trừ:** LNST cổ đông công ty mẹ âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). *(Hiệu đính chuyển từ File 5 sang Bước 2 — hồ sơ cũ chưa xét chuỗi lỗ 2023 – 2025.)*
+  - **Đang phục hồi:** 9T/2026 lãi 33,7 tỷ VNĐ, doanh thu +14,2%; nợ vay giảm còn 506,9 tỷ VNĐ tại 30/09/2026. Nếu cả năm 2026 có lãi, mã sẽ qua Bước 2 ở lần xét sau và được xét tiếp Bước 3 – 4 (khung ROE 2022 – 2026; ROE cao một phần do vốn CSH mỏng).
+  - Định giá: Giá 4.900 VNĐ/cp, vốn hóa ~77 tỷ VNĐ, P/B ~0,94x (vốn CSH mẹ 30/09/2026).
+- **Ngày Phân Tích:** 17/12/2026 (Hiệu đính phân loại lại từ File 5)

@@ -5403,21 +5403,55 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 277. NDP - Công ty Cổ phần Dược phẩm 2/9
-- **Mã cổ phiếu:** `NDP` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+### 277. NDP - Công ty Cổ phần Dược phẩm 2/9
+- **Mã cổ phiếu:** `NDP` (Sàn UPCOM — **chỉ 60/280 phiên có khớp lệnh**)
+- **Ngành nghề niêm yết:** Y tế / Sản xuất, kinh doanh dược phẩm, dược liệu (Nadyphar); trụ sở và nhà máy tại TP.HCM, phân phối toàn quốc và Campuchia; thành lập 1976, cổ phần hóa 2001; 216 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 16,0 / 18,3 / 22,8 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 89,5 | 42,1% | 21,4 | 224,8 | 9,7% | 4,0 |
+  | 2022 | 104,5 | 43,4% | 20,7 | 236,6 | 9,0% | 10,8 |
+  | 2023 | 85,8 | 35,4% | 16,0 | 245,3 | 6,7% | 26,4 |
+  | 2024 | 100,8 | 44,0% | 18,3 | 256,1 | 7,3% | 7,2 |
+  | 2025 | 118,7 | 49,7% | 22,8 | 270,8 | 8,6% | 5,8 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (9.3%, 9.5%, 6.5%, 7.2%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 9,7%. Quy mô doanh thu nhỏ (~90 – 120 tỷ VNĐ) so với vốn CSH ~270 tỷ VNĐ; một phần lợi nhuận đến từ lãi tiền gửi (doanh thu tài chính 6 – 12 tỷ VNĐ/năm).
+  - CFO thấp hơn nhiều so với LNST ở 4/5 năm do phải thu tăng (11,6 tỷ năm 2019 lên 50,1 tỷ VNĐ năm 2025); capex 2024 – 2025 tổng 89 tỷ VNĐ được tài trợ bằng tiền gửi.
+  - Không có BCTC quý trên hệ thống VNDirect Finfo.
+  - Định giá: Giá 21.000 VNĐ/cp, vốn hóa ~233 tỷ VNĐ, P/B ~0,86x, P/E ~10,2x.
+- **Ngày Phân Tích:** 17/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 278. NDW - CTCP Cấp nước Nam Định
-- **Mã cổ phiếu:** `NDW` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `NDW` (Sàn UPCOM — **chỉ 10/280 phiên có khớp lệnh**, lần khớp gần nhất 06/08/2026)
+- **Ngành nghề niêm yết:** Tiện ích / Khai thác, xử lý và cung cấp nước sạch tại Nam Định (nay thuộc tỉnh Ninh Bình); tiền thân Nhà máy nước Nam Định (1924), chuyển đổi mô hình năm 2017; 502 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 33,0 / 33,4 / 31,1 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 253,6 | 37,2% | 37,1 | 387,8 | 9,7% | 99,4 |
+  | 2022 | 266,1 | 33,7% | 30,5 | 370,4 | 8,0% | 103,7 |
+  | 2023 | 270,1 | 34,1% | 33,0 | 368,1 | 8,9% | 81,6 |
+  | 2024 | 277,7 | 33,4% | 33,4 | 368,0 | 9,1% | 94,4 |
+  | 2025 | 277,1 | 34,5% | 31,1 | 406,5 | 8,0% | 103,9 |
+  | 9T/2026 | 221,4 | 37,8% | 31,6 | 413,3 | — | 85,0 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (7.4%, 9.6%, 8.2%, 9.0%, 9.1%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 dao động 8,0% – 9,7%, sát nhưng chưa năm nào đạt 10%. Vốn điều lệ 343,1 tỷ VNĐ lớn so với LNST ~31 – 37 tỷ VNĐ; doanh thu gần như đi ngang (+2,2%/năm).
+  - Dòng tiền tốt (CFO ~82 – 104 tỷ VNĐ/năm) nhưng capex 2025 tăng lên 141,3 tỷ VNĐ, cổ tức tiền mặt giảm từ 41,9 (2023) còn 8,2 tỷ VNĐ (2025). LNST TTM ~30,8 tỷ VNĐ, ROE TTM ~7,7%.
+  - Định giá: Giá tham chiếu 19.400 VNĐ/cp (gần như không giao dịch), vốn hóa ~666 tỷ VNĐ, P/B ~1,61x, P/E ~21,4x.
+- **Ngày Phân Tích:** 17/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
