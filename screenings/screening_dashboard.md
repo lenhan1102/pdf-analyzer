@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,167 / 1,641** mã (**71.12%** — Đã rà soát chi tiết đến mã `NAU`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,172 / 1,641** mã (**71.42%** — Đã rà soát chi tiết đến mã `NCS`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **428** mã (26.08%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **40** mã (2.44%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **33** mã (2.01%)
@@ -1214,6 +1214,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1165 | **NAC** | Công ty Cổ phần Tư vấn Xây dựng Tổng hợp | Tư vấn xây dựng | ❌ Loại (Tư vấn xây dựng) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 1166 | **NAS** | Công ty Cổ phần Dịch vụ Hàng không Sân bay Nội Bài | Dịch vụ hàng không | ✅ Pass | ✅ Pass (LNST mẹ 12.6 / 27.9 / 27.5 tỷ) | ✅ Pass (Mặt bằng nhà ga) | ✅ Pass (ROE >= 10% 2023-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1167 | **NAU** | Công ty cổ phần Môi trường và Công trình đô thị Nghệ An | Dịch vụ môi trường | ✅ Pass | ✅ Pass (LNST 1.8 / 2.3 / 3.5 tỷ) | — | ❌ Loại (ROE 2021-2025 tối đa 8.6% theo cách tính HEP) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1168 | **NAW** | Công ty Cổ phần Cấp nước Nghệ An | Cấp nước | ✅ Pass | ✅ Pass (LNST 2.8 / 2.9 / 19.7 tỷ) | — | ❌ Loại (ROE 2021-2025 tối đa 5.0%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1169 | **NBE** | Công ty Cổ phần Sách và Thiết bị Giáo dục Miền Bắc | Giáo dục | ✅ Pass | ✅ Pass (LNST 15.0 / 14.4 / 9.1 tỷ) | ✅ Pass (Tổng đại lý SGK; P/B < 0.5) | ✅ Pass (ROE >= 10% 2021-2024) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1170 | **NBT** | CTCP Cấp thoát nước Bến Tre | Cấp nước | ✅ Pass | ✅ Pass (LNST 55.4 / 57.8 / 54.0 tỷ) | ✅ Pass (Độc quyền cấp nước) | ✅ Pass (ROE >= 10% cả 5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1171 | **NCG** | Công ty Cổ phần Đầu tư Anova Agri | Nông nghiệp | ✅ Pass | ✅ Pass (LNST mẹ -930.2 / 82.9 / 193.0 tỷ) | — | ❌ Loại (ROE 2021-2022 nhờ lãi thoái vốn; các năm khác < 10%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1172 | **NCS** | Công ty cổ phần Suất ăn Hàng không Nội Bài | Dịch vụ hàng không | ✅ Pass | ✅ Pass (LNST 46.2 / 54.8 / 67.7 tỷ) | ✅ Pass (Suất ăn sân bay) | ✅ Pass (ROE >= 10% 2023-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 

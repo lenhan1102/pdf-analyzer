@@ -5350,20 +5350,56 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 275. NAW - Công ty Cổ phần Cấp nước Nghệ An
-- **Mã cổ phiếu:** `NAW` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `NAW` (Sàn UPCOM — **chỉ 23/280 phiên có khớp lệnh**)
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất, kinh doanh nước sạch tại Nghệ An (nhà máy nước Hưng Vĩnh 70.000 m³/ngày đêm và các nhà máy huyện); thi công lắp đặt công trình cấp thoát nước; tiền thân Nhà máy Nước Vinh (1957), cổ phần hóa 01/2017; 484 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 2,8 / 2,9 / 19,7 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 271,9 | 21,9% | 1,1 | 375,6 | 0,3% | 86,6 |
+  | 2022 | 281,9 | 23,9% | 4,8 | 379,9 | 1,3% | 115,5 |
+  | 2023 | 306,1 | 23,7% | 2,8 | 379,6 | 0,7% | 44,9 |
+  | 2024 | 329,7 | 24,5% | 2,9 | 381,3 | 0,8% | 57,1 |
+  | 2025 | 376,8 | 20,5% | 19,7 | 399,7 | 5,0%* | 130,2 |
+  | 9T/2026 | 367,3 | 39,9% | 6,2 | 403,1 | — | -109,7 |
+
+  *\*LNTT 2025 là 24,6 tỷ VNĐ, trong đó lợi nhuận khác 17,1 tỷ VNĐ (Q3/2025: 21,8 tỷ VNĐ).*
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.2%, 0.3%, 0.7%, 0.8%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 5,0% (năm 2025 nhờ lợi nhuận khác). Khấu hao và lãi vay dự án nhà máy lớn ăn gần hết lợi nhuận gộp; chưa từng chia cổ tức.
+  - Biên gộp 9T/2026 tăng lên 39,9% nhưng lợi nhuận khác âm 23,8 tỷ VNĐ, LNST 9T/2026 chỉ 6,2 tỷ VNĐ.
+  - Định giá: Giá 7.500 VNĐ/cp, vốn hóa ~280 tỷ VNĐ, P/B ~0,70x.
+- **Ngày Phân Tích:** 17/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 276. NCG - Công ty Cổ phần Đầu tư Anova Agri
-- **Mã cổ phiếu:** `NCG` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Chưa phân loại
+- **Mã cổ phiếu:** `NCG` (Sàn UPCOM — 263/280 phiên có khớp lệnh). Tên hiện tại: **CTCP Tập đoàn Nova Consumer**.
+- **Ngành nghề niêm yết:** Nông nghiệp / Sản xuất, phân phối thuốc thú y, vaccine (xuất khẩu hơn 27 quốc gia), thức ăn chăn nuôi và chăn nuôi gia súc; tiền thân Công ty TNHH Thương mại N và M (1996); 1.987 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST mẹ 2023 – 2025 lần lượt -930,2 / 82,9 / 193,0 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4 (sau khi loại lãi đầu tư một lần).**
+
+  | Năm | Doanh thu thuần | Biên gộp | Doanh thu tài chính | LNST mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | ROE loại lãi đầu tư bất thường | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 3.503,6 | 14,5% | 293,3 | 299,5 | 2.184,3 | 14,6% | ~4,4% | -384,2 |
+  | 2022 | 4.880,4 | 10,5% | 263,8 | 273,7 | 2.918,1 | 10,7% | ~3,3% | 61,7 |
+  | 2023 | 4.141,8 | 9,6% | 56,1 | -930,2 | 1.916,2 | -38,5% | -38,5% | 10,3 |
+  | 2024 | 4.248,9 | 13,4% | 41,4 | 82,9 | 1.982,2 | 4,3% | 4,3% | -24,4 |
+  | 2025 | 4.524,9 | 16,7% | 60,3 | 193,0 | 2.095,0 | 9,5% | 9,5% | 230,1 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-48.0%, 4.1%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - **ROE 2021 – 2022 dựa vào lãi thoái vốn:** Trên báo cáo lưu chuyển tiền tệ, khoản điều chỉnh lãi từ hoạt động đầu tư là 304,4 tỷ VNĐ (2021) và 296,0 tỷ VNĐ (2022), so với 28 – 62 tỷ VNĐ các năm khác; cùng kỳ công ty thu hồi vốn góp 601,7 và 196,5 tỷ VNĐ. Loại phần vượt mức thông thường (~250 tỷ VNĐ/năm), ROE 2021 – 2022 chỉ còn ~3 – 4%.
+  - Năm 2023 lỗ 930,2 tỷ VNĐ do chi phí quản lý 1.040,8 tỷ VNĐ (trích lập dự phòng lớn). ROE 2025 9,5%, sát nhưng dưới ngưỡng.
+  - 9T/2026 LNST mẹ 120,1 tỷ VNĐ, giảm so với 169,9 tỷ VNĐ cùng kỳ; ROE TTM ~6,8%. HĐQT nhiều lần thông qua bảo lãnh nghĩa vụ tín dụng (11/2026).
+  - Định giá: Giá 9.900 VNĐ/cp, vốn hóa ~1.186 tỷ VNĐ; P/B ~0,58x (vốn CSH mẹ 30/09/2026); P/E TTM ~8,3x.
+- **Ngày Phân Tích:** 17/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

@@ -15053,3 +15053,106 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Phụ thuộc hợp đồng mặt bằng sân bay và lãnh đạo thay đổi:** Lợi thế đến từ quyền khai thác mặt bằng tại nhà ga — rủi ro khi đấu thầu lại hoặc nhà ga mới đi vào hoạt động. Tổng Giám đốc thôi giữ chức (03/2026), một Phó Tổng Giám đốc chấm dứt nhiệm vụ (11/2026). Vốn CSH mỏng sau khoản lỗ Covid năm 2021 nên ROE được phóng đại; CFO 2025 chỉ 2,8 tỷ VNĐ; vay nợ tăng lên 144,2 tỷ VNĐ cuối 2025.
 - **Hành động tiếp theo:** Theo dõi thời hạn hợp đồng mặt bằng tại Nội Bài và dòng tiền 2026.
 - **Ngày tốt nghiệp phễu:** 2026-12-16
+
+---
+
+### 464. NBE - Công ty Cổ phần Sách và Thiết bị Giáo dục Miền Bắc
+- **Mã cổ phiếu:** `NBE` (Sàn UPCOM — 261/280 phiên có khớp lệnh, khối lượng nhỏ)
+- **Ngành nghề niêm yết:** Giáo dục / Tổng đại lý phát hành sách giáo khoa của NXB Giáo dục Việt Nam cho 29 công ty sách, thiết bị trường học khu vực phía Bắc; sách tham khảo, văn phòng phẩm, thiết bị giáo dục; 68 lao động
+- **Hoạt động kinh doanh chính:** Thành lập năm 2010. Vốn điều lệ 50,0 tỷ VNĐ; không vay nợ.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 4/5 năm:** 20,5% / 24,2% / 15,8% / 14,5% / 8,9% (2021 – 2025).
+  - **Vị trí độc quyền trong kênh phát hành SGK miền Bắc** của NXB Giáo dục; cổ tức tiền mặt đều 8% – 11%/năm.
+  - **Định giá rất rẻ:** P/B ~0,41x — dưới ngưỡng 0,5 nên kể cả xếp là trung gian phân phối, mã vẫn được giữ theo ngoại lệ P/B của Bước 3.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 603,3 | 13,1% | 15,8 | 81,4 | **20,5%** | 17,1 |
+  | 2022 | 700,8 | 13,8% | 21,1 | 93,1 | **24,2%** | -3,2 |
+  | 2023 | 739,8 | 13,0% | 15,0 | 97,1 | **15,8%** | 17,0 |
+  | 2024 | 777,9 | 13,2% | 14,4 | 102,3 | **14,5%** | -3,2 |
+  | 2025 | 608,5 | 14,1% | 9,1 | 102,4 | 8,9% | -3,1 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~4,6x** (EPS 2025 ~1.817 VNĐ/cp trên 5,00 triệu cp).
+  - **P/B:** **~0,41x** (Giá 8.400 VNĐ/cp ngày 17/12/2026 so với BVPS ~20.489 VNĐ/cp cuối 2025); vốn hóa ~42 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Phát hành sách giáo dục.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 15,0 / 14,4 / 9,1 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Tổng đại lý độc quyền khu vực; P/B < 0,5 (ngoại lệ).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021 – 2024.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Thay đổi chính sách sách giáo khoa:** Theo báo cáo HĐQT tại ĐHĐCĐ 2026, năm 2025 công ty chịu tác động của quyết định sử dụng thống nhất một bộ SGK toàn quốc và việc tổ chức chính quyền địa phương 2 cấp, khiến doanh thu chỉ đạt 78,2% so với 2024 và LNTT 63,2%. Từ năm học 2026 – 2027 triển khai một bộ SGK thống nhất, kèm điều chỉnh giá SGK và cơ chế phát hành — vai trò tổng đại lý có thể thay đổi ([Báo cáo, tờ trình ĐHĐCĐ 2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-05-22/000000016387934_Bao_cao_To_trinh.pdf)).
+  - Biên gộp chỉ ~13 – 14%; CFO âm 3/5 năm do vốn lưu động mùa vụ.
+- **Hành động tiếp theo:** Theo dõi cơ chế phát hành bộ SGK thống nhất và kết quả năm 2026; nếu ROE tiếp tục < 10%, mã sẽ rớt Bước 4 khi khung 5 năm dịch chuyển.
+- **Ngày tốt nghiệp phễu:** 2026-12-17
+
+---
+
+### 465. NBT - CTCP Cấp thoát nước Bến Tre
+- **Mã cổ phiếu:** `NBT` (Sàn UPCOM — 168/280 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất và cung cấp nước sạch trên địa bàn Bến Tre (nay thuộc tỉnh Vĩnh Long): nhà máy nước Sơn Đông, Hữu Định 32.000 m³/ngày đêm, Lương Quới 6.000 m³/ngày đêm, Chợ Lách; 287 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Công ty Cấp thoát nước Bến Tre (1992), cổ phần hóa 2015. Vốn điều lệ 294,0 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5 năm:** 11,7% / 13,4% / 13,0% / 12,8% / 11,8% (2021 – 2025).
+  - **Độc quyền tự nhiên, biên cao:** Biên gộp ~60 – 66%; CFO 77 – 92 tỷ VNĐ/năm giai đoạn 2022 – 2025, cao hơn LNST. Nợ vay giảm còn 52,5 tỷ VNĐ; cổ tức tiền mặt 47,0 tỷ VNĐ năm 2025.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 206,5 | 59,7% | 46,8 | 405,3 | **11,7%** | 46,8 |
+  | 2022 | 215,5 | 64,3% | 54,6 | 411,3 | **13,4%** | 80,2 |
+  | 2023 | 225,8 | 63,1% | 55,4 | 442,6 | **13,0%** | 83,5 |
+  | 2024 | 242,3 | 63,3% | 57,8 | 458,0 | **12,8%** | 91,7 |
+  | 2025 | 241,9 | 65,9% | 54,0 | 455,7 | **11,8%** | 77,8 |
+  | 9T/2026 | 199,9 | 64,7% | 43,0 | 458,0 | — | 69,1 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~8,2x TTM** (LNST Q4/2025 – Q3/2026: 50,5 tỷ VNĐ); ~7,6x theo LNST 2025.
+  - **P/B:** **~0,90x** (Giá 14.000 VNĐ/cp ngày 17/12/2026 so với BVPS ~15.578 VNĐ/cp tại 30/09/2026); vốn hóa ~412 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Cấp nước.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 55,4 / 57,8 / 54,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Độc quyền cấp nước địa phương.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Lợi nhuận đi ngang, phụ thuộc giá nước được duyệt:** LNST quanh 47 – 58 tỷ VNĐ/năm; 9T/2026 đạt 43,0 tỷ VNĐ, thấp hơn cùng kỳ (46,5 tỷ VNĐ). Vùng đồng bằng ven biển chịu rủi ro xâm nhập mặn ảnh hưởng nguồn nước thô.
+- **Hành động tiếp theo:** Theo dõi lộ trình điều chỉnh giá nước và kế hoạch đầu tư công suất mới.
+- **Ngày tốt nghiệp phễu:** 2026-12-17
+
+---
+
+### 466. NCS - Công ty cổ phần Suất ăn Hàng không Nội Bài
+- **Mã cổ phiếu:** `NCS` (Sàn UPCOM — 167/280 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Dịch vụ hàng không / Chế biến và cung cấp suất ăn cho hành khách các hãng hàng không và chuyến bay chuyên cơ tại sân bay Nội Bài; cổ đông lớn nhất là Vietnam Airlines; 820 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Xí nghiệp sản xuất chế biến suất ăn Nội Bài (1993), cổ phần hóa 2004. Vốn điều lệ 179,5 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE rất cao sau Covid:** 44,1% / 35,3% / 31,5% (2023 – 2025).
+  - **Doanh thu tăng mạnh, hạ đòn bẩy nhanh:** Doanh thu từ 409,8 (2022) lên 874,8 tỷ VNĐ (2025); nợ vay giảm từ 360,1 (2021) còn 77,9 tỷ VNĐ (2025). 9T/2026 LNST 59,7 tỷ VNĐ (+14,8%).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 139,6 | -30,4% | -76,8 | 76,2 | -67,0% | -28,4 |
+  | 2022 | 409,8 | 13,7% | 5,3 | 81,5 | 6,7% | 27,6 |
+  | 2023 | 613,7 | 16,8% | 46,2 | 127,7 | **44,1%** | 56,6 |
+  | 2024 | 732,1 | 16,0% | 54,8 | 182,5 | **35,3%** | 141,6 |
+  | 2025 | 874,8 | 15,5% | 67,7 | 247,3 | **31,5%** | 106,2 |
+  | 9T/2026 | 758,6 | 15,1% | 59,7 | 239,8 | — | 46,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~7,2x TTM** (LNST Q4/2025 – Q3/2026: 75,5 tỷ VNĐ); ~8,0x theo LNST 2025.
+  - **P/B:** **~2,27x** (Giá 30.300 VNĐ/cp ngày 17/12/2026 so với BVPS ~13.359 VNĐ/cp tại 30/09/2026); vốn hóa ~544 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ suất ăn hàng không.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 46,2 / 54,8 / 67,7 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Bếp suất ăn tại sân bay được cấp phép, khách hàng gắn bó (Vietnam Airlines).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2023 – 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Phụ thuộc một sân bay và khách hàng chính:** Doanh thu tập trung tại Nội Bài, phụ thuộc lượng khách và hợp đồng với Vietnam Airlines (cổ đông lớn nhất); biên gộp chỉ ~15 – 17%. ROE cao một phần do vốn CSH bị bào mòn sau khoản lỗ Covid 2020 – 2021.
+- **Hành động tiếp theo:** Theo dõi sản lượng suất ăn và giá hợp đồng với các hãng bay năm 2027.
+- **Ngày tốt nghiệp phễu:** 2026-12-17
