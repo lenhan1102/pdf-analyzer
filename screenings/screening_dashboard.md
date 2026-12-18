@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,192 / 1,641** mã (**72.64%** — Đã rà soát chi tiết đến mã `NSG`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,197 / 1,641** mã (**72.94%** — Đã rà soát chi tiết đến mã `NTW`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **43** mã (2.62%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **33** mã (2.01%)
@@ -1239,6 +1239,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1190 | **NQT** | Công ty Cổ phần Nước sạch Quảng Trị | Cấp nước | ✅ Pass | ✅ Pass (LNST 2022-2024 dương) | ✅ Pass (Độc quyền cấp nước tỉnh) | ❌ Loại (ROE 2021-2024 tối đa 9.1%, đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1191 | **NS2** | Công ty Cổ phần Nước sạch số 2 Hà Nội | Cấp nước | ✅ Pass | ✅ Pass (LNST 15.0 / 19.4 / 20.3 tỷ) | ✅ Pass (Sở hữu mạng lưới nước) | ❌ Loại (ROE 2021-2025 tối đa 3.5%, đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1192 | **NSG** | Công ty Cổ phần Nhựa Sài Gòn | Sản phẩm nhựa | ✅ Pass | ❌ Loại (LNST -3.7 / -9.8 / -10.1 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 1193 | **NSL** | Công ty cổ phần Cấp nước Sơn La | Cấp nước | ✅ Pass | ✅ Pass (LNST 17.0 / 17.3 / 7.2 tỷ) | ✅ Pass (Độc quyền cấp nước địa bàn) | ✅ Pass (ROE >= 10% 4/5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1194 | **NSS** | Công ty cổ phần Nông Súc Sản Đồng Nai | Chăn nuôi heo | ✅ Pass | ✅ Pass (LNST 9.7 / 1.0 / 0.6 tỷ) | ✅ Pass (Ngoại lệ P/B = 0.23 < 0.5) | ✅ Pass (ROE >= 10% năm 2021-2022) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1195 | **NTF** | Công ty cổ phần Dược - Vật tư Y tế Nghệ An | Dược phẩm | ✅ Pass | ✅ Pass (LNST 2.4 / 2.3 / 3.2 tỷ) | — | ❌ Loại (ROE 2021-2025 tối đa 7.0%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1196 | **NTT** | Công ty Cổ phần Dệt - May Nha Trang | Dệt may khép kín | ✅ Pass | ✅ Pass (LNST -16.5 / 29.5 / 39.5 tỷ) | ✅ Pass (Chuỗi sợi - dệt - nhuộm - may) | ✅ Pass (ROE >= 10% năm 2024-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1197 | **NTW** | Công ty cổ phần Cấp nước Nhơn Trạch | Cấp nước | ✅ Pass | ✅ Pass (LNST 9.0 / 10.5 / 18.4 tỷ) | ✅ Pass (Phân phối nước độc quyền) | ❌ Loại (ROE 2025 ~9.5% sau khi loại tiền phạt) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 
 ---
 

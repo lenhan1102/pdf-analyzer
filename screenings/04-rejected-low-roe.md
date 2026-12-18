@@ -5680,20 +5680,55 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 287. NTF - Công ty cổ phần Dược - Vật tư Y tế Nghệ An
-- **Mã cổ phiếu:** `NTF` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Y tế
+- **Mã cổ phiếu:** `NTF` (Sàn UPCOM — 108/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Y tế / Sản xuất, kinh doanh dược phẩm, mỹ phẩm, trang thiết bị y tế (3 nhà máy tại TP Vinh, chuỗi chi nhánh phân phối trong tỉnh Nghệ An); tiền thân thành lập 1960, cổ phần hóa 2002; 615 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 2,4 / 2,3 / 3,2 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 179,7 | 20,5% | 2,0 | 84,8 | 2,4% | 11,4 |
+  | 2022 | 212,4 | 21,9% | 6,1 | 90,5 | 7,0% | 10,1 |
+  | 2023 | 195,4 | 21,5% | 2,4 | 92,3 | 2,6% | 4,9 |
+  | 2024 | 172,1 | 23,9% | 2,3 | 88,4 | 2,6% | 9,8 |
+  | 2025 | 141,5 | 26,1% | 3,2 | 91,4 | 3,6% | 4,9 |
+  | 9T/2026 | 109,8 | 23,9% | 2,9 | 183,4 | — | 1,8 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (3.0%, 2.6%, 2.6%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 7,0%; doanh thu giảm liên tục từ 246,0 tỷ VNĐ (2019) xuống 141,5 tỷ VNĐ (2025), chi phí bán hàng và quản lý ăn gần hết lợi nhuận gộp.
+  - Đầu năm 2026 chào bán cổ phiếu ra công chúng khiến vốn CSH tăng gấp đôi lên ~183 tỷ VNĐ, trong khi LNST 9T/2026 chỉ 2,9 tỷ VNĐ — ROE càng thấp hơn. Cơ cấu cổ đông lớn thay đổi trong 2026.
+- **Ngày Phân Tích:** 18/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 288. NTW - Công ty cổ phần Cấp nước Nhơn Trạch
-- **Mã cổ phiếu:** `NTW` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `NTW` (Sàn UPCOM — 144/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Phân phối nước sạch khu vực Nhơn Trạch, Đại Phước, Phú Hữu, Phú Đông (Đồng Nai); công ty con của CTCP Cấp nước Đồng Nai; tiền thân Xí nghiệp Nước Nhơn Trạch (1997), cổ phần hóa 2008; 72 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 9,0 / 10,5 / 18,4 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Phân phối nước độc quyền địa bàn.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4 (sau khi loại khoản thu nhập bất thường năm 2025).**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 162,1 | 15,8% | 15,3 | 173,0 | 8,9% | 36,7 |
+  | 2022 | 153,5 | 13,3% | 9,1 | 169,2 | 5,3% | 21,3 |
+  | 2023 | 147,5 | 12,1% | 9,0 | 167,0 | 5,4% | 19,0 |
+  | 2024 | 167,0 | 15,2% | 10,5 | 166,3 | 6,3% | 27,7 |
+  | 2025 | 194,8 | 16,5% | 18,4* | 168,3 | 11,0%* | 32,9 |
+
+  *\*Thu nhập khác 2025 là 4,48 tỷ VNĐ, trong đó 2,70 tỷ VNĐ là tiền phạt vi phạm hợp đồng thu được từ Công ty TNHH Vạn Phúc theo Quyết định thi hành án 121/QĐ-CCTHADS ngày 18/06/2025 ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-13/000000015876507_CBTT_BCTC_2025_CKS.pdf), thuyết minh 5.6). Loại khoản này, LNST 2025 còn ~15,8 – 16,1 tỷ VNĐ, ROE ~9,5%.*
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (7.1%, 8.8%, 5.4%, 6.3%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2024 chỉ 5,3 – 8,9%; năm 2025 đạt 11,0% trên báo cáo nhưng chỉ ~9,5% sau khi loại khoản tiền phạt một lần, theo quy tắc loại lãi bất thường đang áp dụng.
+  - Biên gộp thấp (~12 – 17%); không nợ vay, tiền gửi 83,0 tỷ VNĐ, cổ tức tiền mặt đều. Không có BCTC quý 2026 trên hệ thống.
+  - Định giá: Giá 17.200 VNĐ/cp, vốn hóa ~172 tỷ VNĐ, P/B ~1,02x, P/E 2025 ~9,3x.
+  - **Sát ngưỡng:** Nếu không áp dụng quy tắc loại lãi bất thường, hoặc ROE 2026 ≥ 10%, mã sẽ qua Bước 4.
+- **Ngày Phân Tích:** 18/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

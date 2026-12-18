@@ -15366,3 +15366,107 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - Giá nước do UBND tỉnh phê duyệt; P/B đã cao hơn nhiều so với nhóm cấp nước khác.
 - **Hành động tiếp theo:** Theo dõi BCTC năm 2026 (khấu hao, lãi vay của hệ thống Cà Ná – Sơn Hải) và vai trò của Biwase.
 - **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 473. NSL - Công ty cổ phần Cấp nước Sơn La
+- **Mã cổ phiếu:** `NSL` (Sàn UPCOM — 44/281 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất, cung cấp nước sạch cho TP Sơn La và 10 huyện thị tỉnh Sơn La (12 trạm bơm cấp 1, 27 trạm xử lý, 4 trạm tăng áp); nước tinh khiết thương hiệu SOWA; tiền thân thành lập 1963, cổ phần hóa 2005; 220 lao động
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 4/5 năm:** 15,4% / 17,5% / 14,7% / 14,0% / 5,6% (2021 – 2025).
+  - **Độc quyền cấp nước địa bàn, CFO dương ổn định** (~18 – 28 tỷ VNĐ/năm), trả cổ tức tiền mặt đều.
+  - **Định giá:** P/E ~20,6x (4 quý gần nhất), P/B ~1,41x — không rẻ.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 125,3 | 27,1% | 16,9 | 109,6 | **15,4%** | 20,3 |
+  | 2022 | 125,8 | 31,2% | 19,7 | 114,8 | **17,5%** | 17,8 |
+  | 2023 | 134,5 | 30,9% | 17,0 | 117,0 | **14,7%** | 26,8 |
+  | 2024 | 139,9 | 30,4% | 17,3 | 129,8 | **14,0%** | 28,4 |
+  | 2025 | 141,9 | 23,0% | 7,2 | 127,0 | 5,6% | 20,7 |
+  | 9T/2026 | 120,1 | — | 15,8 | 135,2 | — | 32,1 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~20,6x** (LNST 4 quý gần nhất 9,3 tỷ VNĐ; tính theo EPS 2025 là ~26,7x).
+  - **P/B:** **~1,41x** (Giá 15.300 VNĐ/cp ngày 18/12/2026, 12,5 triệu cp, vốn CSH 135,2 tỷ VNĐ tại 30/09/2026); vốn hóa ~191 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Cấp nước sạch.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 17,0 / 17,3 / 7,2 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu, vận hành hệ thống cấp nước, độc quyền địa bàn.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021 – 2024.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Lợi nhuận 2025 giảm 58%:** Biên gộp giảm từ ~30% xuống 23,0%; riêng Q4/2025 lỗ 6,5 tỷ VNĐ (lợi nhuận gộp chỉ 1,6 tỷ VNĐ). 9T/2026 phục hồi (LNST 15,8 tỷ VNĐ, +15% so với cùng kỳ), nhưng nếu ROE 2026 dưới 10%, khung 2022 – 2026 vẫn còn 3 năm đạt. Vốn điều lệ tăng từ 100 lên 125 tỷ VNĐ năm 2025; nợ vay ~39 tỷ VNĐ tại 30/09/2026 để đầu tư mạng lưới.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026 và nguyên nhân sụt giảm biên gộp.
+- **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 474. NSS - Công ty cổ phần Nông Súc Sản Đồng Nai
+- **Mã cổ phiếu:** `NSS` (Sàn UPCOM — **0/281 phiên có khớp lệnh**, chỉ có giá tham chiếu)
+- **Ngành nghề niêm yết:** Nông nghiệp / Chăn nuôi heo theo mô hình công nghiệp (3 trại heo), 1 xưởng chế biến thực phẩm, cửa hàng giới thiệu sản phẩm và cho thuê kho bãi tại Đồng Nai (DOLICO); tiền thân Công ty Chăn nuôi Đồng Nai (1978), cổ phần hóa 2005; 126 lao động
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 2/5 năm:** 24,8% / 11,3% / 5,6% / 0,6% / 0,3% (2021 – 2025) — qua Bước 4 nhờ 2021 – 2022.
+  - **Bảng cân đối sạch:** Không nợ vay; tiền gửi 129,1 tỷ VNĐ cuối 2025 (~72% tổng tài sản, gấp ~3,4 lần vốn hóa theo giá tham chiếu).
+  - **Định giá:** P/B ~0,23x; P/E ~66x do lợi nhuận gần bằng 0.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 312,8 | 24,2% | 60,2 | 225,0 | **24,8%** | 37,8 |
+  | 2022 | 304,9 | 10,5% | 22,6 | 174,7 | **11,3%** | 10,0 |
+  | 2023 | 280,0 | 5,0% | 9,7 | 170,9 | 5,6% | 33,8 |
+  | 2024 | 101,8 | -1,2% | 1,0 | 165,2 | 0,6% | 30,0 |
+  | 2025 | 71,0 | -0,8% | 0,6 | 165,2 | 0,3% | -22,8 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~66x** (EPS 2025 ~56 VNĐ/cp trên 10,26 triệu cp).
+  - **P/B:** **~0,23x** (Giá tham chiếu 3.700 VNĐ/cp ngày 18/12/2026 so với BVPS ~16.100 VNĐ/cp cuối 2025); vốn hóa ~38 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Chăn nuôi, chế biến thực phẩm.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn về hình thức: LNST 2023 – 2025 lần lượt 9,7 / 1,0 / 0,6 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn theo ngoại lệ P/B = 0,23 < 0,5 (chăn nuôi heo thương phẩm quy mô nhỏ).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021, 2022.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Hoạt động cốt lõi thu hẹp, lỗ gộp:** Doanh thu giảm từ 312,8 tỷ VNĐ (2021) xuống 71,0 tỷ VNĐ (2025); lợi nhuận gộp âm năm 2024 – 2025 do dịch bệnh, thiếu con giống và giá heo thịt có lúc chỉ 48.000 VNĐ/kg, thấp hơn giá thành ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-17/000000016156178_NSS__BAO_CAO_THUONG_NIEN_2025_CBTT.pdf)). Lợi nhuận còn lại chỉ đến từ lãi tiền gửi (~5,8 tỷ VNĐ/năm). Cổ phiếu không có giao dịch.
+  - Vốn CSH giảm từ 260,8 tỷ VNĐ (2020) xuống 165,2 tỷ VNĐ do chia cổ tức lớn 2019 – 2022 (tổng ~230 tỷ VNĐ). Ngành nghề đăng ký còn gồm xây dựng địa ốc, kinh doanh cơ sở hạ tầng.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026 — nếu tiếp tục lỗ gộp, xét lại Bước 2 – 4.
+- **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 475. NTT - Công ty Cổ phần Dệt - May Nha Trang
+- **Mã cổ phiếu:** `NTT` (Sàn UPCOM — 82/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Hàng tiêu dùng / Dệt may khép kín sợi – dệt kim – nhuộm – may: 2 nhà máy sợi (trên 12.000 tấn/năm), nhà máy dệt nhuộm (4.025 tấn/năm), 2 nhà máy may (30 chuyền); tiền thân Nhà máy Sợi Nha Trang (1979), cổ phần hóa 2006; 1.217 lao động
+- **Hoạt động kinh doanh chính:** Tổng Công ty CP Phong Phú mua toàn bộ 5 triệu cp chào bán riêng lẻ (07/2026), nâng tổng số cp lên 28,5 triệu, đăng ký giao dịch bổ sung từ 18/09/2026 ([Quyết định HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-09-17/000000016860019_QdNTT_1.pdf)).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 2/5 năm, đang tăng:** 1,7% / 1,0% / -9,9% / 17,1% / 19,0% (2021 – 2025).
+  - **Chuỗi khép kín sợi – dệt – nhuộm – may:** Cùng nhóm tiền lệ đã qua Bước 3 như TCM, DM7, HDM. Doanh thu tăng gần gấp đôi từ 800,9 tỷ VNĐ (2023) lên 1.526,2 tỷ VNĐ (2025).
+  - **Định giá:** P/E ~7,1x (4 quý gần nhất), P/B ~0,91x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 635,9 | 8,0% | 2,1 | 123,8 | 1,7% | 17,4 |
+  | 2022 | 751,3 | 8,3% | 1,5 | 174,7 | 1,0% | 73,0 |
+  | 2023 | 800,9 | 4,4% | -16,5 | 158,2 | -9,9% | 205,3 |
+  | 2024 | 1.232,4 | 7,7% | 29,5 | 187,8 | **17,1%** | -61,1 |
+  | 2025 | 1.526,2 | 8,4% | 39,5 | 227,3 | **19,0%** | -36,9 |
+  | 9T/2026 | 1.162,7 | 9,7% | 34,9 | 312,0 | — | -58,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~7,1x** (LNST 4 quý gần nhất 40,4 tỷ VNĐ trên 28,5 triệu cp).
+  - **P/B:** **~0,91x** (Giá 10.000 VNĐ/cp ngày 18/12/2026 so với BVPS ~10.950 VNĐ/cp tại 30/09/2026); vốn hóa ~285 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dệt may.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: 2023 lỗ -16,5 tỷ VNĐ nhưng 2024 – 2025 lãi 29,5 / 39,5 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Chuỗi khép kín từ sợi đến may.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2024, 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Biên mỏng, dòng tiền âm, đòn bẩy cao:** Biên gộp chỉ ~4 – 10%; lỗ 2019, 2020, 2023. CFO âm 2024, 2025 và 9T/2026 (tổng ~-157 tỷ VNĐ) do phải thu tăng; nợ vay 623,9 tỷ VNĐ tại 30/09/2026 (~2,0 lần vốn CSH). Chưa từng chia cổ tức tiền mặt trong giai đoạn 2019 – 2025.
+  - CTCP Sinnika Việt Nam (người có liên quan Chủ tịch HĐQT) bán 200.000 cp (12/2026).
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026, dòng tiền kinh doanh và vai trò cổ đông chiến lược Phong Phú.
+- **Ngày tốt nghiệp phễu:** 2026-12-18
