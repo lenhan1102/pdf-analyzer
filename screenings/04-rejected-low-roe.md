@@ -5579,38 +5579,103 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 283. NQB - Công ty cổ phần Cấp nước Quảng Bình
-- **Mã cổ phiếu:** `NQB` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `NQB` (Sàn UPCOM — 37/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Khai thác, sản xuất và kinh doanh nước sạch tỉnh Quảng Bình cũ (thị phần lớn nhất tỉnh); tổng công suất 37.700 m³/ngày đêm; tiền thân Công ty Cấp thoát nước Quảng Bình (1992); 225 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 13,3 / 14,7 / 12,9 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Sở hữu, vận hành nhà máy nước.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 106,9 | 20,6% | 7,3 | 182,2 | 4,0% | 31,6 |
+  | 2022 | 117,8 | 24,6% | 11,3 | 186,9 | 6,1% | 24,0 |
+  | 2023 | 129,1 | 24,0% | 13,3 | 190,7 | 7,0% | 31,6 |
+  | 2024 | 133,6 | 24,5% | 14,7 | 194,2 | 7,6% | 31,6 |
+  | 2025 | 141,3 | 20,2% | 12,9 | 194,9 | 6,7% | 29,1 |
+  | 9T/2026 | 134,6 | — | 17,6 | 201,5 | — | — |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (4.0%, 4.0%, 7.0%, 7.6%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 7,6%: vốn điều lệ 172,3 tỷ VNĐ lớn so với lợi nhuận ~7 – 15 tỷ VNĐ/năm; biên gộp chỉ ~20 – 25%.
+  - **Cần xét lại sau BCTC 2026:** 9T/2026 LNST 17,6 tỷ VNĐ (+78% so với 9,9 tỷ cùng kỳ), ROE 4 quý gần nhất ~10,5%. Nếu ROE cả năm 2026 ≥ 10%, mã sẽ qua Bước 4 theo khung 2022 – 2026.
+  - Định giá: Giá 8.200 VNĐ/cp, vốn hóa ~141 tỷ VNĐ, P/B ~0,70x (vốn CSH 30/09/2026), P/E 4 quý gần nhất ~6,8x.
+- **Ngày Phân Tích:** 18/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 284. NQN - Công ty Cổ phần Nước sạch Quảng Ninh
-- **Mã cổ phiếu:** `NQN` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `NQN` (Sàn UPCOM — 141/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Đơn vị duy nhất được UBND tỉnh Quảng Ninh giao sản xuất, kinh doanh nước sạch trên địa bàn tỉnh; ngoài ra có nước uống đóng chai và thi công công trình cấp thoát nước; tiền thân thành lập 1976, cổ phần hóa 2013; 1.372 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass (cấp nước là mảng chính).
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 52,8 / 56,8 / 65,0 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Độc quyền cấp nước cấp tỉnh.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 612,3 | 20,9% | 42,0 | 603,8 | 7,0% | 203,2 |
+  | 2022 | 654,0 | 21,5% | 44,5 | 618,7 | 7,3% | 249,2 |
+  | 2023 | 780,7 | 20,3% | 52,8 | 640,3 | 8,4% | 264,5 |
+  | 2024 | 810,8 | 20,1% | 56,8 | 657,5 | 8,8% | 268,3 |
+  | 2025 | 868,6 | 19,8% | 65,0* | 674,2 | 9,8% | 258,7 |
+  | 9T/2026 | 798,1 | — | 65,2 | 684,2 | — | — |
+
+  *\*LNST 2025 gồm 8,1 tỷ VNĐ lợi nhuận khác; loại khoản này ROE 2025 chỉ ~8,6%.*
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (6.9%, 7.0%, 8.2%, 8.6%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE tăng đều nhưng 2021 – 2025 chưa năm nào đạt 10% (cao nhất 9,8% năm 2025, có lợi nhuận khác hỗ trợ). CFO lớn (~200 – 270 tỷ VNĐ/năm) nhưng gần như tái đầu tư hết vào mạng lưới (capex 2025: 349,5 tỷ VNĐ); nợ vay 344,5 tỷ VNĐ cuối 2025.
+  - **Cần xét lại sau BCTC 2026:** 9T/2026 LNST 65,2 tỷ VNĐ (+39,6% so với 46,7 tỷ cùng kỳ), ROE 4 quý gần nhất ~12,4%. Nếu ROE cả năm 2026 ≥ 10%, mã sẽ qua Bước 4 theo khung 2022 – 2026.
+  - Định giá: Giá 10.800 VNĐ/cp, vốn hóa ~549 tỷ VNĐ, P/B ~0,80x (vốn CSH 30/09/2026), P/E 4 quý gần nhất ~6,5x.
+- **Ngày Phân Tích:** 18/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 285. NQT - Công ty Cổ phần Nước sạch Quảng Trị
-- **Mã cổ phiếu:** `NQT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `NQT` (**Đã hủy đăng ký giao dịch trên UPCOM từ 02/07/2025** do hủy tư cách công ty đại chúng theo công văn 2090/UBCK-GSĐC ngày 02/06/2025; phiên cuối 01/07/2025 — [Quyết định HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2025-06-09/000000015041998_NQT.pdf))
+- **Ngành nghề niêm yết:** Tiện ích / Đơn vị duy nhất được UBND tỉnh Quảng Trị giao sản xuất, kinh doanh nước sạch; tiền thân Xí nghiệp nước Đông Hà (1977), cổ phần hóa 04/2016; vốn điều lệ 182,3 tỷ VNĐ; 254 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2022 – 2024 đều dương (không có BCTC 2025).
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Độc quyền cấp nước cấp tỉnh.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 123,2 | 35,2% | 14,1 | 203,0 | 7,0% | 32,2 |
+  | 2022 | 124,4 | 37,4% | 14,9 | 208,0 | 7,3% | 31,4 |
+  | 2023 | 138,8 | 34,8% | 16,7 | 214,3 | 7,9% | 21,8 |
+  | 2024 | 186,4 | 35,0% | 19,8 | 222,4 | 9,1% | 60,0 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (6.2%, 6.9%, 7.8%, 8.9%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2024 cao nhất 9,1%; Q1/2025 LNST 4,3 tỷ VNĐ. Không có BCTC 2025 sau khi rời sàn nên không kiểm chứng được năm 2025.
+  - Đã hủy tư cách công ty đại chúng, không còn giao dịch.
+- **Ngày Phân Tích:** 18/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 286. NS2 - Công ty Cổ phần Nước sạch số 2 Hà Nội
-- **Mã cổ phiếu:** `NS2` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `NS2` (**Đã hủy đăng ký giao dịch trên UPCOM từ 13/02/2026** do hủy tư cách công ty đại chúng theo công văn 357/UBCK-GSĐC ngày 14/01/2026; phiên cuối 12/02/2026 — [Quyết định HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-01-21/000000015760343_Ns2.pdf))
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất, cung cấp nước sạch khu vực Long Biên, Gia Lâm và phụ cận (Hà Nội); tiền thân tách từ Công ty kinh doanh nước sạch Hà Nội (1996), dự án cấp nước Gia Lâm vốn ODA Nhật Bản; vốn điều lệ 568 tỷ VNĐ; 531 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 15,0 / 19,4 / 20,3 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Sở hữu, vận hành nhà máy và mạng lưới nước.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 464,1 | 47,8% | 16,6 | 584,9 | 2,8% | 72,3 |
+  | 2022 | 473,8 | 46,1% | 14,2 | 582,4 | 2,4% | 0,2 |
+  | 2023 | 552,3 | 43,5% | 15,0 | 583,3 | 2,6% | 75,6 |
+  | 2024 | 739,8 | 48,3% | 19,4 | 587,6 | 3,3% | 165,4 |
+  | 2025 | 773,7 | 49,1% | 20,3 | 588,6 | 3,5% | 84,8 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (2.3%, 2.8%, 2.6%, 3.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 chỉ 2,4 – 3,5%. Năm 2021 – 2024 lợi nhuận khác ~22 – 24 tỷ VNĐ/năm còn lớn hơn cả LNST — hoạt động cốt lõi gần như hòa vốn dù biên gộp ~45 – 49%; riêng năm 2025 không còn lợi nhuận khác, LNST 20,3 tỷ VNĐ đến từ hoạt động chính. Vay dài hạn tăng từ 199,8 lên 566,5 tỷ VNĐ (2021 – 2025) để đầu tư mạng lưới; Q4/2025 lỗ 5,9 tỷ VNĐ.
+  - Đã hủy tư cách công ty đại chúng, không còn giao dịch (giá cuối 15.500 VNĐ/cp, P/B ~1,5x).
+- **Ngày Phân Tích:** 18/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

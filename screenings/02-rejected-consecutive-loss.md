@@ -51,6 +51,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 39 | **MPT** | Công ty cổ phần Tập đoàn Trường Tiền | Dệt may (ngừng hoạt động) | Lỗ 4 năm liên tiếp 2022-2025 (2023-2025: -2,5 / -17,5 / -0,7 tỷ), doanh thu bằng 0 từ 2022, kiểm toán nghi ngờ khả năng hoạt động liên tục | 2026-12-08 |
 | 40 | **NDT** | Tổng Công ty cổ phần Dệt may Nam Định | Dệt may (sợi – dệt – nhuộm – may) | Lỗ 3 năm liên tiếp 2023-2025 (-133,4 / -96,5 / -4,8 tỷ), vốn CSH mẹ còn 47,3 tỷ trên vốn điều lệ 156,4 tỷ; 9T/2026 lãi 33,7 tỷ | 2026-12-17 |
 | 41 | **NOS** | Công ty Cổ phần Vận tải biển và Thương mại Phương Đông | Vận tải biển | Lỗ liên tục từ 2011 (2023-2025: -299,2 / -289,2 / -204,9 tỷ), vốn CSH âm -5.304,5 tỷ, kiểm toán từ chối ý kiến BCTC 2025 | 2026-12-18 |
+| 42 | **NSG** | Công ty Cổ phần Nhựa Sài Gòn | Sản phẩm nhựa kỹ thuật | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -3,7 / -9,8 / -10,1 tỷ), vốn CSH âm -32,3 tỷ, kiểm toán ngoại trừ BCTC 2025 | 2026-12-18 |
 
 ---
 
@@ -862,3 +863,26 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). *(Hiệu đính chuyển từ Bước 4 sang Bước 2 — hồ sơ cũ tính "ROE dương" trên vốn CSH âm.)*
   - Định giá: Giá 1.000 VNĐ/cp, vốn hóa ~20 tỷ VNĐ; P/B không có ý nghĩa (vốn CSH âm).
 - **Ngày Phân Tích:** 18/12/2026 (Hiệu đính phân loại lại từ Bước 4)
+
+---
+
+### 43. NSG - Công ty Cổ phần Nhựa Sài Gòn
+- **Mã cổ phiếu:** `NSG` (Sàn UPCOM — **diện hạn chế giao dịch**, duy trì theo quyết định HNX 04/2026; chỉ 1/281 phiên có khớp lệnh, phiên gần nhất 07/11/2025)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Sản xuất sản phẩm nhựa ứng dụng trong y tế, giao thông, môi trường, logistics; tiền thân Xí nghiệp Quốc doanh Nhựa số 7 (1989), cổ phần hóa 2004; chỉ còn 36 lao động
+- **Lý do loại trừ tại Bước 2 (Lỗ 3 năm liên tiếp 2023 – 2025):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 19,2 | -2,2 | **-14,8** | 4,3 | **Lỗ** |
+    | 2022 | 15,0 | -3,7 | **-14,2** | -9,9 | **Lỗ** |
+    | 2023 | 16,3 | 3,3 | **-3,7** | -12,4 | **Lỗ** |
+    | 2024 | 10,9 | -1,1 | **-9,8** | -22,2 | **Lỗ** |
+    | 2025 | 12,2 | 1,1 | **-10,1** | -32,3 | **Lỗ** |
+
+  - **Lỗ 7 năm liên tiếp 2019 – 2025, vốn CSH âm:** Doanh thu giảm từ 58,0 tỷ VNĐ (2019) xuống ~11 – 12 tỷ VNĐ; lợi nhuận gộp quanh 0; vốn CSH âm -32,3 tỷ VNĐ trên vốn điều lệ 86,4 tỷ VNĐ; vay ngắn hạn 21,9 tỷ VNĐ trong khi tiền mặt chỉ 0,1 tỷ VNĐ.
+  - > [!CAUTION]
+    > **Kiểm toán có ý kiến ngoại trừ với BCTC 2025:** Nhiều khoản phải thu, phải trả và vay chưa được đối tác xác nhận số dư; một số công nợ phát sinh từ nhiều năm trước không được theo dõi liên tục ([Công văn giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-09/000000016106992_NSG__CV_giai_trinh_y_kien_ngoai_tru_cua_BCTC_2025.pdf)).
+  - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). *(Hiệu đính chuyển từ File 5 sang Bước 2 — hồ sơ cũ tính "ROE dương" trên vốn CSH âm.)*
+  - Định giá: Giá tham chiếu 13.000 VNĐ/cp nhưng gần như không có giao dịch; P/B không có ý nghĩa (vốn CSH âm).
+- **Ngày Phân Tích:** 18/12/2026 (Hiệu đính phân loại lại từ File 5)

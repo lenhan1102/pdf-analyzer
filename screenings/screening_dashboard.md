@@ -9,19 +9,19 @@ Tài liệu này theo dõi toàn bộ trạng thái của các mã cổ phiếu 
 ```mermaid
 pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị Trường)
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 427
-    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 42
+    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 43
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 33
     "Rớt Bước 4 (ROE 5 năm < 10%)" : 440
-    "🏆 Đạt Chuẩn File 5" : 699
+    "🏆 Đạt Chuẩn File 5" : 698
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,187 / 1,641** mã (**72.33%** — Đã rà soát chi tiết đến mã `NOS`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,192 / 1,641** mã (**72.64%** — Đã rà soát chi tiết đến mã `NSG`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
-- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **42** mã (2.56%)
+- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **43** mã (2.62%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **33** mã (2.01%)
 - **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **440** mã (26.81%)
-- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **699** mã (42.60%)
+- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **698** mã (42.54%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
 ---
@@ -34,10 +34,10 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | :---: | :--- | :--- | :--- | :--- |
 | ⚡ | [00-quick-summary-all.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/00-quick-summary-all.md) | **Bảng Tổng Hợp Siêu Tốc Toàn Bộ Cổ Phiếu** (Cheat-sheet tra cứu) | **1,641** mã | Xem chi tiết từng mã |
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **427** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
-| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **42** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **43** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **33** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
 | 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **440** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
-| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **699** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **698** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
 
@@ -1234,6 +1234,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1185 | **NNG** | Công ty Cổ phần Công nghiệp - Dịch vụ - Thương Mại Ngọc Nghĩa | Bao bì PET | ✅ Pass | — (Không có BCTC từ 2023) | — | ❌ Loại (ROE 2020-2022 tối đa 7.0%, đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1186 | **NNT** | Công ty cổ phần Cấp nước Ninh Thuận | Cấp nước | ✅ Pass | ✅ Pass (LNST 72.0 / 78.4 / 65.3 tỷ) | ✅ Pass (Độc quyền cấp nước địa bàn) | ✅ Pass (ROE >= 10% 5/5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1187 | **NOS** | Công ty Cổ phần Vận tải biển và Thương mại Phương Đông | Vận tải biển | ✅ Pass | ❌ Loại (LNST -299.2 / -289.2 / -204.9 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 1188 | **NQB** | Công ty cổ phần Cấp nước Quảng Bình | Cấp nước | ✅ Pass | ✅ Pass (LNST 13.3 / 14.7 / 12.9 tỷ) | ✅ Pass (Sở hữu nhà máy nước) | ❌ Loại (ROE 2021-2025 tối đa 7.6%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1189 | **NQN** | Công ty Cổ phần Nước sạch Quảng Ninh | Cấp nước | ✅ Pass | ✅ Pass (LNST 52.8 / 56.8 / 65.0 tỷ) | ✅ Pass (Độc quyền cấp nước tỉnh) | ❌ Loại (ROE 2021-2025 tối đa 9.8%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1190 | **NQT** | Công ty Cổ phần Nước sạch Quảng Trị | Cấp nước | ✅ Pass | ✅ Pass (LNST 2022-2024 dương) | ✅ Pass (Độc quyền cấp nước tỉnh) | ❌ Loại (ROE 2021-2024 tối đa 9.1%, đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1191 | **NS2** | Công ty Cổ phần Nước sạch số 2 Hà Nội | Cấp nước | ✅ Pass | ✅ Pass (LNST 15.0 / 19.4 / 20.3 tỷ) | ✅ Pass (Sở hữu mạng lưới nước) | ❌ Loại (ROE 2021-2025 tối đa 3.5%, đã hủy ĐKGD) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1192 | **NSG** | Công ty Cổ phần Nhựa Sài Gòn | Sản phẩm nhựa | ✅ Pass | ❌ Loại (LNST -3.7 / -9.8 / -10.1 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 
 ---
 

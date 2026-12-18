@@ -1,9 +1,9 @@
 {
   "project": "Vietnamese Stock Market Multi-Stage Screening Funnel",
   "total_universe": 1641,
-  "screened_count": 1187,
-  "remaining_count": 454,
-  "progress_percentage": 72.33,
+  "screened_count": 1192,
+  "remaining_count": 449,
+  "progress_percentage": 72.64,
   "current_batch": {
     "batch_number": 31,
     "range": "1551-1642",
@@ -208,10 +208,10 @@
   },
   "summary_metrics": {
     "step_1_rejected_circle_of_competence": 427,
-    "step_2_rejected_consecutive_loss": 42,
+    "step_2_rejected_consecutive_loss": 43,
     "step_3_rejected_low_value_chain": 33,
     "step_4_rejected_low_roe": 440,
-    "step_5_passed_champions": 699
+    "step_5_passed_champions": 698
   },
   "batches_history": [
     {
@@ -2198,6 +2198,6 @@
       "passed": 75
     }
   ],
-  "last_updated": "2026-12-18T14:30:00+07:00",
-  "current_index": 1187
+  "last_updated": "2026-12-18T15:30:00+07:00",
+  "current_index": 1192
 }
