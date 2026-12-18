@@ -5732,21 +5732,30 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 289. NUE - Công ty Cổ phần Môi trường Đô thị Nha Trang
-- **Mã cổ phiếu:** `NUE` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Doanh nghiệp Upcom
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (8.6%, 8.6%, 8.9%, 8.9%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+### 290. NWT - Công ty cổ phần Vận tải Newway
+- **Mã cổ phiếu:** `NWT` (Sàn UPCOM — **chỉ 1/281 phiên có khớp lệnh**, phiên gần nhất 12/08/2026)
+- **Ngành nghề niêm yết:** Công nghiệp / Vận tải hành khách công cộng bằng xe buýt có trợ giá tại Hà Nội (tuyến 47A, 47B, 48, 94) và xe hợp đồng, du lịch; công ty con của Tổng Công ty Vận tải Hà Nội (Transerco, sở hữu 94,3%); cổ phần hóa 2015; 358 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 5,3 / 11,3 / 8,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ P/B = 0,27 < 0,5.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4 (sau khi loại lãi thanh lý tài sản năm 2024).**
 
----
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 87,9 | 4,5% | 0,0 | 87,3 | 0,0% | 31,7 |
+  | 2022 | 123,7 | 2,4% | 3,3 | 90,6 | 3,7% | 7,7 |
+  | 2023 | 151,5 | 6,1% | 5,3 | 90,4 | 5,9% | 45,9 |
+  | 2024 | 157,3 | 6,4% | 11,3* | 97,0 | 12,1%* | 22,1 |
+  | 2025 | 165,7 | 7,7% | 8,5 | 98,3 | 8,7% | 34,8 |
 
-### 290. NVP - Công ty Cổ phần Nước sạch Vĩnh Phúc
-- **Mã cổ phiếu:** `NVP` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+  *\*Thu nhập khác 2024 là 6,56 tỷ VNĐ, trong đó 6,54 tỷ VNĐ là thu thanh lý tài sản cố định ([BCTC kiểm toán 2024](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2025-03-26/000000014667819_BCTC_nam_2024da_ky.pdf), thuyết minh 6.6). Loại khoản này, LNST 2024 còn ~6,1 tỷ VNĐ, ROE ~6,6%.*
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (1.6%, 2.1%, 3.9%, 6.7%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE cốt lõi 2021 – 2025 chưa năm nào đạt 10%: biên gộp chỉ 2 – 8% do doanh thu buýt phụ thuộc định mức trợ giá của Hà Nội (cùng nhóm BLN, BSG tại Bước 4). Năm 2024 đạt 12,1% chỉ nhờ lãi thanh lý xe.
+  - Năm 2025 đầu tư 82,2 tỷ VNĐ đổi xe, vay dài hạn tăng lên 52,6 tỷ VNĐ.
+  - Định giá: Giá tham chiếu 3.100 VNĐ/cp, vốn hóa ~26 tỷ VNĐ, P/B ~0,27x — gần như không có giao dịch.
+- **Ngày Phân Tích:** 18/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 4: hồ sơ cũ ghi nhầm "Doanh nghiệp đầu ngành… Vượt B4")
 
 ---
 

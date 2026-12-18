@@ -15470,3 +15470,106 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - CTCP Sinnika Việt Nam (người có liên quan Chủ tịch HĐQT) bán 200.000 cp (12/2026).
 - **Hành động tiếp theo:** Theo dõi BCTC năm 2026, dòng tiền kinh doanh và vai trò cổ đông chiến lược Phong Phú.
 - **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 476. NUE - Công ty Cổ phần Môi trường Đô thị Nha Trang
+- **Mã cổ phiếu:** `NUE` (Sàn UPCOM — 106/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Dịch vụ công ích đô thị Nha Trang và phụ cận: thu gom, xử lý rác, quản lý 22 công viên, 2 nghĩa trang, bãi rác và bãi chôn lấp; hợp nhất năm 2001 từ Công ty Công viên Cây xanh Khánh Hòa và Công ty Dịch vụ Công cộng Nha Trang, cổ phần hóa 2014; 980 lao động
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% năm 2025 (10,3%)**, các năm trước ổn định 8,6 – 9,0% (2021 – 2024); lợi nhuận đều đặn 6 – 7 tỷ VNĐ/năm.
+  - **Không nợ vay, tiền mặt 56,4 tỷ VNĐ** (~78% vốn CSH); trả cổ tức tiền mặt đều (~4,7 tỷ VNĐ/năm). Cùng nhóm tiền lệ môi trường đô thị đã vào File 5 như DNE, EGL, HEP, MLC.
+  - **Định giá:** P/E ~7,5x, P/B ~0,78x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 183,8 | 8,2% | 6,1 | 70,4 | 8,6% | -11,3 |
+  | 2022 | 223,9 | 7,9% | 6,1 | 71,1 | 8,6% | 5,3 |
+  | 2023 | 233,9 | 7,8% | 6,4 | 71,7 | 9,0% | 38,0 |
+  | 2024 | 227,0 | 8,3% | 6,4 | 72,0 | 9,0% | -6,9 |
+  | 2025 | 262,5 | 8,0% | 7,4 | 71,9 | **10,3%** | 10,3 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~7,5x** (EPS 2025 ~1.232 VNĐ/cp trên 6,0 triệu cp).
+  - **P/B:** **~0,78x** (Giá 9.300 VNĐ/cp ngày 18/12/2026 so với BVPS ~11.980 VNĐ/cp cuối 2025); vốn hóa ~56 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ môi trường đô thị.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 6,4 / 6,4 / 7,4 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Đơn vị cung cấp dịch vụ công ích chính trên địa bàn, sở hữu bãi chôn lấp, nghĩa trang (tiền lệ DNE, EGL, HEP).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2025 đạt 10,3%, không có lợi nhuận khác hỗ trợ (lợi nhuận khác 2025 âm 0,6 tỷ VNĐ).
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Qua phễu ở mức tối thiểu:** Chỉ 1/5 năm đạt 10% và chỉ vượt ngưỡng 0,3 điểm %; biên gộp ~8% do đơn giá dịch vụ công ích do Nhà nước đặt hàng. CFO biến động mạnh (âm năm 2021, 2024) theo tiến độ thanh toán ngân sách; phải thu 53,9 tỷ VNĐ cuối 2025. Chưa có BCTC quý 2026 trên hệ thống.
+  - Hiệu đính chuyển từ Bước 4 sang File 5: hồ sơ cũ chỉ xét ROE đến năm 2024.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026 — nếu ROE 2026 dưới 10%, khung 2022 – 2026 vẫn còn năm 2025.
+- **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 477. NVP - Công ty Cổ phần Nước sạch Vĩnh Phúc
+- **Mã cổ phiếu:** `NVP` (Sàn UPCOM — 79/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất, cung cấp nước sạch khu vực Phúc Yên và lân cận (nay thuộc tỉnh Phú Thọ), công suất 27.000 m³/ngày đêm; tiền thân Xí nghiệp cấp nước Mê Linh, cổ phần hóa 2011; 127 lao động
+- **Luận điểm cốt lõi:**
+  - **ROE tăng liên tục, đạt 10,7% năm 2025:** 2,1% / 3,3% / 3,9% / 6,8% / 10,7% (2021 – 2025). LNST tăng từ 2,7 lên 15,2 tỷ VNĐ; biên gộp cải thiện lên 36,7%.
+  - **Dòng tiền tốt, nợ thấp:** CFO ~29 – 40 tỷ VNĐ/năm; nợ vay giảm còn 21,1 tỷ VNĐ, tiền gửi 42,0 tỷ VNĐ cuối 2025.
+  - **Định giá:** P/E ~7,8x, P/B ~0,81x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 87,7 | 28,2% | 2,7 | 129,2 | 2,1% | 40,4 |
+  | 2022 | 95,4 | 32,3% | 4,2 | 130,9 | 3,3% | 30,3 |
+  | 2023 | 101,6 | 31,3% | 5,2 | 132,7 | 3,9% | 28,9 |
+  | 2024 | 104,7 | 30,8% | 9,2 | 137,8 | 6,8% | 33,1 |
+  | 2025 | 120,0 | 36,7% | 15,2 | 146,5 | **10,7%** | 34,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~7,8x** (EPS 2025 ~1.386 VNĐ/cp trên 10,96 triệu cp).
+  - **P/B:** **~0,81x** (Giá 10.800 VNĐ/cp ngày 18/12/2026 so với BVPS ~13.370 VNĐ/cp cuối 2025); vốn hóa ~118 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Cấp nước sạch.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 5,2 / 9,2 / 15,2 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu, vận hành hệ thống cấp nước, độc quyền địa bàn.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2025 đạt 10,7%, không có lợi nhuận khác hỗ trợ (lợi nhuận khác âm 1,3 tỷ VNĐ).
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Qua phễu ở mức tối thiểu, kiểm toán ngoại trừ:** Chỉ năm 2025 đạt ngưỡng. Kiểm toán VACO ngoại trừ BCTC 2025 vì doanh thu nước vài ngày cuối tháng 12 được ghi nhận sang năm sau (cả 2024 và 2025) — lệch kỳ nhỏ, hai đầu năm bù trừ một phần ([Giải trình ý kiến ngoại trừ](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-03/000000016066540_Giai_trinh_y_kien_kiem_toan_ngoai_tru_BCTC_kiem_toan_2025KS.pdf)). Chưa có BCTC quý 2026 trên hệ thống.
+  - Hiệu đính chuyển từ Bước 4 sang File 5: hồ sơ cũ chỉ xét ROE đến năm 2024.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026 và lộ trình giá nước.
+- **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 478. ODE - Công ty cổ phần Tập đoàn Truyền thông và Giải trí ODE
+- **Mã cổ phiếu:** `ODE` (Sàn UPCOM — 281/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Dịch vụ / Truyền thông, sản xuất nội dung truyền hình, tổ chức sự kiện; tiền thân CTCP Dịch vụ và Truyền thông S-Media (2016); đối tác truyền thông – marketing độc quyền của Sunshine Group, KSFinance, Unicloud, Ngân hàng Kiên Long…; 84 lao động
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% năm 2021 (20,0%)** — qua Bước 4 nhờ duy nhất năm 2021; 2022 – 2025 chỉ 0,6 – 6,4%.
+  - **Biên gộp ~19 – 22%**, không nợ vay.
+  - **Định giá rất cao:** P/E ~110x, P/B ~3,36x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 125,1 | 21,4% | 12,8 | 118,0 | **20,0%*** | 3,5 |
+  | 2022 | 133,5 | 22,4% | 7,7 | 125,7 | 6,4% | -31,4 |
+  | 2023 | 86,8 | 20,2% | 3,4 | 129,1 | 2,6% | 57,1 |
+  | 2024 | 54,3 | 20,0% | 0,7 | 129,8 | 0,6% | 11,6 |
+  | 2025 | 86,9 | 19,0% | 4,1 | 133,9 | 3,1% | -22,9 |
+
+  *\*Năm 2021 vốn điều lệ tăng từ 5 lên 100 tỷ VNĐ nên vốn CSH bình quân thấp (64,1 tỷ VNĐ); tính trên vốn CSH cuối năm, ROE 2021 vẫn ~10,8%.*
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~110x** (EPS 2025 ~408 VNĐ/cp trên 10,0 triệu cp).
+  - **P/B:** **~3,36x** (Giá 45.000 VNĐ/cp ngày 18/12/2026 so với BVPS ~13.390 VNĐ/cp cuối 2025); vốn hóa ~450 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Truyền thông, sự kiện.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 3,4 / 0,7 / 4,1 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn (chưa có tiền lệ loại ngành truyền thông tại Bước 3) — xem cảnh báo.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2021 ≥ 10%.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Phụ thuộc bên liên quan, chất lượng lợi nhuận yếu:** Khách hàng chính là các doanh nghiệp hệ sinh thái Sunshine; năm 2026 HĐQT liên tục thông qua giao dịch với Sunshine Homes (SSH), Sunshine Group (SSG), Unicloud, Kita Invest, Kim Thanh NobleX… Phải thu 123,5 tỷ VNĐ (~92% vốn CSH, ~76% tổng tài sản); CFO âm 2022 và 2025. Doanh thu tài chính 7,9 tỷ VNĐ năm 2025 lớn hơn cả LNST. Chưa từng trả cổ tức. Giá cổ phiếu cao bất thường so với lợi nhuận.
+- **Hành động tiếp theo:** Đề xuất xem xét chuyển Bước 3 (dịch vụ theo đơn đặt hàng của bên liên quan, P/B ≥ 0,5) — chờ quyết định.
+- **Ngày tốt nghiệp phễu:** 2026-12-18

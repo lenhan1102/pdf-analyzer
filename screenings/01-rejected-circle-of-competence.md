@@ -3562,11 +3562,13 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 318. NXT - CTCP Sản xuất và Cung ứng vật liệu xây dựng Kon Tum
-- **Mã cổ phiếu:** `NXT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `NXT` (Sàn UPCOM — 234/281 phiên có khớp lệnh; bị đưa vào diện cảnh báo 07/2026, ra khỏi diện cảnh báo 08/2026)
+- **Ngành nghề niêm yết:** Vật liệu xây dựng / Sản xuất gạch xây dựng từ đất sét nung (1 nhà máy gạch Tuynel) và kinh doanh vật liệu, thiết bị lắp đặt xây dựng tại Kon Tum; tiền thân doanh nghiệp nhà nước (2005); chỉ 20 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Gạch Tuynel đất sét nung — VLXD đại trà**, cùng tiền lệ GMX, MCC, NHC, BTN, CDG, GND tại Bước 1. *(Hiệu đính lý do: hồ sơ cũ ghi nhầm "Bất động sản dân dụng".)*
+  - Kết quả kinh doanh yếu (Tỷ VNĐ): doanh thu 2021 – 2024 lần lượt 70,7 / 108,1 / 116,8 / 116,6; biên gộp giảm từ 17,0% xuống 2,8%; LNST 6,8 / 2,1 / 4,1 / 2,5; ROE 15,3% / 3,3% / 4,6% / 2,8%. BCTC 2025 chưa có trên VNDirect Finfo. Nếu không loại ở Bước 1, mã cũng sẽ rớt Bước 4.
+  - Định giá: Giá 2.700 VNĐ/cp, vốn hóa ~18 tỷ VNĐ, P/B ~0,20x (vốn CSH cuối 2024).
+- **Ngày Phân Tích:** 18/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
