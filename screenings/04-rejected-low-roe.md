@@ -5556,20 +5556,25 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 281. NNG - Công ty Cổ phần Công nghiệp - Dịch vụ - Thương Mại Ngọc Nghĩa
-- **Mã cổ phiếu:** `NNG` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (6.7%, -4.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `NNG` (**Đã hủy đăng ký giao dịch trên UPCOM từ 25/07/2023** do hủy tư cách công ty đại chúng — [VSD](https://www.vsd.vn/en/ad/160189), [Vietstock](https://en.vietstock.vn/2023/07/ngoc-nghia-plastic-nng-to-leave-stock-market-later-this-month-113-514203.htm); phiên cuối 24/07/2023)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Sản xuất bao bì PET (phôi, chai, nắp) cho các hãng đồ uống, thực phẩm và nước chấm; tiền thân Nhựa Ngọc Nghĩa (1993); 863 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* Không đủ dữ liệu (không có BCTC từ 2023 sau khi rời sàn).
+  - *Bước 3 (Chuỗi giá trị & P/B):* Không xét (rớt Bước 4).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
 
----
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2019 | 1.801,1 | 21,5% | -357,2 | 1.162,3 | Âm | 118,9 |
+  | 2020 | 1.662,8 | 19,8% | 83,8 | 1.246,1 | 7,0% | -15,3 |
+  | 2021 | 1.854,7 | 19,3% | -53,4 | 1.195,6 | -4,4% | 332,1 |
+  | 2022 | 2.297,8 | 19,2% | 16,6 | 1.212,2 | 1,4% | 178,7 |
 
-### 282. NOS - Công ty Cổ phần Vận tải biển và Thương mại Phương Đông
-- **Mã cổ phiếu:** `NOS` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (5.7%, 2.6%, 6.2%, 5.7%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE các năm có dữ liệu đều dưới 7%: chi phí quản lý biến động mạnh (99,7 – 564,3 tỷ VNĐ/năm) ăn gần hết lợi nhuận gộp ~330 – 440 tỷ VNĐ.
+  - Đã rời sàn từ 07/2023, không còn công bố BCTC; không thể kiểm chứng ROE 2023 – 2025.
+- **Ngày Phân Tích:** 18/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

@@ -50,6 +50,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 38 | **LMH** | Công ty Cổ phần Quốc tế Holding | Thương mại dung môi, hóa chất, xăng dầu | Lỗ liên tục từ 2019 (2022-2024: -22,2 / -70,8 / -5,9 tỷ; 9T/2025 -4,2 tỷ), doanh thu bằng 0 từ 2024, vốn CSH âm -54,2 tỷ | 2026-12-07 |
 | 39 | **MPT** | Công ty cổ phần Tập đoàn Trường Tiền | Dệt may (ngừng hoạt động) | Lỗ 4 năm liên tiếp 2022-2025 (2023-2025: -2,5 / -17,5 / -0,7 tỷ), doanh thu bằng 0 từ 2022, kiểm toán nghi ngờ khả năng hoạt động liên tục | 2026-12-08 |
 | 40 | **NDT** | Tổng Công ty cổ phần Dệt may Nam Định | Dệt may (sợi – dệt – nhuộm – may) | Lỗ 3 năm liên tiếp 2023-2025 (-133,4 / -96,5 / -4,8 tỷ), vốn CSH mẹ còn 47,3 tỷ trên vốn điều lệ 156,4 tỷ; 9T/2026 lãi 33,7 tỷ | 2026-12-17 |
+| 41 | **NOS** | Công ty Cổ phần Vận tải biển và Thương mại Phương Đông | Vận tải biển | Lỗ liên tục từ 2011 (2023-2025: -299,2 / -289,2 / -204,9 tỷ), vốn CSH âm -5.304,5 tỷ, kiểm toán từ chối ý kiến BCTC 2025 | 2026-12-18 |
 
 ---
 
@@ -837,3 +838,27 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Đang phục hồi:** 9T/2026 lãi 33,7 tỷ VNĐ, doanh thu +14,2%; nợ vay giảm còn 506,9 tỷ VNĐ tại 30/09/2026. Nếu cả năm 2026 có lãi, mã sẽ qua Bước 2 ở lần xét sau và được xét tiếp Bước 3 – 4 (khung ROE 2022 – 2026; ROE cao một phần do vốn CSH mỏng).
   - Định giá: Giá 4.900 VNĐ/cp, vốn hóa ~77 tỷ VNĐ, P/B ~0,94x (vốn CSH mẹ 30/09/2026).
 - **Ngày Phân Tích:** 17/12/2026 (Hiệu đính phân loại lại từ File 5)
+
+---
+
+### 42. NOS - Công ty Cổ phần Vận tải biển và Thương mại Phương Đông
+- **Mã cổ phiếu:** `NOS` (Sàn UPCOM — **diện hạn chế giao dịch**, duy trì theo quyết định HNX 03/2026; 48/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Vận tải biển hàng hóa, xăng dầu, container (đội tàu ~202.852 DWT, chủ yếu tuyến quốc tế), đại lý hàng hải; tiền thân doanh nghiệp nhà nước (1993), cổ phần hóa 2007; 150 lao động
+- **Lý do loại trừ tại Bước 2 (Lỗ 3 năm liên tiếp 2023 – 2025):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 246,2 | -64,4 | **-113,1** | -4.264,0 | **Lỗ** |
+    | 2022 | 371,3 | -66,1 | **-247,2** | -4.511,2 | **Lỗ** |
+    | 2023 | 168,2 | -133,0 | **-299,2** | -4.810,4 | **Lỗ** |
+    | 2024 | 166,3 | -108,7 | **-289,2** | -5.099,5 | **Lỗ** |
+    | 2025 | 100,2 | -81,4 | **-204,9** | -5.304,5 | **Lỗ** |
+    | 9T/2026 | 39,2 | -17,2 | **-70,6** | -5.375,1 | **Lỗ** |
+
+  - **Lỗ liên tục từ 2011, vốn CSH âm hơn 5.300 tỷ VNĐ:** Lợi nhuận gộp âm mọi năm 2019 – 2025; lỗ 2025 chủ yếu do lãi vay 72,6 tỷ, khấu hao đội tàu 86,1 tỷ và chênh lệch tỷ giá 85,5 tỷ VNĐ. Vay ngắn hạn ~3.054 tỷ VNĐ trong khi tổng tài sản chỉ còn 93,9 tỷ VNĐ (30/09/2026); một phần khoản vay đã bị ngân hàng bán cho VAMC.
+  - > [!CAUTION]
+    > **Kiểm toán từ chối đưa ra ý kiến với BCTC 2025:** Công ty không nhận đủ thư xác nhận nợ vay, thuê tài chính và lãi phải trả từ các ngân hàng; các khoản đầu tư vào công ty con, liên kết đã dừng hoạt động hoặc phá sản ([Giải trình của công ty](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-24/000000016021571_EN_Explannation_forthe_refusal.pdf)).
+  - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). *(Hiệu đính chuyển từ Bước 4 sang Bước 2 — hồ sơ cũ tính "ROE dương" trên vốn CSH âm.)*
+  - Định giá: Giá 1.000 VNĐ/cp, vốn hóa ~20 tỷ VNĐ; P/B không có ý nghĩa (vốn CSH âm).
+- **Ngày Phân Tích:** 18/12/2026 (Hiệu đính phân loại lại từ Bước 4)

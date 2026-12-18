@@ -15261,3 +15261,108 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - Nợ vay 289,8 tỷ VNĐ cuối 2025 (chủ yếu ngắn hạn), phải thu 274,5 tỷ VNĐ; HĐQT thông qua hợp đồng dịch vụ với người có liên quan (07/2026) và góp vốn lập công ty con Dược DNH Hà Nội (10/2026).
 - **Hành động tiếp theo:** Theo dõi BCTC năm 2026, chất lượng phải thu và các giao dịch với bên liên quan.
 - **Ngày tốt nghiệp phễu:** 2026-12-17
+
+---
+
+### 470. NJC - Công ty cổ phần May Nam Định
+- **Mã cổ phiếu:** `NJC` (Sàn UPCOM — 50/281 phiên có khớp lệnh, phiên khớp gần nhất 03/11/2026)
+- **Ngành nghề niêm yết:** Hàng tiêu dùng / May mặc xuất khẩu FOB (áo jacket, outdoor, workwear) sang Mỹ, EU, Hàn Quốc, Nhật Bản; 37 chuyền may, năng lực trên 5 triệu sản phẩm/năm; 966 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Trạm may đo Nam Định (1960), cổ phần hóa 2004. Khối Kinh doanh quốc tế tự đặt mua nguyên phụ liệu và tìm đơn hàng FOB; định hướng lên mô hình DDP/OEM, ưu tiên khách hàng end buyer ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-10/000000016125903_Cong_bo_thong_tin_bao_cao_thuong_nien_nam_2025_cims.pdf)). Vốn điều lệ 52,2 tỷ VNĐ sau đợt trả cổ tức bằng cổ phiếu 11/2025.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% trong 4/5 năm:** 21,3% / 31,4% / 8,7% / 14,6% / 13,0% (2021 – 2025).
+  - **May FOB, không phải gia công CMT:** Cùng nhóm tiền lệ đã qua Bước 3 như M10, MGG, BDG, BMG, HNI.
+  - **Định giá thấp:** P/E ~4,8x, P/B ~0,60x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 342,7 | 14,7% | 12,0 | 59,5 | **21,3%** | -16,4 |
+  | 2022 | 562,5 | 17,8% | 20,9 | 73,7 | **31,4%** | 31,7 |
+  | 2023 | 524,1 | 8,7% | 6,3 | 70,4 | 8,7% | -92,7 |
+  | 2024 | 804,9 | 9,1% | 11,9 | 92,4 | **14,6%** | 74,2 |
+  | 2025 | 661,2 | 9,3% | 12,6 | 100,8 | **13,0%** | -28,2 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~4,8x** (EPS 2025 ~2.411 VNĐ/cp trên 5,22 triệu cp).
+  - **P/B:** **~0,60x** (Giá 11.500 VNĐ/cp ngày 18/12/2026 so với BVPS ~19.290 VNĐ/cp cuối 2025); vốn hóa ~60 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất may mặc xuất khẩu.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 6,3 / 11,9 / 12,6 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: May FOB tự mua nguyên phụ liệu, cùng tiền lệ các doanh nghiệp may FOB khác.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% năm 2021, 2022, 2024, 2025.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Biên mỏng, dòng tiền yếu, đòn bẩy cao:** Biên gộp giảm từ 17,8% (2022) xuống ~9% (2023 – 2025); biên ròng chỉ ~1,5 – 2%. CFO âm 3/5 năm (2025: -28,2 tỷ VNĐ) do phải thu (148,5 tỷ) và tồn kho (153,2 tỷ) tăng. Nợ vay 222,7 tỷ VNĐ, gấp ~2,2 lần vốn CSH. ROE cao một phần do vốn CSH nhỏ.
+  - Doanh thu 2025 giảm 17,9%; phụ thuộc thị trường Mỹ (rủi ro thuế quan). Pha loãng liên tục: ESOP 2023, chào bán cho cổ đông hiện hữu 12/2024, cổ tức cổ phiếu 11/2025; ĐHĐCĐ định hướng phát hành cho đối tác chiến lược. Chưa thấy BCTC bán niên 2026 trên VNDirect.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026, dòng tiền kinh doanh và tỷ lệ nợ vay.
+- **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 471. NLS - Công ty cổ phần Cấp thoát Nước Lạng Sơn
+- **Mã cổ phiếu:** `NLS` (Sàn UPCOM — **chỉ 1/281 phiên có khớp lệnh**, phiên gần nhất 12/01/2026)
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất và phân phối nước sạch trên địa bàn tỉnh Lạng Sơn; 29 nhà máy xử lý nước, tổng công suất 43.484 m³/ngày đêm; 419 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Xí nghiệp Máy nước Lạng Sơn (1958), cổ phần hóa 2009, giao dịch UPCOM từ 07/2016. Độc quyền tự nhiên cấp nước theo địa bàn; vốn điều lệ 50,1 tỷ VNĐ.
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5/5 năm và đang tăng:** 15,1% / 13,1% / 13,8% / 20,3% / 20,0% (2021 – 2025).
+  - **Không nợ vay, dòng tiền dương:** Tiền và tiền gửi 58,2 tỷ VNĐ cuối 2025; CFO dương cả 5 năm; biên gộp cải thiện từ ~23% lên 27,2%; cổ tức tiền mặt tăng đều (6,5 tỷ VNĐ trả năm 2025).
+  - **Định giá rất thấp:** P/E ~1,7x, P/B ~0,33x — phản ánh thanh khoản gần như bằng 0.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 145,4 | 24,7% | 9,4 | 64,9 | **15,1%** | 27,6 |
+  | 2022 | 146,0 | 23,7% | 8,6 | 66,0 | **13,1%** | 13,8 |
+  | 2023 | 141,3 | 23,1% | 9,4 | 69,3 | **13,8%** | 20,8 |
+  | 2024 | 155,4 | 26,7% | 15,0 | 77,8 | **20,3%** | 3,5 |
+  | 2025 | 164,4 | 27,2% | 16,1 | 83,4 | **20,0%** | 12,0 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~1,7x** (EPS 2025 ~3.214 VNĐ/cp trên 5,01 triệu cp).
+  - **P/B:** **~0,33x** (Giá tham chiếu 5.500 VNĐ/cp ngày 18/12/2026 — đã điều chỉnh cổ tức — so với BVPS ~16.640 VNĐ/cp cuối 2025); vốn hóa ~28 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Cấp nước sạch.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 9,4 / 15,0 / 16,1 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu, vận hành nhà máy nước, độc quyền địa bàn.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Gần như không thể giao dịch:** Chỉ 1 phiên có khớp lệnh trong ~1 năm; giá không phản ánh giá trị. Quy mô nhỏ (LNST ~16 tỷ VNĐ/năm), giá nước do UBND tỉnh phê duyệt; CFO 2024 – 2025 thấp hơn LNST, phải thu tăng lên 25,7 tỷ VNĐ năm 2025.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026 và lộ trình điều chỉnh giá nước.
+- **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 472. NNT - Công ty cổ phần Cấp nước Ninh Thuận
+- **Mã cổ phiếu:** `NNT` (Sàn UPCOM — 210/281 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tiện ích / Sản xuất và phân phối nước sạch khu vực Ninh Thuận cũ (nay thuộc tỉnh Khánh Hòa): nhà máy nước Tháp Chàm, Phước Dân, Tân Sơn, trạm Ninh Hải; phục vụ ~50.000 hộ; 274 lao động
+- **Hoạt động kinh doanh chính:** Tiền thân Công ty Cấp nước Ninh Thuận (1992), cổ phần hóa 2008. Ngày 26/05/2025 trúng đấu giá tài sản hạ tầng cấp nước Hệ thống Cà Ná – Phước Nam và Sơn Hải trị giá 336,9 tỷ VNĐ (vay BIDV, thế chấp chính tài sản), bắt đầu khấu hao từ 01/07/2025 ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-26/000000016026531_SGDCK_302_ngay_24032025_CBTT_Bao_cao_tai_chinh_2025_signed.pdf)). Cổ đông liên quan đến thành viên HĐQT là CTCP Tổng công ty Nước – Môi trường Bình Dương (Biwase) mua thêm 1.180.486 cp (10/2026).
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% cả 5/5 năm, rất cao:** 24,7% / 26,3% / 28,5% / 28,5% / 23,0% (2021 – 2025).
+  - **Biên gộp ~38 – 43%, CFO dương và ổn định** (40 – 83 tỷ VNĐ/năm); trả cổ tức tiền mặt tăng đều (57,6 tỷ VNĐ năm 2025).
+  - **Định giá:** P/E ~7,6x, P/B ~1,76x (sau khi tăng vốn từ nguồn vốn CSH).
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 183,5 | 39,2% | 50,4 | 212,4 | **24,7%** | 40,0 |
+  | 2022 | 193,7 | 40,1% | 59,4 | 239,0 | **26,3%** | 53,7 |
+  | 2023 | 200,5 | 40,7% | 72,0 | 265,7 | **28,5%** | 78,8 |
+  | 2024 | 213,7 | 43,0% | 78,4 | 284,4 | **28,5%** | 83,4 |
+  | 2025 | 221,4 | 38,4% | 65,3 | 283,6 | **23,0%** | 69,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~7,6x** (EPS 2025 ~2.621 VNĐ/cp tính trên 24,91 triệu cp sau phát hành).
+  - **P/B:** **~1,76x** (Giá 20.000 VNĐ/cp ngày 18/12/2026 so với BVPS ~11.380 VNĐ/cp — vốn CSH cuối 2025 chia 24,91 triệu cp); vốn hóa ~498 tỷ VNĐ.
+  - Phát hành 15.422.446 cp tăng vốn từ nguồn vốn CSH (giao dịch không hưởng quyền 15/10/2026), nâng tổng số cp lên 24.913.287, niêm yết bổ sung từ 23/11/2026 ([Quyết định HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-11-19/000000017050509_NNT.pdf)).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Cấp nước sạch.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 72,0 / 78,4 / 65,3 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu, vận hành nhà máy nước, độc quyền địa bàn.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 10% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Khoản đầu tư lớn bằng vay nợ:** Mua tài sản cấp nước 336,9 tỷ VNĐ (gấp ~1,2 lần vốn CSH) khiến vay dài hạn tăng từ 33,6 lên 208,1 tỷ VNĐ; tiền gửi giảm từ 241 xuống 107 tỷ VNĐ. LNST 2025 giảm 16,7% do khấu hao và lãi vay mới. Hiệu quả của hệ thống mới chưa được công bố riêng; chưa có BCTC quý/bán niên 2026 trên VNDirect.
+  - Giá nước do UBND tỉnh phê duyệt; P/B đã cao hơn nhiều so với nhóm cấp nước khác.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026 (khấu hao, lãi vay của hệ thống Cà Ná – Sơn Hải) và vai trò của Biwase.
+- **Ngày tốt nghiệp phễu:** 2026-12-18
