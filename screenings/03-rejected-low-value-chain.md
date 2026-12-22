@@ -643,3 +643,32 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
   - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
 - **Lý do bị loại:** Phân phối xăng dầu, vật tư cho nội bộ TKV với biên gộp < 5%, không có sản phẩm hay vị thế định giá riêng; P/B >= 0,5. Ghi chú: ROE 2021 – 2024 đều < 10%, năm 2025 vượt ngưỡng nhờ lợi nhuận khác. *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
 - **Ngày sàng lọc:** 2026-12-16
+
+---
+
+### 34. ONW - Công ty Cổ phần Dịch vụ Một Thế giới
+- **Mã cổ phiếu:** `ONW` (Sàn UPCOM — **diện cảnh báo từ 07/04/2026**; chỉ 4/283 phiên có khớp lệnh, phiên gần nhất 12/06/2026)
+- **Ngành nghề niêm yết:** Thương mại / Trước đây vận hành cổng game 123game.vn (thành lập 2009); nay buôn bán vật tư, thiết bị và dịch vụ bảo dưỡng thiết bị nhà máy điện gió; đổi tên thành CTCP Tập đoàn ONW; chỉ 11 lao động
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Không thuộc nhóm BĐS/xây lắp/VLXD.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 0,1 / 0,4 / 2,8 tỷ VNĐ.
+- **Vị thế chuỗi giá trị:**
+  - **Doanh nghiệp vỏ chuyển sang thương mại:** Mảng game gần như không còn doanh thu từ 2021; doanh thu 2024 – 2025 (28,8 / 22,7 tỷ VNĐ) là bán hàng hóa. Năm 2025 vay 35 tỷ VNĐ từ CTCP Đặc sản Ba Miền (lãi 6,4%/năm, 12 tháng) để buôn vật tư, thiết bị cho nhà máy điện gió; phải thu 35,3 tỷ VNĐ chiếm ~81% tổng tài sản, CFO âm 32,4 tỷ VNĐ ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-31/000000016059866_ONW._Bao_cao_kiem_toan_2025.pdf), thuyết minh 4.14, 5.1).
+  - **Vốn CSH âm 2019 – 2023**, lỗ lũy kế 17,1 tỷ VNĐ trên vốn điều lệ 20 tỷ VNĐ; HNX đưa vào diện cảnh báo vì vốn CSH thấp hơn vốn điều lệ đã góp ([Quyết định 308/QĐ-SGDHN](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-03/000000016090665_ONW.pdf)).
+  - **Phát hành riêng lẻ 3,5 triệu cp (35 tỷ VNĐ) tháng 03/2026** cho 3 nhà đầu tư cá nhân, nâng vốn điều lệ lên 55 tỷ VNĐ ([Kết quả chào bán](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-17/000000015995375_VI_CBTTbaocaoketquachaoban_1.pdf)); cơ cấu cổ đông lớn thay đổi liên tục trong 2025 – 2026.
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo; không có BCTC quý trên hệ thống):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 0,0 | — | 0,4 | -0,4 | n/a | -0,1 |
+  | 2022 | 3,4 | 0,1% | -0,0 | -0,4 | n/a | -0,1 |
+  | 2023 | 0,0 | — | 0,1 | -0,3 | n/a | -0,4 |
+  | 2024 | 28,8 | 3,1% | 0,4 | 0,1 | n/a | -0,2 |
+  | 2025 | 22,7 | 21,6% | 2,8 | 2,9 | n/a* | -32,4 |
+
+  *\*Vốn CSH bình quân 2025 chỉ ~1,5 tỷ VNĐ nên ROE tính ra (~184%) không có ý nghĩa.*
+
+- **Định giá P/B thực tế:** **~0,87 lần** (Giá 6.000 VNĐ/cp, phiên khớp gần nhất 12/06/2026, so với BVPS ước ~6.890 VNĐ/cp sau phát hành: vốn CSH ~37,9 tỷ VNĐ trên 5,5 triệu cp); vốn hóa ~33 tỷ VNĐ.
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Doanh nghiệp vỏ quy mô vài chục tỷ, chuyển sang buôn vật tư thiết bị bằng vốn vay, không có sản phẩm hay vị thế riêng (cùng nhóm trung gian thương mại LMC); P/B >= 0,5. *(Hiệu đính chuyển từ File 5 sang Bước 3: hồ sơ cũ ghi nhầm "Doanh nghiệp đầu ngành… Vượt B4".)*
+- **Ngày sàng lọc:** 2026-12-22

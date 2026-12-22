@@ -15573,3 +15573,39 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Phụ thuộc bên liên quan, chất lượng lợi nhuận yếu:** Khách hàng chính là các doanh nghiệp hệ sinh thái Sunshine; năm 2026 HĐQT liên tục thông qua giao dịch với Sunshine Homes (SSH), Sunshine Group (SSG), Unicloud, Kita Invest, Kim Thanh NobleX… Phải thu 123,5 tỷ VNĐ (~92% vốn CSH, ~76% tổng tài sản); CFO âm 2022 và 2025. Doanh thu tài chính 7,9 tỷ VNĐ năm 2025 lớn hơn cả LNST. Chưa từng trả cổ tức. Giá cổ phiếu cao bất thường so với lợi nhuận.
 - **Hành động tiếp theo:** Đề xuất xem xét chuyển Bước 3 (dịch vụ theo đơn đặt hàng của bên liên quan, P/B ≥ 0,5) — chờ quyết định.
 - **Ngày tốt nghiệp phễu:** 2026-12-18
+
+---
+
+### 479. PAS - Công ty cổ phần Quốc tế Phương Anh
+- **Mã cổ phiếu:** `PAS` (Sàn UPCOM — 282/283 phiên có khớp lệnh, KLGD bình quân ~80.000 cp/phiên)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Thương mại và gia công thép (trung tâm cắt xẻ kim loại tại Hưng Yên, tiền thân Công ty TNHH Inox Thành Nam, 2010); từ 2025 mở rộng sang khách sạn (mua Kien's Ocean Hotel, Đà Nẵng) và có ngành nghề bất động sản; 50 lao động
+- **Luận điểm cốt lõi:**
+  - **ROE ≥ 10% năm 2021 (18,0%)** nhờ chu kỳ giá thép cao: lợi nhuận gộp 104,3 tỷ VNĐ, không có lợi nhuận khác hỗ trợ. Các năm 2022 – 2025 chỉ -0,6% đến 4,8%.
+  - **Doanh thu chủ yếu là bán hàng hóa (thép):** 1.638,7/1.659,0 tỷ VNĐ năm 2025; biên gộp chỉ 1,4 – 3,8% từ 2022.
+  - **Định giá:** P/E ~2,5x (lợi nhuận 2025 có khoản lãi hợp nhất một lần), P/B ~0,12x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo; LNST và vốn CSH thuộc cổ đông công ty mẹ):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.123,5 | 9,3% | 61,7 | 360,7 | **18,0%** | 36,3 |
+  | 2022 | 968,7 | 1,4% | 9,5 | 370,3 | 2,6% | -52,7 |
+  | 2023 | 683,2 | -0,1% | -2,3 | 368,0 | -0,6% | 31,7 |
+  | 2024 | 1.068,1 | 1,6% | 4,4 | 338,2 | 1,2% | -136,6 |
+  | 2025 | 1.658,1 | 3,0% | 16,6* | 354,2 | 4,8%* | 164,9 |
+  | 9T/2026 | 1.352,6 | 3,8% | 1,4 | 355,4 | — | — |
+
+  *\*Doanh thu tài chính 2025 có 14,08 tỷ VNĐ lợi thế thương mại âm phát sinh khi góp vốn vào công ty con ([BCTC hợp nhất kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-13/000000015975376_EN_PAS_Audited_Consolidateed_financial_Statements_2025.pdf), thuyết minh 25). Loại khoản này, ROE 2025 chỉ ~1%.*
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~2,5x** (EPS 2025 ~591 VNĐ/cp trên 28,05 triệu cp); loại lãi hợp nhất một lần, P/E cốt lõi trên 10x. TTM (Q4/2025 – Q3/2026) LNST ~15,1 tỷ VNĐ, cũng đã gồm khoản lãi này.
+  - **P/B:** **~0,12x** (Giá 1.500 VNĐ/cp ngày 22/12/2026 so với BVPS ~12.625 VNĐ/cp cuối 2025); vốn hóa ~42 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: ~99% doanh thu là bán hàng hóa (thép); mảng khách sạn mới mua, chưa có doanh thu bất động sản đáng kể.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt -2,3 / 4,4 / 16,6 tỷ VNĐ (không lỗ cả 3 năm).
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn theo ngoại lệ: Thương mại thép biên mỏng ở đáy chuỗi giá trị, nhưng P/B = 0,12 < 0,5.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2021 đạt 18,0% từ hoạt động kinh doanh.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Qua phễu ở mức tối thiểu, lợi nhuận phụ thuộc chu kỳ thép:** Chỉ năm 2021 đạt ngưỡng; ROE cốt lõi 2022 – 2025 chưa năm nào vượt 5%. Vay ngắn hạn 395 – 457 tỷ VNĐ (~1,1 – 1,3 lần vốn CSH mẹ), một phần được bảo đảm bằng bất động sản đứng tên Chủ tịch Nguyễn Hưng Cường và các cá nhân khác. Năm 2025 mua khách sạn tại Đà Nẵng (bất động sản đầu tư 305,5 tỷ VNĐ, lợi thế thương mại 82,9 tỷ VNĐ); tháng 10/2026 HĐQT tiếp tục ra nghị quyết về chuyển nhượng cổ phần tại công ty khách sạn Kiến Đại Dương. Kiểm toán nội bộ từ nhiệm 03/2026. Giá cổ phiếu chỉ 1.500 VNĐ/cp.
+- **Hành động tiếp theo:** Theo dõi BCTC năm 2026 và giao dịch cổ phần công ty khách sạn; khung 5 năm sẽ mất năm 2021 khi có BCTC 2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-22

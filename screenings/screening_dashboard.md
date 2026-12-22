@@ -9,19 +9,19 @@ Tài liệu này theo dõi toàn bộ trạng thái của các mã cổ phiếu 
 ```mermaid
 pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị Trường)
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 427
-    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 43
-    "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 33
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 439
-    "🏆 Đạt Chuẩn File 5" : 699
+    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 44
+    "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 34
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 438
+    "🏆 Đạt Chuẩn File 5" : 698
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,202 / 1,641** mã (**73.25%** — Đã rà soát chi tiết đến mã `ODE`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,207 / 1,641** mã (**73.55%** — Đã rà soát chi tiết đến mã `PAS`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
-- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **43** mã (2.62%)
-- **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **33** mã (2.01%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **439** mã (26.75%)
-- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **699** mã (42.60%)
+- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **44** mã (2.68%)
+- **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **34** mã (2.07%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **438** mã (26.69%)
+- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **698** mã (42.54%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
 ---
@@ -34,10 +34,10 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | :---: | :--- | :--- | :--- | :--- |
 | ⚡ | [00-quick-summary-all.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/00-quick-summary-all.md) | **Bảng Tổng Hợp Siêu Tốc Toàn Bộ Cổ Phiếu** (Cheat-sheet tra cứu) | **1,641** mã | Xem chi tiết từng mã |
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **427** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
-| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **43** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
-| 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **33** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **439** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
-| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **699** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **44** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **34** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **438** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **698** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
 
@@ -1249,6 +1249,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1200 | **NWT** | Công ty cổ phần Vận tải Newway | Xe buýt trợ giá | ✅ Pass | ✅ Pass (LNST 5.3 / 11.3 / 8.5 tỷ) | ✅ Pass (Ngoại lệ P/B = 0.27 < 0.5) | ❌ Loại (ROE cốt lõi tối đa 8.7%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1201 | **NXT** | CTCP Sản xuất và Cung ứng vật liệu xây dựng Kon Tum | VLXD (gạch Tuynel) | ❌ Loại (VLXD đại trà) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 1202 | **ODE** | Công ty cổ phần Tập đoàn Truyền thông và Giải trí ODE | Truyền thông, sự kiện | ✅ Pass | ✅ Pass (LNST 3.4 / 0.7 / 4.1 tỷ) | ✅ Pass (Chưa có tiền lệ loại) | ✅ Pass (ROE 2021 20.0%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1203 | **OIL** | Tổng Công ty Dầu Việt Nam - CTCP | Đầu mối xăng dầu | ✅ Pass | ✅ Pass (LNST mẹ 562.6 / 411.0 / 434.7 tỷ) | ✅ Pass (Đầu mối thứ 2, tiền lệ PLX) | ❌ Loại (ROE tối đa 6.4%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1204 | **ONW** | Công ty Cổ phần Dịch vụ Một Thế giới | Thương mại vật tư | ✅ Pass | ✅ Pass (LNST 0.1 / 0.4 / 2.8 tỷ) | ❌ Loại (Thương mại vỏ, P/B ~0.87 >= 0.5) | — | Dừng ở Bước 3 | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
+| 1205 | **PAI** | CTCP Công nghệ thông tin, viễn thông và tự động hóa Dầu khí | CNTT & tự động hóa | ✅ Pass | ✅ Pass (LNST 4.8 / 4.1 / 3.9 tỷ) | ✅ Pass | ❌ Loại (ROE tối đa 9.9%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1206 | **PAP** | Công ty cổ phần Dầu khí Đầu tư Khai thác Cảng Phước An | Cảng biển | ✅ Pass | ❌ Loại (Lỗ -6.8 / -17.3 / -504.7 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 1207 | **PAS** | Công ty cổ phần Quốc tế Phương Anh | Thương mại & gia công thép | ✅ Pass | ✅ Pass (LNST -2.3 / 4.4 / 16.6 tỷ) | ✅ Pass (Ngoại lệ P/B = 0.12 < 0.5) | ✅ Pass (ROE 2021 18.0%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 

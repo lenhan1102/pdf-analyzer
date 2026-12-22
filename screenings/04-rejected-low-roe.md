@@ -5760,29 +5760,56 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 291. OIL - Tổng Công ty Dầu Việt Nam - CTCP
-- **Mã cổ phiếu:** `OIL` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Năng lượng
+- **Mã cổ phiếu:** `OIL` (Sàn UPCOM — 283/283 phiên có khớp lệnh, KLGD bình quân ~3,3 triệu cp/phiên)
+- **Ngành nghề niêm yết:** Năng lượng / Đầu mối nhập khẩu, chế biến, phân phối xăng dầu và nhiên liệu sinh học (PVOIL); thành lập 2008 từ hợp nhất Petechim và PDC, cổ phần hóa 2018; chiếm khoảng 20% thị phần xăng dầu theo hồ sơ công ty; 6.583 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST cổ đông mẹ 2023 – 2025 lần lượt 562,6 / 411,0 / 434,7 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Đầu mối xăng dầu lớn thứ hai cả nước, có hệ thống kho cảng và mạng lưới bán lẻ — cùng tiền lệ PLX, khác nhóm đại lý bán lẻ COM, CMV, HFC.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 57.836,0 | 5,5% | 604,8 | 10.010,8 | 6,2% | 723,3 |
+  | 2022 | 104.213,8 | 3,9% | 651,2 | 10.210,3 | 6,4% | 3.176,2 |
+  | 2023 | 102.662,9 | 3,8% | 562,6 | 10.363,7 | 5,5% | -637,5 |
+  | 2024 | 124.459,6 | 3,3% | 411,0 | 10.433,0 | 4,0% | -816,0 |
+  | 2025 | 150.556,6 | 2,9% | 434,7 | 10.521,6 | 4,1% | 910,1 |
+  | 9T/2026 | 226.976,3 | 2,6% | 1.099,8 | 11.339,9 | — | — |
+
+  *LNST và vốn CSH thuộc cổ đông công ty mẹ (đã trừ lợi ích cổ đông không kiểm soát ~1.000 – 1.340 tỷ VNĐ).*
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-1.1%, 5.4%, 5.8%, 4.9%, 3.6%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 chỉ 4,0 – 6,4%: biên gộp 2,9 – 5,5% trên doanh thu 58.000 – 150.000 tỷ VNĐ, chi phí bán hàng 1.800 – 2.900 tỷ VNĐ/năm ăn gần hết lợi nhuận gộp. Lợi nhuận chưa phân phối chỉ chuyển dương từ năm 2024.
+  - > [!NOTE]
+    > **9T/2026 LNST cổ đông mẹ đạt 1.099,8 tỷ VNĐ** (Q2/2026 lỗ -132,3 tỷ, Q1 và Q3 lãi lớn theo biến động giá dầu); ROE TTM (Q4/2025 – Q3/2026) ~11,0%. Xét lại sau BCTC 2026.
+  - Định giá: Giá 11.000 VNĐ/cp, vốn hóa ~11.377 tỷ VNĐ, P/B ~1,00x (BVPS 30/09/2026 ~10.965 VNĐ/cp), P/E 2025 ~26x, P/E TTM ~9,5x.
+- **Ngày Phân Tích:** 22/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 292. PAI - CTCP Công nghệ thông tin, viễn thông và tự động hóa Dầu khí
-- **Mã cổ phiếu:** `PAI` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghệ
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (7.2%, 7.7%, 9.8%, 8.5%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `PAI` (Sàn UPCOM — 69/283 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Công nghệ / Dịch vụ công nghệ thông tin, viễn thông, tự động hóa và tích hợp hệ thống, phần mềm cho các đơn vị ngành dầu khí (tiền thân Trung tâm CNTT, Viễn thông và Tự động hóa Dầu khí, 2006); 81 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 4,8 / 4,1 / 3,9 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Dịch vụ kỹ thuật tích hợp hệ thống.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
 
----
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 118,5 | 16,3% | 3,7 | 48,2 | 7,7% | 8,3 |
+  | 2022 | 74,6 | 25,9% | 3,6 | 48,0 | 7,5% | 3,6 |
+  | 2023 | 118,5 | 17,8% | 4,8 | 49,1 | 9,9% | 4,2 |
+  | 2024 | 102,2 | 21,1% | 4,1 | 48,7 | 8,4% | -4,9 |
+  | 2025 | 72,8 | 28,5% | 3,9 | 48,6 | 8,0% | 0,6 |
 
-### 293. PAP - Công ty cổ phần Dầu khí Đầu tư Khai thác Cảng Phước An
-- **Mã cổ phiếu:** `PAP` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghiệp
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (1.3%, -0.1%, -0.3%, -0.7%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ 7,5% đến 9,9%, chưa năm nào đạt 10%: quy mô nhỏ (vốn CSH ~48 tỷ VNĐ), doanh thu phụ thuộc hợp đồng dự án trong ngành dầu khí, chi phí quản lý ~14 – 18 tỷ VNĐ/năm ăn gần hết lợi nhuận gộp.
+  - Điểm cộng: không nợ vay, tiền và đầu tư ngắn hạn ~37 tỷ VNĐ, chia cổ tức tiền mặt gần hết lợi nhuận (~3,3 – 3,8 tỷ VNĐ/năm).
+  - Định giá: Giá 9.500 VNĐ/cp, vốn hóa ~40 tỷ VNĐ, P/B ~0,83x, P/E 2025 ~10,3x.
+- **Ngày Phân Tích:** 22/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

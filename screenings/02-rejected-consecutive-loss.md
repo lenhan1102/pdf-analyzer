@@ -52,6 +52,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 40 | **NDT** | Tổng Công ty cổ phần Dệt may Nam Định | Dệt may (sợi – dệt – nhuộm – may) | Lỗ 3 năm liên tiếp 2023-2025 (-133,4 / -96,5 / -4,8 tỷ), vốn CSH mẹ còn 47,3 tỷ trên vốn điều lệ 156,4 tỷ; 9T/2026 lãi 33,7 tỷ | 2026-12-17 |
 | 41 | **NOS** | Công ty Cổ phần Vận tải biển và Thương mại Phương Đông | Vận tải biển | Lỗ liên tục từ 2011 (2023-2025: -299,2 / -289,2 / -204,9 tỷ), vốn CSH âm -5.304,5 tỷ, kiểm toán từ chối ý kiến BCTC 2025 | 2026-12-18 |
 | 42 | **NSG** | Công ty Cổ phần Nhựa Sài Gòn | Sản phẩm nhựa kỹ thuật | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -3,7 / -9,8 / -10,1 tỷ), vốn CSH âm -32,3 tỷ, kiểm toán ngoại trừ BCTC 2025 | 2026-12-18 |
+| 43 | **PAP** | Công ty cổ phần Dầu khí Đầu tư Khai thác Cảng Phước An | Cảng biển & hậu cần cảng (Đồng Nai) | Lỗ 5 năm liên tiếp 2021-2025 (2023-2025: -6,8 / -17,3 / -504,7 tỷ), 9T/2026 lỗ tiếp -359,0 tỷ; vay dài hạn 9.176 tỷ | 2026-12-22 |
 
 ---
 
@@ -886,3 +887,26 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). *(Hiệu đính chuyển từ File 5 sang Bước 2 — hồ sơ cũ tính "ROE dương" trên vốn CSH âm.)*
   - Định giá: Giá tham chiếu 13.000 VNĐ/cp nhưng gần như không có giao dịch; P/B không có ý nghĩa (vốn CSH âm).
 - **Ngày Phân Tích:** 18/12/2026 (Hiệu đính phân loại lại từ File 5)
+
+---
+
+### 44. PAP - Công ty cổ phần Dầu khí Đầu tư Khai thác Cảng Phước An
+- **Mã cổ phiếu:** `PAP` (Sàn UPCOM — 215/283 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Công nghiệp / Đầu tư, khai thác Cảng Phước An (Đồng Nai, thiết kế cho tàu 60.000 DWT, 10 bến) và khu dịch vụ hậu cần cảng; thành lập 2008, giao dịch UPCOM từ 07/2021; 605 lao động
+- **Lý do loại trừ tại Bước 2 (Lỗ 3 năm liên tiếp 2023 – 2025):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST | Vốn CSH cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 0,0 | 0,0 | **-2,0** | 1.520,4 | **Lỗ** |
+    | 2022 | 0,0 | 0,0 | **-4,3** | 2.096,2 | **Lỗ** |
+    | 2023 | 0,0 | 0,0 | **-6,8** | 2.089,3 | **Lỗ** |
+    | 2024 | 2,2 | -17,8 | **-17,3** | 2.455,8 | **Lỗ** |
+    | 2025 | 154,8 | -191,5 | **-504,7** | 1.951,1 | **Lỗ** |
+    | 9T/2026 | 480,6 | -36,2 | **-359,0** | 3.293,1 | **Lỗ** |
+
+  - **Cảng mới vận hành, chưa đủ sản lượng bù khấu hao và lãi vay:** Doanh thu 2025 chỉ 154,8 tỷ VNĐ trong khi lợi nhuận gộp âm 191,5 tỷ VNĐ và chi phí lãi vay 277,8 tỷ VNĐ ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-24/000000016010660_EN_AuditedFinancialStatements_2025.pdf), kiểm toán EY). Capex 2020 – 2025 hơn 9.200 tỷ VNĐ; vay dài hạn tăng từ 5.125,8 tỷ VNĐ (cuối 2025) lên 9.176,0 tỷ VNĐ (30/09/2026). Năm 2026 vẫn lỗ ~110 – 126 tỷ VNĐ mỗi quý dù doanh thu Q3/2026 tăng lên 233,0 tỷ VNĐ.
+  - Phát hành riêng lẻ tháng 03/2026 nâng vốn điều lệ từ 2.320 lên 3.570 tỷ VNĐ.
+  - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). *(Hiệu đính chuyển từ Bước 4 sang Bước 2 — Bước 2 là bước loại sớm hơn.)*
+  - Định giá: Giá 27.200 VNĐ/cp, vốn hóa ~9.710 tỷ VNĐ, P/B ~2,95x (vốn CSH 30/09/2026 trên 357 triệu cp).
+- **Ngày Phân Tích:** 22/12/2026 (Hiệu đính phân loại lại từ Bước 4)
