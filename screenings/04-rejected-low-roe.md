@@ -5814,20 +5814,59 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 294. PBC - CTCP Dược phẩm Trung ương I - Pharbaco
-- **Mã cổ phiếu:** `PBC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Y tế
+- **Mã cổ phiếu:** `PBC` (Sàn UPCOM — 282/283 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Y tế / Sản xuất, kinh doanh, xuất nhập khẩu dược phẩm (tiền thân Xí nghiệp Dược phẩm Trung ương I, 1954; cổ phần hóa 2007), nhà máy đạt GMP-WHO; 652 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 39,4 / 21,7 / 31,5 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Nhà sản xuất dược phẩm; P/B 0,45 < 0,5.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 940,6 | 18,6% | 27,7 | 1.198,2 | 2,6% | -58,8 |
+  | 2022 | 1.057,0 | 22,3% | 60,2 | 1.257,8 | 4,9% | 233,1 |
+  | 2023 | 1.340,0 | 17,2% | 39,4 | 1.240,5 | 3,2% | -126,2 |
+  | 2024 | 1.065,1 | 19,7% | 21,7 | 1.262,2 | 1,7% | 245,2 |
+  | 2025 | 1.077,7 | 17,2% | 31,5 | 1.293,6 | 2,5% | 29,1 |
+  | 9T/2026 | 724,4 | 26,6% | 39,6 | 1.333,2 | — | — |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.7%, 2.3%, 3.1%, 1.7%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 chỉ 1,7 – 4,9%: vốn điều lệ tăng từ 400 lên 1.167 tỷ VNĐ (2019 – 2025) để đầu tư nhà máy (capex 2019 – 2022 ~1.830 tỷ VNĐ), nhưng chi phí quản lý 105 – 134 tỷ VNĐ/năm và lãi vay 30 – 40 tỷ VNĐ/năm ăn gần hết lợi nhuận gộp. Nợ vay ~1.426 tỷ VNĐ cuối 2025 (vay ngắn hạn 809,7 tỷ, dài hạn 616,4 tỷ VNĐ).
+  - 9T/2026 biên gộp cải thiện lên 26,6%, LNST 39,6 tỷ VNĐ, nhưng ROE vẫn chỉ ~4% (năm hóa).
+  - Định giá: Giá 5.000 VNĐ/cp, vốn hóa ~584 tỷ VNĐ, P/B ~0,45x, P/E 2025 ~18,5x.
+- **Ngày Phân Tích:** 22/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
-### 295. PBT - Công ty cổ phần Nhà và Thương mại Dầu khí
-- **Mã cổ phiếu:** `PBT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+### 295. PCB - Ngân hàng Thương mại cổ phần Đại chúng Việt Nam
+- **Mã cổ phiếu:** `PCB` (Sàn UPCOM — giao dịch từ 12/08/2026, 91/91 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tài chính / Ngân hàng thương mại (PVcomBank), hợp nhất năm 2013 từ Tổng Công ty Tài chính Dầu khí (PVFC) và Ngân hàng Phương Tây; Tập đoàn Công nghiệp – Năng lượng Quốc gia Việt Nam (Petrovietnam) sở hữu 52%; ~110 chi nhánh, phòng giao dịch; 5.881 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST cổ đông mẹ 2023 – 2025 lần lượt 86 / 106 / 1.365 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Ngân hàng thương mại.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4 (sau khi loại thu nhập bất thường năm 2025).**
+
+  | Năm | Tổng tài sản | LNST cổ đông mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 191.915 | 74 | 10.291 | ~0,7% |
+  | 2022 | 233.771 | 64 | 10.308 | 0,6% |
+  | 2023 | 221.018 | 86 | 10.422 | 0,8% |
+  | 2024 | 225.835 | 106 | 10.543 | 1,0% |
+  | 2025 | 263.347 | 1.365* | 11.849 | 12,2%* |
+  | 9T/2026 | 280.464 | 1.797 | 13.696 | — |
+
+  *\*Năm 2025 lãi thuần từ hoạt động khác 7.223 tỷ VNĐ (năm 2024: 598 tỷ VNĐ), gồm thu hồi nợ đã xử lý rủi ro 2.711 tỷ VNĐ và thu từ bán tài sản gán nợ 3.737 tỷ VNĐ, lớn gấp hơn 4 lần LNTT 1.704 tỷ VNĐ. Thu nhập lãi thuần chỉ tăng 1% (3.529 tỷ VNĐ), thấp hơn chi phí hoạt động 5.283 tỷ VNĐ ([Bản công bố thông tin công ty đại chúng 07/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-07-15/2.%20PVCB_Ban%20CBTT%20cong%20ty%20dai%20chung.pdf), trang 41 – 42). Loại thu nhập bất thường này, ROE cốt lõi 2025 âm.*
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (7.6%, 8.3%, 8.7%, 9.4%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2024 chỉ 0,6 – 1,0%; năm 2025 vượt 10% nhờ thu hồi nợ, bán tài sản gán nợ theo Phương án cơ cấu lại.
+  - > [!CAUTION]
+    > **Ngân hàng đang cơ cấu lại, dự phòng chưa đủ:** Kiểm toán AASC chấp nhận toàn phần nhưng có đoạn nhấn mạnh: ngân hàng áp dụng chính sách kế toán riêng theo Phương án cơ cấu lại gắn với xử lý nợ xấu 2021 – 2025; tại 31/12/2025 còn ~11.934 tỷ VNĐ tài sản (cho vay, chứng khoán, lãi dự thu) chưa được phân loại nợ, trích lập dự phòng, thoái lãi dự thu đầy đủ. CAR 8,21%. Kế hoạch 2026 chỉ đặt LNTT hợp nhất 114,3 tỷ VNĐ (-93%).
+  - > [!NOTE]
+    > **9T/2026 LNST cổ đông mẹ 1.797 tỷ VNĐ**, ROE 12 tháng gần nhất ~14% (Q1/2026 thu nhập khác chỉ ~118 tỷ VNĐ, lợi nhuận đến từ chi phí dự phòng thấp). Xét lại sau BCTC 2026.
+  - Định giá: Giá 10.800 VNĐ/cp, vốn hóa ~9.720 tỷ VNĐ (900 triệu cp, chưa gồm đợt phát hành riêng lẻ 12/2026), P/B ~0,71x (BVPS 30/09/2026 ~15.218 VNĐ/cp), P/E 2025 ~7,1x.
+- **Ngày Phân Tích:** 22/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 4: hồ sơ cũ ghi nhầm "Doanh nghiệp đầu ngành… Vượt B4")
 
 ---
 

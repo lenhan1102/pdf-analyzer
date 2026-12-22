@@ -672,3 +672,30 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
   - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
 - **Lý do bị loại:** Doanh nghiệp vỏ quy mô vài chục tỷ, chuyển sang buôn vật tư thiết bị bằng vốn vay, không có sản phẩm hay vị thế riêng (cùng nhóm trung gian thương mại LMC); P/B >= 0,5. *(Hiệu đính chuyển từ File 5 sang Bước 3: hồ sơ cũ ghi nhầm "Doanh nghiệp đầu ngành… Vượt B4".)*
 - **Ngày sàng lọc:** 2026-12-22
+
+---
+
+### 35. PBT - Công ty cổ phần Nhà và Thương mại Dầu khí
+- **Mã cổ phiếu:** `PBT` (Sàn UPCOM — 136/283 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Thương mại / Kinh doanh hạt nhựa, LPG; sản xuất bao bì PP (nhà máy 36 triệu bao/năm), pallet; quản lý nhà, vận chuyển cho Nhà máy lọc dầu Dung Quất; nay mang tên CTCP Bao bì và Thương mại Dầu khí Bình Sơn, công ty con của CTCP Lọc hóa dầu Bình Sơn (BSR, sở hữu 83,26%); 369 lao động
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Không thuộc nhóm BĐS/xây lắp/VLXD (mảng quản lý nhà chỉ ~2% doanh thu).
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 16,7 / 18,2 / 20,0 tỷ VNĐ.
+- **Vị thế chuỗi giá trị:**
+  - **~82% doanh thu là thương mại:** Năm 2025 bán hạt nhựa 945,1 tỷ VNĐ và LPG 247,9 tỷ VNĐ trên tổng 1.444,5 tỷ VNĐ; sản phẩm bao bì chỉ 91,3 tỷ VNĐ (6,3%). Doanh thu với bên liên quan 383,0 tỷ VNĐ ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-09/000000015941786_VI_BaoCaoTaiChinh_KiemToan_2025.pdf), thuyết minh 18, 19).
+  - **Lợi nhuận chủ yếu từ bao bì PP:** Mảng bao bì đóng góp 19,9/22,9 tỷ VNĐ LNTT; thương mại và dịch vụ chỉ 3,0 tỷ VNĐ dù chiếm phần lớn doanh thu. Bao bì PP dệt là sản phẩm đại trà, cùng tiền lệ HPB, APH, ECO đã rớt Bước 3.
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 859,5 | 4,2% | 15,9 | 192,7 | 8,3% | 45,9 |
+  | 2022 | 819,3 | 4,0% | 13,7 | 190,6 | 7,1% | -29,3 |
+  | 2023 | 727,3 | 5,3% | 16,7 | 191,8 | 8,7% | 50,8 |
+  | 2024 | 813,0 | 4,8% | 18,2 | 192,4 | 9,5% | 28,0 |
+  | 2025 | 1.444,5 | 3,6% | 20,0 | 191,4 | 10,4% | 26,3 |
+  | 9T/2026 | 2.081,6 | 2,5% | 17,3 | 190,5 | — | — |
+
+- **Định giá P/B thực tế:** **~1,02 lần** (Giá 11.100 VNĐ/cp, phiên khớp gần nhất 16/12/2026, so với BVPS ~10.921 VNĐ/cp cuối 2025); vốn hóa ~195 tỷ VNĐ; P/E 2025 ~9,7x (theo EPS công ty báo cáo sau trích quỹ 860 VNĐ/cp: ~12,9x).
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Doanh thu chủ yếu là thương mại hạt nhựa, LPG biên gộp chỉ ~1%; phần sản xuất là bao bì PP đại trà quy mô nhỏ; P/B >= 0,5. Ghi chú: ROE 2025 đạt 10,4% nên mã sẽ qua Bước 4 nếu được xét tiếp. *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
+- **Ngày sàng lọc:** 2026-12-22

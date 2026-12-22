@@ -15609,3 +15609,38 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
     > **Qua phễu ở mức tối thiểu, lợi nhuận phụ thuộc chu kỳ thép:** Chỉ năm 2021 đạt ngưỡng; ROE cốt lõi 2022 – 2025 chưa năm nào vượt 5%. Vay ngắn hạn 395 – 457 tỷ VNĐ (~1,1 – 1,3 lần vốn CSH mẹ), một phần được bảo đảm bằng bất động sản đứng tên Chủ tịch Nguyễn Hưng Cường và các cá nhân khác. Năm 2025 mua khách sạn tại Đà Nẵng (bất động sản đầu tư 305,5 tỷ VNĐ, lợi thế thương mại 82,9 tỷ VNĐ); tháng 10/2026 HĐQT tiếp tục ra nghị quyết về chuyển nhượng cổ phần tại công ty khách sạn Kiến Đại Dương. Kiểm toán nội bộ từ nhiệm 03/2026. Giá cổ phiếu chỉ 1.500 VNĐ/cp.
 - **Hành động tiếp theo:** Theo dõi BCTC năm 2026 và giao dịch cổ phần công ty khách sạn; khung 5 năm sẽ mất năm 2021 khi có BCTC 2026.
 - **Ngày tốt nghiệp phễu:** 2026-12-22
+
+---
+
+### 480. PAT - Công ty cổ phần Phốt pho Apatit Việt Nam
+- **Mã cổ phiếu:** `PAT` (Sàn UPCOM — 266/283 phiên có khớp lệnh; **bị đưa vào diện hạn chế giao dịch 05/2026** do nộp BCTC kiểm toán 2025 chậm quá 45 ngày và **diện cảnh báo 07/2026** do chậm họp ĐHĐCĐ thường niên)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Sản xuất phốt pho vàng (dây chuyền 20.000 tấn/năm tại KCN Tằng Loỏng, Lào Cai) và các sản phẩm từ phốt pho, axit phosphoric; xuất khẩu chủ yếu sang Ấn Độ, Ý…; công ty con của CTCP Tập đoàn Hóa chất Đức Giang (DGC); 264 lao động
+- **Luận điểm cốt lõi:**
+  - **ROE rất cao cả 5 năm:** 61,0% / 148,0% / 43,9% / 48,7% / 59,4% (2021 – 2025); biên gộp 21 – 36%; CFO dương mạnh, gần như không nợ vay dài hạn.
+  - **Chia cổ tức tiền mặt lớn:** 490,0 / 516,4 / 425,0 tỷ VNĐ trong các năm 2022 – 2024 (vốn điều lệ chỉ 250 tỷ VNĐ).
+  - **Định giá:** P/E ~6,1x (12 tháng gần nhất), P/B ~2,50x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.594,6 | 21,4% | 256,4 | 521,1 | 61,0% | 433,2 |
+  | 2022 | 3.149,9 | 36,1% | 963,3 | 780,5 | 148,0% | 1.139,5 |
+  | 2023 | 1.710,6 | 21,4% | 285,6 | 520,0 | 43,9% | 286,8 |
+  | 2024 | 1.721,4 | 21,1% | 264,9 | 568,7 | 48,7% | 464,0 |
+  | 2025 | 1.923,4 | 22,8% | 343,2 | 585,9 | 59,4% | 370,8 |
+  | 9T/2026 | 1.379,3 | 18,2% | 215,7 | 708,4 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~6,1x** theo LNST 12 tháng gần nhất (Q4/2025 – Q3/2026: 290,9 tỷ VNĐ, EPS ~11.636 VNĐ/cp trên 25,0 triệu cp); P/E 2025 ~5,2x.
+  - **P/B:** **~2,50x** (Giá 70.900 VNĐ/cp ngày 22/12/2026 so với BVPS ~28.336 VNĐ/cp tại 30/09/2026); vốn hóa ~1.773 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Hóa chất phốt pho.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 285,6 / 264,9 / 343,2 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Chế biến sâu quặng apatit thành phốt pho vàng xuất khẩu, cùng chuỗi với DGC.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE > 40% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!CAUTION]
+    > **Kiểm toán ngoại trừ BCTC 2025, lãnh đạo cũ bị khởi tố:** Ngày 17/03/2026, công ty mẹ DGC thông báo cơ quan chức năng khởi tố vụ án vi phạm quy định về kế toán tại tập đoàn và các đơn vị liên quan; một số lãnh đạo chủ chốt cũ của PAT (Chủ tịch, thành viên HĐQT, Giám đốc, Kế toán trưởng) bị khởi tố. UHY ngoại trừ vì (1) không chứng kiến kiểm kê hàng tồn kho 67,7 tỷ VNĐ và (2) chưa đánh giá được ảnh hưởng của vụ án tới số liệu ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-06-23/000000016497818_EN_AuditedFinancialStatements_2025.pdf), thuyết minh 30.4). Hợp đồng kiểm toán cũ bị thanh lý, UHY chỉ được chọn ngày 13/05/2026 ([Giải trình hạn chế giao dịch](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-06-09/000000016452050_EN_Explanationofcausesandremediationplanforstockundertradingrestriction.pdf)); ĐHĐCĐ thường niên dời đến 14/08/2026 ([Giải trình diện cảnh báo](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-07-17/000000016600165_VI_Giai_trinh_bien_phap_va_lo_trinh_khac_phuc_tinh_trang_chung_khoan_bi_canh_bao.pdf)). Toàn bộ HĐQT, Ban Giám đốc và Kế toán trưởng được thay ngày 13/05/2026.
+  - **Phụ thuộc bên liên quan:** Năm 2025 mua 749,9 tỷ VNĐ hàng hóa, dịch vụ từ Công ty TNHH Hóa chất Đức Giang Lào Cai (~51% giá vốn) và bán lại 163,7 tỷ VNĐ cho đơn vị này.
+- **Hành động tiếp theo:** Theo dõi kết luận điều tra, ý kiến kiểm toán BCTC 2026 và việc cổ phiếu ra khỏi diện hạn chế giao dịch, cảnh báo.
+- **Ngày tốt nghiệp phễu:** 2026-12-22

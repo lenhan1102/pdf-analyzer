@@ -3573,11 +3573,14 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 319. PCC - Công ty Cổ phần Tập đoàn Xây lắp 1 - Petrolimex
-- **Mã cổ phiếu:** `PCC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PCC` (Sàn UPCOM — 148/283 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây dựng / Xây lắp bồn bể, đường ống ngành xăng dầu, công trình dân dụng và công nghiệp; sản xuất bê tông, chế tạo lắp đặt cơ khí; phát triển dự án bất động sản; tiền thân Công ty Xây lắp 1 (1969), cổ phần hóa 2002; 720 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Doanh nghiệp xây lắp:** Doanh thu đến từ hợp đồng xây lắp (khách hàng gồm Quân chủng Hải quân, Cục Xăng dầu – Tổng cục Hậu cần…), cùng tiền lệ POS và nhóm tổng thầu EPC tại Bước 1 ([BCTC hợp nhất kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-01/000000016078768_BCTC_nam_2025_Hop_nhat.pdf), kiểm toán AASC chấp nhận toàn phần).
+  - Kết quả kinh doanh (Tỷ VNĐ): doanh thu 2021 – 2025 lần lượt 626,3 / 765,6 / 907,3 / 1.193,4 / 1.337,6; biên gộp 10 – 12%; LNST cổ đông mẹ 11,7 / 12,1 / 17,7 / 25,5 / 28,0; ROE 4,9% / 5,1% / 7,4% / 10,5% / 11,1%. Nếu không loại ở Bước 1, mã sẽ qua Bước 4 nhờ 2024 – 2025.
+  - Tổng tài sản tăng từ 1.276 lên 2.358 tỷ VNĐ năm 2025: hàng tồn kho 804,6 tỷ VNĐ và phải thu ngắn hạn khác 698,2 tỷ VNĐ.
+  - Định giá: Giá 21.600 VNĐ/cp, vốn hóa ~248 tỷ VNĐ, P/B ~0,97x, P/E 2025 ~8,9x.
+- **Ngày Phân Tích:** 22/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
