@@ -3585,11 +3585,13 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 320. PCM - Công ty Cổ phần Vật liệu Xây dựng Bưu điện
-- **Mã cổ phiếu:** `PCM` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PCM` (Sàn UPCOM — 65/284 phiên có khớp lệnh, phiên khớp gần nhất 08/10/2026)
+- **Ngành nghề niêm yết:** Xây dựng / Sản xuất cột bê tông, ống nhựa và vật tư hạ tầng viễn thông; xây lắp và thiết kế công trình bưu chính viễn thông (các đơn vị: Xí nghiệp Nhựa, Bê tông 1, Bê tông 2, Xây lắp 1, Xây lắp 2, Thiết kế); Tập đoàn Bưu chính Viễn thông Việt Nam (VNPT) sở hữu 49%; 113 lao động ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-30/000000016053414_Bao_cao_thuong_nien_2025.pdf), trang 4 – 9)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **VLXD đại trà và xây lắp:** Sản phẩm chính là cột bê tông, ống nhựa và dịch vụ xây lắp hạ tầng, không có tài nguyên hay vị thế độc quyền; phải cạnh tranh đấu thầu với nhiều đơn vị cùng ngành.
+  - Kết quả kinh doanh (Tỷ VNĐ): doanh thu 2021 – 2025 lần lượt 51,2 / 70,6 / 68,2 / 78,9 / 99,3; LNST -1,4 / -0,8 / -10,0 / -9,0 / 1,6; ROE -2,2% / -1,4% / -18,4% / -20,1% / 3,8%. Nếu xét tiếp, mã cũng rớt Bước 4.
+  - Định giá: Giá 12.500 VNĐ/cp, vốn hóa ~50 tỷ VNĐ, P/B ~1,19x, P/E 2025 ~31,8x.
+- **Ngày Phân Tích:** 23/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 

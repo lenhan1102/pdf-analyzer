@@ -5871,38 +5871,83 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 296. PCF - Công ty cổ phần Cà Phê Petec
-- **Mã cổ phiếu:** `PCF` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nông nghiệp
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (1.3%, 0.3%, 1.0%, 0.3%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+- **Mã cổ phiếu:** `PCF` (Sàn UPCOM — diện cảnh báo; 216/284 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Nông nghiệp / Từng kinh doanh xuất khẩu cà phê nhân, nông sản và bán lẻ xăng dầu tại Lâm Đồng; công ty con của PEG (58,75%). **Từ 2025 tạm dừng kinh doanh nông sản và xăng dầu theo chủ trương ĐHĐCĐ, chỉ còn cho thuê tài sản; còn 2 lao động** ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-06/000000015855115_Baocaothuongnien_nam2025.pdf), trang 2, 6, 8)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 0,2 / 0,06 / 0,10 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ P/B 0,36 < 0,5 (thương mại nông sản, nay gần như ngừng hoạt động).
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
 
----
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 284,5 | 2,1% | 0,1 | 23,2 | 0,3% | -20,9 |
+  | 2022 | 229,1 | 3,1% | -2,2 | 21,0 | -9,9% | -1,5 |
+  | 2023 | 203,9 | 4,1% | 0,2 | 21,2 | 1,0% | 22,9 |
+  | 2024 | 26,6 | 10,0% | 0,1 | 21,3 | 0,3% | -5,5 |
+  | 2025 | 1,8 | 86,4% | 0,1 | 21,4 | 0,5% | -0,7 |
 
-### 297. PCG - Công ty Cổ phần Đầu tư và Phát triển Gas Đô Thị
-- **Mã cổ phiếu:** `PCG` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Năng lượng
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (2.4%, 2.3%, 0.6%, -5.0%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 1,0%; lỗ lũy kế 23,2 tỷ VNĐ trên vốn điều lệ 30 tỷ VNĐ; doanh thu 2025 chỉ 1,8 tỷ VNĐ (tiền cho thuê).
+  - > [!WARNING]
+    > **Kiểm toán ngoại trừ từ 3 năm liên tiếp trở lên:** Số dư thuế GTGT đầu vào chờ hoàn 6,06 tỷ VNĐ (~26% tổng tài sản) tồn tại từ năm 2013; Cục Thuế TP.HCM kết luận ngày 04/04/2024 công ty không đủ điều kiện hoàn thuế ([Giải trình ý kiến kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-01-29/000000015782906_Giai_trinh_loi_nhuan_va_y_kien_kiem_toan_ngoai_tru_nam_2025.pdf)). Cổ phiếu bị duy trì diện cảnh báo 02/2026.
+  - Định giá: Giá 2.600 VNĐ/cp, vốn hóa ~7,8 tỷ VNĐ, P/B ~0,36x, P/E 2025 ~77x.
+- **Ngày Phân Tích:** 23/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 298. PDC - Công ty cổ phần Du lịch Dầu khí Phương Đông
-- **Mã cổ phiếu:** `PDC` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
+- **Mã cổ phiếu:** `PDC` (Sàn UPCOM — 95/284 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Dịch vụ / Khách sạn, du lịch, cho thuê mặt bằng tại TP. Vinh, Nghệ An (tiền thân Khách sạn Phượng Hoàng, 1994); 120 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Khách sạn, du lịch.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 6,8 / 4,0 / 2,0 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Dịch vụ lưu trú; P/B 0,30 < 0,5.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 21,2 | -18,3% | -14,8 | 126,8 | -11,0% | -2,3 |
+  | 2022 | 49,5 | 30,7% | 4,9 | 131,7 | 3,8% | 1,2 |
+  | 2023 | 48,6 | 41,0% | 6,8 | 138,4 | 5,0% | 7,4 |
+  | 2024 | 47,3 | 35,4% | 4,0 | 142,5 | 2,9% | -1,7 |
+  | 2025 | 44,4 | 35,5% | 2,0 | 144,4 | 1,4% | 1,1 |
+  | 9T/2026 | 34,4 | 37,8% | 5,6 | 150,1 | — | — |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-6.1%, -11.7%, 4.9%, 2.8%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 5,0%; doanh thu ~45 – 50 tỷ VNĐ/năm trên tổng tài sản ~240 tỷ VNĐ, lỗ lũy kế 28,5 tỷ VNĐ cuối 2025. 9T/2026 LNST 5,6 tỷ VNĐ, ROE 12 tháng gần nhất ~2%.
+  - > [!WARNING]
+    > **Dự án chung với bên liên quan chưa thanh lý:** Kiểm toán IAV chấp nhận toàn phần nhưng nhấn mạnh hợp đồng hợp tác đầu tư số 607/PTC/HTĐT-2015 với Khách sạn Mường Thanh Cửa Đông – DNTN Xây dựng số 1 tỉnh Điện Biên (bên liên quan) để làm Dự án Khu phức hợp Chung cư – Khách sạn Cửa Đông (167 Nguyễn Phong Sắc, Vinh); công ty chỉ định thầu chính bên này thi công với tổng giá trị 77,7 + 46,5 tỷ VNĐ, đến nay chưa thanh lý ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-31/000000016049260_VI_BaoCaoTaiChinh_Kiemtoan_2025.pdf), trang 4 – 5). LNST sau kiểm toán 2025 thấp hơn số tự lập 3,18 tỷ VNĐ do bổ sung dự phòng, đánh giá lại tài sản hư hỏng sau bão ([Giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-08-26/000000016796732_VI_GiaitrinhLienquanDenBCTC__Kiemtoan_2025..pdf)).
+  - Định giá: Giá 3.000 VNĐ/cp, vốn hóa ~45 tỷ VNĐ, P/B ~0,30x (BVPS 30/09/2026 ~10.007 VNĐ/cp), P/E 2025 ~22,7x.
+- **Ngày Phân Tích:** 23/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 299. PEG - Tổng Công ty Thương mại Kỹ thuật và Đầu tư - CTCP
-- **Mã cổ phiếu:** `PEG` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Năng lượng
+- **Mã cổ phiếu:** `PEG` (Sàn UPCOM — diện cảnh báo; 223/284 phiên có khớp lệnh, khối lượng rất nhỏ)
+- **Ngành nghề niêm yết:** Năng lượng / Bán buôn, bán lẻ xăng dầu và cho thuê kho (PETEC): 4 kho xăng dầu tổng sức chứa 140.000 m³ (Hải Phòng, Đà Nẵng, Cái Mép, Vĩnh Long), 42 cửa hàng xăng dầu; công ty con của Tổng Công ty Dầu Việt Nam (PVOIL), 3 người đại diện vốn PVOIL nắm ~246,4 triệu cp (~99%); 508 lao động ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-10/000000015864384_EN_AnnualReport_2025.pdfKy.pdf), trang 3 – 9)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST cổ đông mẹ 2023 – 2025 lần lượt -3,7 / -35,1 / 0,1 tỷ VNĐ (chỉ lỗ 2 năm).
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass (ranh giới). Sở hữu hệ thống kho đầu mối, nhưng hoạt động trong hệ thống PVOIL, biên gộp chỉ 3 – 5%, gần với nhóm phân phối HFC, COM.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 3.806,9 | 5,2% | 13,6 | 693,0 | 2,0% | 22,6 |
+  | 2022 | 7.880,4 | 3,7% | 2,3 | 674,4 | 0,3% | 47,2 |
+  | 2023 | 7.578,4 | 3,1% | -3,7 | 670,6 | -0,5% | -45,2 |
+  | 2024 | 7.190,2 | 3,4% | -35,1 | 635,6 | -5,4% | -8,1 |
+  | 2025 | 5.452,4 | 4,7% | 0,1 | 635,7 | 0,0% | 39,2 |
+  | 9T/2026 | 8.348,9 | 3,4% | 17,3 | ~653 | — | — |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-15.0%, 2.0%, -0.6%, -5.4%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 cao nhất 2,0%: chi phí bán hàng 211 – 229 tỷ VNĐ/năm ăn gần hết lợi nhuận gộp. Sản lượng 2025 đạt 346.351 m³ (-19% so với 2024), trong đó bán lẻ qua cửa hàng chỉ 54.555 m³ (~16%).
+  - 9T/2026 doanh thu tăng mạnh (8.349 tỷ VNĐ) nhưng LNST cổ đông mẹ chỉ 17,3 tỷ VNĐ, ROE 12 tháng gần nhất ~2,7%.
+  - > [!WARNING]
+    > **Lỗ lũy kế lớn, vướng quyết toán cổ phần hóa:** Lỗ lũy kế 1.856,6 tỷ VNĐ trên vốn điều lệ 2.488,8 tỷ VNĐ. Cổ phiếu bị duy trì diện cảnh báo theo QĐ 96/QĐ-SGDHN ngày 09/02/2026; công ty giải trình khoản phải thu Petrovietnam 169,8 tỷ VNĐ (lỗ lũy kế tại thời điểm chuyển sang công ty cổ phần năm 2011) vẫn chưa được phê duyệt quyết toán ([Giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-11/000000015871793_EN_otherextraordinarydisclosureky.pdf)).
+  - Định giá: Giá 3.600 VNĐ/cp, vốn hóa ~896 tỷ VNĐ, P/B ~1,37x (BVPS 30/09/2026 ~2.624 VNĐ/cp), P/E 12 tháng gần nhất ~52x.
+- **Ngày Phân Tích:** 23/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

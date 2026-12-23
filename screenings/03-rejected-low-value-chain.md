@@ -699,3 +699,32 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
   - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
 - **Lý do bị loại:** Doanh thu chủ yếu là thương mại hạt nhựa, LPG biên gộp chỉ ~1%; phần sản xuất là bao bì PP đại trà quy mô nhỏ; P/B >= 0,5. Ghi chú: ROE 2025 đạt 10,4% nên mã sẽ qua Bước 4 nếu được xét tiếp. *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
 - **Ngày sàng lọc:** 2026-12-22
+
+---
+
+### 36. PCG - Công ty Cổ phần Đầu tư và Phát triển Gas Đô Thị
+- **Mã cổ phiếu:** `PCG` (Sàn UPCOM — **diện hạn chế giao dịch, chỉ giao dịch phiên thứ Sáu**; 48/284 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Năng lượng / Kinh doanh khí LPG, CNG cho khách hàng công nghiệp và dân dụng, lắp đặt hệ thống cấp gas; 49 lao động (công ty mẹ). Cổ đông lớn: bà Nguyễn Thanh Tú (Chủ tịch HĐQT) 37,43%, ông Zhu Zhilin 21,73%, ông Chen Qinghuang 9,33%; Giám đốc ông Lyu ZhiMing từ 29/08/2025
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Phân phối khí đốt.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 1,0 / -7,9 / -16,9 tỷ VNĐ (lỗ 2 năm, chưa đủ 3 năm).
+- **Vị thế chuỗi giá trị:**
+  - **Thương mại khí là chính:** Năm 2025 doanh thu bán hàng hóa 239,9 tỷ VNĐ (~96% doanh thu công ty mẹ), giá vốn hàng hóa 225,1 tỷ VNĐ; hợp đồng xây lắp 5,7 tỷ VNĐ, dịch vụ 3,0 tỷ VNĐ. Nguồn hàng mua từ các đầu mối LPG (Đại Hải Petrol, Venus Gas, Thăng Long LPG…), bán cho các nhà máy FDI ([BCTC riêng kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-03/000000016061353_EN_AuditedSeparateFinancialStatements.pdf), thuyết minh 16, 17, 24, 25).
+  - Biên gộp hợp nhất chỉ 5 – 8%, cùng tiền lệ phân phối LPG đại trà ASP, MTG đã rớt Bước 3.
+- **Kết quả kinh doanh hợp nhất (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 392,8 | 7,1% | 3,9 | 168,3 | 2,4% | 15,7 |
+  | 2022 | 421,0 | 5,4% | 0,1 | 168,2 | 0,1% | -9,5 |
+  | 2023 | 309,1 | 7,9% | 1,0 | 166,4 | 0,6% | 3,0 |
+  | 2024 | 347,5 | 5,5% | -7,9 | 158,5 | -4,8% | -5,3 |
+  | 2025 | 248,7 | 5,2% | -16,9 | 141,6 | -11,2% | -7,3 |
+  | 9T/2026 | 203,6 | 9,3% | 2,1 | 143,7 | — | — |
+
+- > [!CAUTION]
+  > **Tranh chấp điều hành, kiểm toán không chấp nhận toàn phần 2 năm liền:** Doanh thu 2025 giảm 28,5% "do ảnh hưởng của việc tranh chấp quyền điều hành doanh nghiệp hồi đầu năm"; dự phòng phải thu khó đòi tăng lên 6,1 tỷ VNĐ, dự phòng giảm giá tồn kho 5,6 tỷ VNĐ ([Giải trình KQKD 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-31/000000016063850_VI_GiaitrinhLoThayDoiLoinhuanHN.pdf)). Kiểm toán An Việt ngoại trừ BCTC 2025 vì không xác nhận được số dư đầu năm các khoản cho vay 8 tỷ VNĐ, lãi vay 0,785 tỷ VNĐ và phải thu khác ~11,8 tỷ VNĐ (công ty đã trích dự phòng 5,23 tỷ VNĐ và khởi kiện một số bên vay). Năm 2024 kiểm toán từ chối đưa ra ý kiến. HNX duy trì diện hạn chế giao dịch theo QĐ 386/QĐ-SGDHN tháng 04/2026 ([Quyết định](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-08/000000016111460_PCG_1.pdf)).
+- **Định giá P/B thực tế:** **~0,63 lần** (Giá 4.800 VNĐ/cp, phiên khớp gần nhất 18/12/2026, so với BVPS ~7.615 VNĐ/cp tại 30/09/2026); vốn hóa ~91 tỷ VNĐ; P/E không xác định (lỗ 2024 – 2025, LNST 12 tháng gần nhất -12,7 tỷ VNĐ).
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Thương mại LPG/CNG đại trà biên gộp 5 – 8%, không có hạ tầng độc quyền; P/B >= 0,5. Ghi chú: ROE 2021 – 2025 cũng đều < 10% nên mã vẫn rớt nếu xét tiếp Bước 4. *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
+- **Ngày sàng lọc:** 2026-12-23
