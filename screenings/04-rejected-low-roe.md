@@ -5952,11 +5952,28 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 300. PGB - Ngân hàng TMCP Thịnh vượng và Phát triển
-- **Mã cổ phiếu:** `PGB` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Tài chính
+- **Mã cổ phiếu:** `PGB` (Sàn UPCOM — 284/284 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Tài chính / Ngân hàng thương mại quy mô nhỏ (PGBank, tiền thân Ngân hàng TMCP Nông thôn Đồng Tháp Mười, 1993); 1.926 lao động
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 280 / 340 / 581 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Ngân hàng thương mại.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4 (sát ngưỡng năm 2025).**
+
+  | Năm | Tổng tài sản | LNST | Vốn CSH cuối kỳ | ROE (bình quân) |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 40.521 | 258 | 4.181 | 6,4% |
+  | 2022 | 48.991 | 404 | 4.585 | 9,2% |
+  | 2023 | 55.491 | 280 | 4.864 | 5,9% |
+  | 2024 | 73.015 | 340 | 5.166 | 6,8% |
+  | 2025 | 88.840 | 581 | 6.545 | 9,9% |
+  | 9T/2026 | 92.637 | 503 | 8.364 | — |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (4.3%, 6.2%, 8.8%, 0.0%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ 5,9% đến 9,9%; năm 2025 đạt 9,92% (LNST 580,9 tỷ VNĐ / vốn CSH bình quân 5.856 tỷ VNĐ), chỉ thiếu ~0,1 điểm %.
+  - Vốn CSH tăng nhanh nhờ phát hành thêm: vốn điều lệ tăng từ 4.200 tỷ VNĐ (2024) lên 7.327 tỷ VNĐ (30/09/2026); năm 2026 tiếp tục chào bán cổ phiếu cho cổ đông hiện hữu ([BCTC Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-22/000000016954890_EN_FinancialStatements_Q3_2026.pdf)). ROE 12 tháng gần nhất ~9,3%.
+  - Định giá: Giá 9.400 VNĐ/cp, vốn hóa ~6.887 tỷ VNĐ (732,7 triệu cp), P/B ~0,82x (BVPS 30/09/2026 ~11.416 VNĐ/cp), P/E 12 tháng gần nhất ~10,0x.
+- **Ngày Phân Tích:** 23/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 

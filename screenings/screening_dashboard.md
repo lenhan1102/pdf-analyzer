@@ -16,7 +16,7 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,217 / 1,641** mã (**74.16%** — Đã rà soát chi tiết đến mã `PEG`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,222 / 1,641** mã (**74.47%** — Đã rà soát chi tiết đến mã `PHP`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **44** mã (2.68%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **36** mã (2.19%)
@@ -1264,6 +1264,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1215 | **PCM** | Công ty Cổ phần Vật liệu Xây dựng Bưu điện | VLXD & xây lắp viễn thông | ❌ Loại (VLXD đại trà & xây lắp) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 1216 | **PDC** | Công ty cổ phần Du lịch Dầu khí Phương Đông | Khách sạn, du lịch | ✅ Pass | ✅ Pass (LNST 6.8 / 4.0 / 2.0 tỷ) | ✅ Pass (P/B 0.30) | ❌ Loại (ROE tối đa 5.0%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 1217 | **PEG** | Tổng Công ty Thương mại Kỹ thuật và Đầu tư - CTCP | Kinh doanh xăng dầu | ✅ Pass | ✅ Pass (LNST mẹ -3.7 / -35.1 / 0.1 tỷ) | ✅ Pass (ranh giới: kho đầu mối, biên 3-5%) | ❌ Loại (ROE tối đa 2.0%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1218 | **PEQ** | Công ty cổ phần Thiết bị Xăng dầu Petrolimex | Thiết bị & bán lẻ xăng dầu | ✅ Pass | ✅ Pass (LNST 15.1 / 19.9 / 19.9 tỷ) | ✅ Pass (ranh giới: độc quyền TATSUNO, ~70% DT bán lẻ xăng dầu) | ✅ Pass (ROE > 16% cả 5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1219 | **PFL** | Công ty cổ phần Dầu khí Đông Đô | Xây lắp & BĐS | ❌ Loại (Xây lắp, BĐS dân dụng) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1220 | **PGB** | Ngân hàng TMCP Thịnh vượng và Phát triển | Ngân hàng | ✅ Pass | ✅ Pass (LNST 280 / 340 / 581 tỷ) | ✅ Pass | ❌ Loại (ROE tối đa 9.92%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1221 | **PHH** | Công ty Cổ phần Hồng Hà Việt Nam | Xây dựng & BĐS | ❌ Loại (Xây dựng, BĐS dân dụng) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1222 | **PHP** | Công ty cổ phần Cảng Hải Phòng | Cảng biển | ✅ Pass | ✅ Pass (LNST mẹ 567 / 807 / 823 tỷ) | ✅ Pass (Hạ tầng cảng biển) | ✅ Pass (ROE > 11% cả 5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 

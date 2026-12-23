@@ -3596,20 +3596,27 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 321. PFL - Công ty cổ phần Dầu khí Đông Đô
-- **Mã cổ phiếu:** `PFL` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PFL` (Sàn UPCOM — diện cảnh báo; 284/284 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây dựng & Bất động sản / Xây lắp, tổng thầu EPC công trình công nghiệp, dân dụng, hạ tầng và kinh doanh bất động sản (tiền thân CTCP Bất động sản Tài chính Dầu khí Việt Nam, 2007); thuộc Tổng Công ty CP Xây lắp Dầu khí Việt Nam (PVC); 56 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Doanh nghiệp xây lắp và bất động sản dân dụng:** Chi phí dở dang cuối 2025 gồm các công trình Nhiệt điện Thái Bình 2, Nhiệt điện Sông Hậu 1 và Chung cư Trần Anh – Long An, chưa quyết toán xong ([Giải trình ý kiến kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-31/000000016067944_VI_CV_73_1_y_kien_kiem_toan.pdf)).
+  - Kiểm toán ngoại trừ nhiều năm liên tiếp (công nợ chưa đối chiếu, tồn đọng lịch sử, cổ tức năm 2011 chưa chi trả); HNX duy trì diện cảnh báo theo QĐ 307/QĐ-SGDHN ngày 01/04/2026 ([Giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-16/000000016151065_VI_Giai_trinh_kiem_toan.pdf)).
+  - Kết quả kinh doanh (Tỷ VNĐ): doanh thu 2021 – 2025 lần lượt 137,2 / 37,0 / 19,8 / 76,4 / 133,9; LNST 1,1 / 1,9 / -5,4 / 0,4 / 7,4; ROE 0,5% / 0,8% / -2,4% / 0,2% / 3,3% (cũng rớt Bước 4). Lỗ lũy kế 288,8 tỷ VNĐ trên vốn điều lệ 500 tỷ VNĐ.
+  - Định giá: Giá 1.300 VNĐ/cp, vốn hóa ~65 tỷ VNĐ, P/B ~0,28x.
+- **Ngày Phân Tích:** 23/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
 ### 322. PHH - Công ty Cổ phần Hồng Hà Việt Nam
-- **Mã cổ phiếu:** `PHH` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PHH` (Sàn UPCOM — **diện hạn chế giao dịch**; chỉ 15/284 phiên có khớp lệnh, phiên gần nhất 18/09/2026)
+- **Ngành nghề niêm yết:** Xây dựng & Bất động sản / Xây dựng dân dụng, công nghiệp, hạ tầng và kinh doanh bất động sản (tiền thân Công ty Xây dựng Hồng Hà, 1993; dự án Hồng Hà Eco City, khu biệt thự Quảng An…); 100 lao động
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Xây dựng và bất động sản dân dụng**, ngoài vòng tròn năng lực. Hoạt động gần như ngừng: doanh thu từ 507,3 tỷ VNĐ (2020) còn 0,8 tỷ VNĐ (2024) và 18,0 tỷ VNĐ (2025).
+  - > [!CAUTION]
+    > **Kiểm toán từ chối cho ý kiến BCTC 2025:** HNX duy trì diện hạn chế giao dịch theo QĐ 161/QĐ-SGDHN ngày 13/03/2026. Các vấn đề gồm khoản thanh toán 77,0 tỷ VNĐ theo hợp đồng chuyển nhượng vốn năm 2010 với một cá nhân (còn 32,5 tỷ VNĐ ghi nhận là chi phí trả trước dài hạn), phải thu 11,3 tỷ VNĐ chưa đối chiếu được, khoản đầu tư vào CTCP Kinh doanh Tổng hợp Việt Lào chưa có BCTC 2025 ([Giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-30/000000016058083_VI_CBTTkhac.pdf)).
+  - LNST 2025 38,4 tỷ VNĐ (ROE ~15,8%) dù lợi nhuận gộp âm 41,1 tỷ VNĐ: lợi nhuận đến từ doanh thu tài chính 86,0 tỷ VNĐ khi khoản đầu tư liên kết giảm từ 165,5 xuống 9,2 tỷ VNĐ, là thu nhập không thường xuyên.
+  - Định giá: Giá 3.900 VNĐ/cp, vốn hóa ~78 tỷ VNĐ, P/B ~0,30x.
+- **Ngày Phân Tích:** 23/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 

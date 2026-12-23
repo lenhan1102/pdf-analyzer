@@ -15644,3 +15644,71 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - **Phụ thuộc bên liên quan:** Năm 2025 mua 749,9 tỷ VNĐ hàng hóa, dịch vụ từ Công ty TNHH Hóa chất Đức Giang Lào Cai (~51% giá vốn) và bán lại 163,7 tỷ VNĐ cho đơn vị này.
 - **Hành động tiếp theo:** Theo dõi kết luận điều tra, ý kiến kiểm toán BCTC 2026 và việc cổ phiếu ra khỏi diện hạn chế giao dịch, cảnh báo.
 - **Ngày tốt nghiệp phễu:** 2026-12-22
+
+---
+
+### 481. PEQ - Công ty cổ phần Thiết bị Xăng dầu Petrolimex
+- **Mã cổ phiếu:** `PEQ` (Sàn UPCOM — 132/284 phiên có khớp lệnh, bình quân ~500 cp/phiên; thanh khoản rất thấp)
+- **Ngành nghề niêm yết:** Năng lượng / Đại diện phân phối chính thức và duy nhất cột bơm TATSUNO (Nhật Bản) tại Việt Nam, Nhà máy Thiết bị điện tử xăng dầu Petrolimex; cung cấp vật tư, thiết bị, dịch vụ bảo trì cho hệ thống xăng dầu; nhận nhượng quyền bán lẻ xăng dầu của Petrolimex Hà Nội, Petrolimex Sài Gòn. Tổng Công ty Xây lắp và Thương mại Petrolimex sở hữu 50,49%; 200 lao động ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-03/000000015915934_BC_thuong_nien_nam_2025.pdf), trang 2 – 5)
+- **Luận điểm cốt lõi:**
+  - **ROE ổn định 16 – 20% cả 5 năm** với vốn điều lệ chỉ 49,7 tỷ VNĐ, capex thấp; chia cổ tức tiền mặt 25% năm 2025 (12,4 tỷ VNĐ).
+  - **Khách hàng ổn định trong hệ thống Petrolimex:** năm 2025 bán 1.394 cột bơm (127% kế hoạch); doanh thu với các đơn vị Petrolimex 283,7 tỷ VNĐ.
+  - **Định giá:** P/E ~11,2x, P/B ~2,10x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 707,9 | 13,6% | 15,7 | 87,7 | 18,2% | 22,3 |
+  | 2022 | 1.161,6 | 9,6% | 17,0 | 92,2 | 18,9% | 0,8 |
+  | 2023 | 1.093,5 | 11,5% | 15,1 | 93,6 | 16,3% | 33,2 |
+  | 2024 | 1.320,3 | 12,3% | 19,9 | 101,3 | 20,4% | 18,4 |
+  | 2025 | 1.238,6 | 13,5% | 19,9 | 104,8 | 19,3% | 56,4 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~11,2x** (EPS 2025 công ty công bố 3.961 VNĐ/cp sau trích quỹ; công ty chưa công bố BCTC quý sau Q1/2025 trên Finfo).
+  - **P/B:** **~2,10x** (Giá 44.300 VNĐ/cp, phiên khớp gần nhất 07/12/2026, so với BVPS ~21.099 VNĐ/cp cuối 2025); vốn hóa ~220 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Thiết bị và dịch vụ ngành xăng dầu.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 15,1 / 19,9 / 19,9 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn (ranh giới): Quyền phân phối độc quyền cột bơm TATSUNO và dịch vụ bảo trì cho hệ thống ~2.800 cửa hàng Petrolimex tạo lợi thế chuyển đổi; tuy nhiên phần lớn doanh thu là bán lẻ xăng dầu (xem rủi ro).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE > 16% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Doanh thu chủ yếu là bán lẻ xăng dầu biên mỏng:** Năm 2025 bán 42.863 m³ xăng dầu; mua xăng dầu từ các đơn vị Petrolimex ~727 tỷ VNĐ ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-26/000000015901035_BCTC_da_kiem_toan_nam_2025.pdf), thuyết minh 6.1, 7.1). Ước tính bán lẻ xăng dầu chiếm ~70% doanh thu, nên phần lớn lợi nhuận gộp (167,1 tỷ VNĐ) đến từ thiết bị và dịch vụ. BCTC không công bố doanh thu, biên gộp theo mảng.
+  - **Phụ thuộc Petrolimex:** Vừa là khách hàng thiết bị chính, vừa là nguồn cung xăng dầu và cổ đông chi phối.
+- **Hành động tiếp theo:** Theo dõi tỷ trọng doanh thu cột bơm, dịch vụ so với bán lẻ xăng dầu và thanh khoản cổ phiếu.
+- **Ngày tốt nghiệp phễu:** 2026-12-23
+
+---
+
+### 482. PHP - Công ty cổ phần Cảng Hải Phòng
+- **Mã cổ phiếu:** `PHP` (Sàn UPCOM — 284/284 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Công nghiệp / Khai thác cảng biển: bốc xếp hàng hóa, cho thuê kho bãi, lai dắt hỗ trợ tàu; 3 khu cảng chính Hoàng Diệu, Chùa Vẽ, Tân Vũ; dẫn đầu thị phần khu vực phía Bắc; 2.304 lao động
+- **Luận điểm cốt lõi:**
+  - **ROE ổn định 11,8 – 15,3% cả 5 năm** (vốn CSH cổ đông mẹ), biên gộp tăng từ 36,5% (2021) lên 46,8% (2025); CFO dương mọi năm.
+  - **Tăng trưởng mạnh 2026:** 9T/2026 LNST cổ đông mẹ 1.141 tỷ VNĐ (+92% so với 9T/2025: 595,9 tỷ VNĐ), nhờ doanh thu hoạt động chính tăng và lãi từ công ty liên doanh, liên kết ([Giải trình KQKD Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-11-02/000000016994483_EN_ExplanationsRelatingToFSs_Q3_2026.pdf)).
+  - **Định giá:** P/E ~9,4x (12 tháng gần nhất), P/B ~1,91x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cổ đông mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 2.284,6 | 36,5% | 556,9 | 4.275,1 | 13,5% | 575,9 |
+  | 2022 | 2.349,5 | 36,0% | 576,2 | 4.642,4 | 12,9% | 387,3 |
+  | 2023 | 2.156,4 | 35,1% | 567,2 | 4.987,0 | 11,8% | 743,3 |
+  | 2024 | 2.595,5 | 38,1% | 807,4 | 5.555,6 | 15,3% | 1.455,8 |
+  | 2025 | 2.730,3 | 46,8% | 823,2 | 6.025,3 | 14,2% | 596,4 |
+  | 9T/2026 | 2.624,9 | 54,3% | 1.141,2 | 6.734,8 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~9,4x** theo LNST cổ đông mẹ 12 tháng gần nhất (Q4/2025 – Q3/2026: 1.368,5 tỷ VNĐ, EPS ~4.186 VNĐ/cp trên 327,0 triệu cp); P/E 2025 ~15,6x.
+  - **P/B:** **~1,91x** (Giá 39.300 VNĐ/cp ngày 23/12/2026 so với BVPS ~20.598 VNĐ/cp tại 30/09/2026); vốn hóa ~12.850 tỷ VNĐ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Hạ tầng cảng biển.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST cổ đông mẹ 2023 – 2025 lần lượt 567,2 / 807,4 / 823,2 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu, khai thác cảng biển nước sâu, tài sản hạ tầng khó thay thế.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE > 10% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - **Chu kỳ đầu tư lớn:** Capex 2023 – 2025 lần lượt 1.705 / 1.625 / 2.607 tỷ VNĐ; vay dài hạn tăng từ 485 lên 1.747 tỷ VNĐ năm 2025. Hiệu quả đầu tư sẽ quyết định ROE các năm tới.
+  - **Thu nhập khác không thường xuyên:** Năm 2024 thu nhập khác thuần 249,9 tỷ VNĐ; Q3/2025 công ty mẹ ghi nhận 234,79 tỷ VNĐ thu nhập khác từ đánh giá lại tài sản góp vốn. Loại các khoản này, ROE 2021 – 2023 vẫn > 10%.
+- **Hành động tiếp theo:** Theo dõi tiến độ, hiệu quả các bến mới và sản lượng hàng qua cảng.
+- **Ngày tốt nghiệp phễu:** 2026-12-23
