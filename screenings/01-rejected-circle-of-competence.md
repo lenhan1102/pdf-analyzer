@@ -3621,11 +3621,13 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 323. PLA - Công ty cổ phần Đầu tư Dịch vụ Hạ tầng Xăng Dầu
-- **Mã cổ phiếu:** `PLA` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PLA` (Sàn UPCOM — 138/284 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Bất động sản & Xây dựng / Kinh doanh, cho thuê văn phòng (A2 Ngọc Khánh, 549 Nguyễn Văn Cừ, 775 Giải Phóng – Hà Nội), cho thuê cơ sở hạ tầng xăng dầu, tư vấn thiết kế, kiểm định xây dựng (công ty con CTCP Tư vấn Thiết kế Xây dựng Petrolimex, 63%), đại lý xăng dầu. Tổng Công ty Xây lắp và Thương mại Petrolimex (PGCC) sở hữu 51%; 55 lao động ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-31/000000016069186_Bao_cao_thuong_nien_2025_PLAND_dakyso.pdf), trang 2 – 6)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Bất động sản cho thuê văn phòng và tư vấn xây dựng**, không có TTTM hay tài sản độc quyền; ngoài vòng tròn năng lực.
+  - Kết quả kinh doanh (Tỷ VNĐ): doanh thu 2021 – 2025 lần lượt 53,3 / 49,9 / 54,7 / 54,4 / 46,4; LNST cổ đông mẹ 1,2 / 0,5 / -0,3 / -0,5 / 0,3; ROE 1,2% / 0,5% / -0,4% / -0,5% / 0,3% (cũng rớt Bước 4). Lỗ lũy kế 16,1 tỷ VNĐ trên vốn điều lệ 100 tỷ VNĐ; chi phí quản lý 14 tỷ VNĐ/năm ăn gần hết lợi nhuận gộp.
+  - Định giá: Giá 5.000 VNĐ/cp, vốn hóa ~50 tỷ VNĐ, P/B ~0,51x, P/E 2025 ~164x.
+- **Ngày Phân Tích:** 23/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 

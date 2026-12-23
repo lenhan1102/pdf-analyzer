@@ -5977,24 +5977,6 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 301. PHS - Công ty Cổ phần Chứng khoán Phú Hưng
-- **Mã cổ phiếu:** `PHS` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Tài chính
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (2.8%, 0.0%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
-### 302. PIV - Công ty Cổ phần PIV
-- **Mã cổ phiếu:** `PIV` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Dịch vụ
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-0.9%, -0.8%, -201.0%, -57.7%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 303. PMT - Công ty cổ phần Viễn thông TELVINA Việt Nam
 - **Mã cổ phiếu:** `PMT` (Sàn UPCOM)
 - **Ngành nghề niêm yết:** Công nghệ

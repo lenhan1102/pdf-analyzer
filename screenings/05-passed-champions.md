@@ -15712,3 +15712,110 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - **Thu nhập khác không thường xuyên:** Năm 2024 thu nhập khác thuần 249,9 tỷ VNĐ; Q3/2025 công ty mẹ ghi nhận 234,79 tỷ VNĐ thu nhập khác từ đánh giá lại tài sản góp vốn. Loại các khoản này, ROE 2021 – 2023 vẫn > 10%.
 - **Hành động tiếp theo:** Theo dõi tiến độ, hiệu quả các bến mới và sản lượng hàng qua cảng.
 - **Ngày tốt nghiệp phễu:** 2026-12-23
+
+---
+
+### 483. PHS - Công ty Cổ phần Chứng khoán Phú Hưng
+- **Mã cổ phiếu:** `PHS` (Sàn UPCOM — 124/284 phiên có khớp lệnh, bình quân ~1.600 cp/phiên; thanh khoản thấp)
+- **Ngành nghề niêm yết:** Tài chính / Công ty chứng khoán: môi giới, cho vay ký quỹ, tự doanh, tư vấn tài chính doanh nghiệp (tiền thân Chứng khoán Âu Lạc, 2006); cổ đông chiến lược Đài Loan CX Technology; thị phần môi giới phái sinh 2025 xếp thứ 10 (2,02%); 382 lao động, 6 chi nhánh
+- **Luận điểm cốt lõi:**
+  - **Qua Bước 4 ở mức tối thiểu:** Chỉ năm 2021 (năm thị trường bùng nổ) đạt ROE 10,8% (LNST 140,9 tỷ VNĐ / vốn CSH bình quân 1.299 tỷ VNĐ); 2022 – 2025 ROE chỉ 0,0 – 4,4%.
+  - **Mở rộng cho vay ký quỹ:** Dư nợ cho vay 4.053,6 tỷ VNĐ tại 30/09/2026, tài trợ bằng vay ngắn hạn 3.042,9 tỷ VNĐ ([BCTC Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-21/000000016948194_VI_BaoCaoTaiChinh_Q3_2026_signed.pdf)).
+  - **Định giá:** P/E ~39x (12 tháng gần nhất; ~20,8x theo LNST 2025), P/B ~0,92x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu hoạt động | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 493,6 | 140,9 | 1.604,7 | 10,8% | -1.786,0 |
+  | 2022 | 535,6 | 60,0 | 1.597,4 | 3,7% | 895,1 |
+  | 2023 | 559,0 | 44,6 | 1.612,0 | 2,8% | -621,9 |
+  | 2024 | 483,2 | 0,1 | 2.067,1 | 0,0% | 96,2 |
+  | 2025 | 619,2 | 93,3 | 2.140,4 | 4,4% | -1.285,3 |
+  | 9T/2026 | 520,9 | 27,8 | 2.108,2 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~39x** theo LNST 12 tháng gần nhất (Q4/2025 – Q3/2026: 49,4 tỷ VNĐ); P/E 2025 ~20,8x.
+  - **P/B:** **~0,92x** (Giá 9.700 VNĐ/cp, phiên khớp gần nhất 14/12/2026, so với BVPS ~10.541 VNĐ/cp tại 30/09/2026 trên 200,0 triệu cp); vốn hóa ~1.940 tỷ VNĐ trước đợt phát hành riêng lẻ.
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Dịch vụ chứng khoán.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 44,6 / 0,1 / 93,3 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Công ty chứng khoán có giấy phép đầy đủ nghiệp vụ.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn tối thiểu: ROE 2021 10,8% (1/5 năm), cùng tiền lệ AGR, MRF.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Hiệu quả vốn thấp kéo dài:** ROE 2022 – 2025 < 4,5%; 9T/2026 LNST chỉ 27,8 tỷ VNĐ (ROE 12 tháng gần nhất ~2,3%). Lợi nhuận phụ thuộc biên lãi cho vay ký quỹ và kết quả tự doanh; năm 2024 gần như hòa vốn.
+  - **Phát hành riêng lẻ chưa ghi tăng vốn:** Tháng 8/2026 công ty hoàn tất chào bán cổ phiếu riêng lẻ, CX Technology (VN) trở thành cổ đông lớn từ 18/08/2026 ([CBTT kết quả chào bán](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-08-28/000000016812445_VI_CBTTkhac_signed.pdf)). Tại 30/09/2026 khoản phải trả khác tăng lên 509,4 tỷ VNĐ (đầu năm 3,9 tỷ VNĐ), nhiều khả năng là tiền thu từ đợt chào bán chờ ghi tăng vốn; ngày 16/12/2026 có quyết định chấp thuận đăng ký giao dịch bổ sung. Vốn CSH tăng thêm sẽ tiếp tục kéo ROE xuống nếu lợi nhuận không tăng tương ứng.
+  - **Đòn bẩy:** Nợ vay ngắn hạn 3.042,9 tỷ VNĐ ~1,4 lần vốn CSH; CFO âm 3/5 năm do mở rộng cho vay ký quỹ.
+- **Hành động tiếp theo:** Xét lại khi có BCTC 2026; nếu ROE 2026 tiếp tục < 10% thì 2021 sẽ rơi khỏi cửa sổ 5 năm và mã sẽ rớt Bước 4.
+- **Ngày tốt nghiệp phễu:** 2026-12-23
+
+---
+
+### 484. PIS - Tổng Công ty Pisico Bình Định - CTCP
+- **Mã cổ phiếu:** `PIS` (Sàn UPCOM — 63/284 phiên có khớp lệnh, bình quân ~530 cp/phiên; thanh khoản rất thấp)
+- **Ngành nghề niêm yết:** Lâm nghiệp & chế biến gỗ / Trồng, khai thác rừng (năm 2025 chăm sóc 3.734,6 ha, trồng mới 1.176,8 ha theo hợp đồng với QPFL), kinh doanh dăm gỗ (Công ty TNHH NLG Quy Nhơn, doanh thu 244,7 tỷ VNĐ), chế biến đồ gỗ nội thất xuất khẩu (Xí nghiệp Chế biến lâm sản Xuất khẩu, Thành Tâm, Pisico Hà Thanh), hạ tầng cụm công nghiệp Cát Nhơn, trồng cao su tại Lào (BIDINA), truyền hình cáp Quy Nhơn. Một cổ đông tổ chức sở hữu 87,625% (24,097 triệu cp); 234 lao động công ty mẹ ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-13/000000016132057_VI_BaoCaoThuongNien_2025.pdf), trang 6 – 12)
+- **Luận điểm cốt lõi:**
+  - **Chuỗi khép kín rừng trồng – dăm gỗ – đồ gỗ**, cùng mô hình FRC, VIF đã qua Bước 3; có thêm thu nhập ổn định từ cho thuê hạ tầng cụm công nghiệp và công ty liên kết.
+  - **ROE ≥ 10% ở 2022 – 2024:** năm 2022 đạt 11,6% (không có thu nhập bất thường lớn); 2023 – 2024 cao hơn nhưng có khoản đột biến (xem rủi ro).
+  - **Định giá rẻ:** P/E ~8,2x (12 tháng gần nhất), P/B ~0,78x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cổ đông mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 473,1 | 12,8% | 30,5 | 325,5 | 9,2% | 36,4 |
+  | 2022 | 602,9 | 13,4% | 36,3 | 297,8 | 11,6% | 15,3 |
+  | 2023 | 564,6 | 12,6% | 65,0 | 295,2 | 21,9% | -84,7 |
+  | 2024 | 461,5 | 14,6% | 54,3 | 343,4 | 17,0% | -64,4 |
+  | 2025 | 390,0 | 19,1% | 27,7 | 342,3 | 8,1% | -30,7 |
+  | 9T/2026 | 373,0 | — | 14,5 | 353,3 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~8,2x** theo LNST cổ đông mẹ 12 tháng gần nhất (Q4/2025 – Q3/2026: 33,7 tỷ VNĐ); P/E 2025 ~9,9x.
+  - **P/B:** **~0,78x** (Giá 10.000 VNĐ/cp, phiên khớp gần nhất 09/12/2026, so với BVPS ~12.847 VNĐ/cp tại 30/09/2026); vốn hóa ~275 tỷ VNĐ (27,5 triệu cp).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Lâm nghiệp, chế biến gỗ (có dự án nhà ở xã hội và khu dân cư nhưng chưa phải mảng chính).
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST cổ đông mẹ 2023 – 2025 lần lượt 65,0 / 54,3 / 27,7 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Chủ động vùng nguyên liệu rừng trồng, chuỗi khép kín đến chế biến (tiền lệ FRC, VIF).
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2022 – 2024 ≥ 10% (3/5 năm).
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Dòng tiền kinh doanh âm 3 năm liền trong khi có lãi:** CFO 2023 – 2025 lần lượt -84,7 / -64,4 / -30,7 tỷ VNĐ; vay ngắn hạn tăng từ 68,6 tỷ VNĐ (2021) lên 164,6 tỷ VNĐ (2025).
+  - **Lợi nhuận 2023 – 2024 có khoản đột biến:** Lãi từ công ty liên doanh, liên kết năm 2023 đạt 47,4 tỷ VNĐ (các năm khác 9,5 – 17,7 tỷ VNĐ); thu nhập khác thuần năm 2024 30,9 tỷ VNĐ. ROE 2025 giảm còn 8,1%, 12 tháng gần nhất ~9,7%.
+  - **Mảng đồ gỗ xuất khẩu yếu:** Báo cáo thường niên thừa nhận xí nghiệp chế biến đồ gỗ "hiệu quả thấp, chưa hoàn thành kế hoạch" do chiến tranh thương mại, hàng tồn kho cao; bão Kalmaegi (11/2025) gây thiệt hại tài sản, rừng trồng.
+  - **Sở hữu tập trung, thanh khoản rất thấp:** Một cổ đông tổ chức nắm 87,6%.
+- **Hành động tiếp theo:** Theo dõi CFO, tỷ trọng doanh thu dăm gỗ so với đồ gỗ và tiến độ các dự án bất động sản (nhà ở xã hội, khu dân cư Ánh Việt).
+- **Ngày tốt nghiệp phễu:** 2026-12-23
+
+---
+
+### 485. PJS - Công ty cổ phần Cấp nước Phú Hòa Tân
+- **Mã cổ phiếu:** `PJS` (Sàn UPCOM — 58/284 phiên có khớp lệnh, bình quân ~250 cp/phiên; thanh khoản rất thấp)
+- **Ngành nghề niêm yết:** Tiện ích / Đơn vị duy nhất cung cấp nước sạch khu vực Quận 10, Quận 11 và phường Phú Trung (Tân Phú) cũ, TP.HCM; mua sỉ nước sạch từ Tổng Công ty Cấp nước Sài Gòn (SAWACO), quản lý mạng lưới phân phối. Vốn Nhà nước 70,39%; 222 lao động. Kiểm toán Chuẩn Việt (Vietvalues) chấp nhận toàn phần BCTC 2025 ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-09/000000015947075_BCTC_Dakiemtoan_Nam_2025_signed.pdf), trang 2, 6 – 7)
+- **Luận điểm cốt lõi:**
+  - **Độc quyền tự nhiên mạng lưới cấp nước nội đô**, cùng mô hình CLW, BTW, GDW, TDW, NBW đã vào File 5.
+  - **ROE ~15% ổn định 2023 – 2025**, biên gộp tăng từ 34,8% (2021) lên 42,5% (2025); không vay nợ.
+  - **Định giá:** P/E ~13,8x, P/B ~2,09x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 335,1 | 34,8% | 14,9 | 133,9 | 11,4% | -5,3 |
+  | 2022 | 374,0 | 37,5% | 11,8 | 125,5 | 9,1% | 57,3 |
+  | 2023 | 407,2 | 42,8% | 19,6 | 133,3 | 15,1% | 44,9 |
+  | 2024 | 415,9 | 43,5% | 21,4 | 142,3 | 15,5% | 48,2 |
+  | 2025 | 401,9 | 42,5% | 21,6 | 143,1 | 15,1% | 2,7 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~13,8x** (EPS 2025 ~2.400 VNĐ/cp; công ty không công bố BCTC quý 2026 trên Finfo).
+  - **P/B:** **~2,09x** (Giá 33.200 VNĐ/cp, phiên khớp gần nhất 10/12/2026, so với BVPS ~15.895 VNĐ/cp cuối 2025); vốn hóa ~299 tỷ VNĐ (9 triệu cp).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Tiện ích cấp nước.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 19,6 / 21,4 / 21,6 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu, vận hành mạng lưới phân phối nước độc quyền theo địa bàn.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE 2023 – 2025 > 15%.
+- **Rủi ro cần theo dõi:**
+  - **CFO 2025 chỉ 2,7 tỷ VNĐ** so với LNST 21,6 tỷ VNĐ (các năm 2022 – 2024 đạt 45 – 57 tỷ VNĐ); tiền và đầu tư ngắn hạn giảm từ 109,1 xuống 66,0 tỷ VNĐ.
+  - **Tăng trưởng thấp, giá nước do UBND TP.HCM quy định:** Doanh thu 2025 giảm 3,4%; capex thay thế mạng lưới tăng lên 40 – 48 tỷ VNĐ/năm giai đoạn 2024 – 2025.
+  - **Thanh khoản rất thấp:** Nhà nước nắm 70,39%.
+- **Hành động tiếp theo:** Theo dõi CFO năm 2026 và tỷ lệ thất thoát nước.
+- **Ngày tốt nghiệp phễu:** 2026-12-23

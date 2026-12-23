@@ -728,3 +728,32 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
   - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
 - **Lý do bị loại:** Thương mại LPG/CNG đại trà biên gộp 5 – 8%, không có hạ tầng độc quyền; P/B >= 0,5. Ghi chú: ROE 2021 – 2025 cũng đều < 10% nên mã vẫn rớt nếu xét tiếp Bước 4. *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
 - **Ngày sàng lọc:** 2026-12-23
+
+---
+
+### 37. PIV - Công ty Cổ phần PIV
+- **Mã cổ phiếu:** `PIV` (Sàn UPCOM — **diện cảnh báo** theo QĐ 295/QĐ-SGDHN ngày 01/04/2026; 284/284 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Thương mại & dịch vụ / Tiền thân CTCP Tư vấn Dịch vụ Tài sản Bất động sản Điện lực Dầu khí Việt Nam (2008), từng xây lắp, thẩm định giá. Theo BCTC 2025, ngành nghề kinh doanh chính là kinh doanh vật liệu xây dựng, giấy Kraft và kinh doanh chứng khoán; Q3/2026 doanh thu đến từ dịch vụ tư vấn, tổ chức sự kiện. HĐQT, Ban Giám đốc thay mới tháng 11/2025; 14 lao động ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-27/000000016042906_VI_BaoCaoTaiChinh_Kiemtoan_2025.pdf), trang 2 – 3; [Giải trình KQKD Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-21/000000016957974_EN_ExplanationsRelatingtoFS_Quarter3.pdf))
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Không còn hoạt động xây lắp; hiện là thương mại, dịch vụ.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt -5,6 / -1,0 / 6,9 tỷ VNĐ (lỗ 2 năm, chưa đủ 3 năm).
+- **Vị thế chuỗi giá trị:**
+  - **Thương mại hàng hóa không có giá trị gia tăng:** Năm 2025 doanh thu bán hàng hóa 3,25 tỷ VNĐ, lợi nhuận gộp chỉ 87 triệu VNĐ (2,7%). Lợi nhuận 2025 đến từ 7,83 tỷ VNĐ lãi kinh doanh chứng khoán ([BCTC kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-27/000000016042906_VI_BaoCaoTaiChinh_Kiemtoan_2025.pdf), trang 11, 31).
+  - Không có tài sản, thương hiệu hay hạ tầng tạo lợi thế; cùng tiền lệ các công ty thương mại COM, CMV, HFC đã rớt Bước 3.
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 0,0 | — | -1,1 | 151,4 | -0,7% | 24,5 |
+  | 2022 | 0,2 | 5,0% | -143,1 | 8,3 | -179,1% | -0,6 |
+  | 2023 | 6,4 | 7,5% | -5,6 | 2,8 | -100,2% | 1,4 |
+  | 2024 | 1,6 | 3,5% | -1,0 | 1,8 | -44,8% | -1,1 |
+  | 2025 | 3,3 | 2,7% | 6,9 | 8,6 | 132,4% | 7,4 |
+  | 9T/2026 | 8,9 | — | 6,3 | 14,9 | — | — |
+
+- > [!CAUTION]
+  > **Vốn chủ sở hữu gần như bị xóa sạch:** Năm 2022 công ty lỗ 143,1 tỷ VNĐ khi xóa khoản đầu tư liên kết 156,6 tỷ VNĐ; lỗ lũy kế 164,8 tỷ VNĐ trên vốn điều lệ 173,2 tỷ VNĐ. Kiểm toán AASCS chấp nhận toàn phần BCTC 2025 nhưng nhấn mạnh yếu tố không chắc chắn trọng yếu về khả năng hoạt động liên tục. HNX đưa cổ phiếu vào diện cảnh báo do vốn CSH không đáp ứng điều kiện của Luật Chứng khoán ([Giải trình](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-08/000000016116000_EN_ExplanationOfTheCauseOfWarningStatus.pdf)).
+- **Định giá P/B thực tế:** **~5,6 lần** (Giá 4.800 VNĐ/cp ngày 23/12/2026 so với BVPS ~862 VNĐ/cp tại 30/09/2026; cuối 2025 ~9,6 lần); vốn hóa ~83 tỷ VNĐ; P/E 12 tháng gần nhất ~6,0x (LNST 13,8 tỷ VNĐ, chủ yếu từ lãi tài chính).
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Thương mại hàng hóa biên gộp ~0, không có lợi thế cạnh tranh; P/B >= 0,5. Ghi chú: ROE 2025 132,4% chỉ do vốn CSH quá nhỏ và lãi chứng khoán không thường xuyên, không phản ánh hiệu quả kinh doanh. *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
+- **Ngày sàng lọc:** 2026-12-23
