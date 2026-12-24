@@ -757,3 +757,55 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ ba: 
   - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
 - **Lý do bị loại:** Thương mại hàng hóa biên gộp ~0, không có lợi thế cạnh tranh; P/B >= 0,5. Ghi chú: ROE 2025 132,4% chỉ do vốn CSH quá nhỏ và lãi chứng khoán không thường xuyên, không phản ánh hiệu quả kinh doanh. *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
 - **Ngày sàng lọc:** 2026-12-23
+
+---
+
+### 38. PND - Công ty Cổ phần Xăng dầu Dầu khí Nam Định
+- **Mã cổ phiếu:** `PND` (Sàn UPCOM — 151/285 phiên có khớp lệnh, bình quân ~750 cp/phiên)
+- **Ngành nghề niêm yết:** Năng lượng / Bán buôn, bán lẻ xăng dầu thương hiệu PVOIL tại Ninh Bình, Nam Định, Hà Nam cũ (đơn vị thành viên của Tổng công ty Dầu Việt Nam); gồm chi nhánh Hà Nam, Ninh Bình, kho trung chuyển sản phẩm dầu khí và hệ thống cửa hàng xăng dầu; sản lượng 2025 đạt 204.722 m³; ~273 lao động ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-13/000000015876371_CBTT_Bao_cao_thuong_nien_nam_2025.daky.pdf), trang 2 – 4)
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Phân phối nhiên liệu.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 6,6 / 1,6 / 1,0 tỷ VNĐ.
+- **Vị thế chuỗi giá trị:**
+  - **Đại lý phân phối xăng dầu ở khâu cuối chuỗi:** Nguồn hàng, giá bán và chiết khấu do đầu mối PVOIL và Nhà nước điều hành; biên gộp chỉ **2,9% – 5,3%** (2021 – 2025), lợi nhuận từ hoạt động kinh doanh năm 2025 âm 0,6 tỷ VNĐ, LNTT 1,04 tỷ VNĐ trên doanh thu 3.188,5 tỷ VNĐ.
+  - Không sở hữu tổng kho đầu mối như PPY (kho cảng Vũng Rô); cùng nhóm với HFC, COM, CMV đã rớt Bước 3.
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.365,8 | 5,3% | 4,5 | 31,2 | 15,7% | 5,6 |
+  | 2022 | 2.654,0 | 3,1% | 4,2 | 35,4 | 12,6% | -3,4 |
+  | 2023 | 2.932,7 | 3,3% | 6,6 | 42,0 | 17,0% | -39,3 |
+  | 2024 | 2.888,6 | 2,9% | 1,6 | 43,6 | 3,6% | 49,3 |
+  | 2025 | 3.188,5 | 3,0% | 1,0 | 44,6 | 2,4% | -2,0 |
+
+  - ROE 2021 – 2023 trên 10% chỉ vì vốn CSH nhỏ sau khoản lỗ 45,6 tỷ VNĐ năm 2020; lỗ lũy kế còn 28,7 tỷ VNĐ trên vốn điều lệ 66,7 tỷ VNĐ.
+- **Định giá P/B thực tế:** **~1,15 lần** (Giá 7.700 VNĐ/cp ngày 24/12/2026 so với BVPS ~6.693 VNĐ/cp cuối 2025); vốn hóa ~51 tỷ VNĐ; P/E 2025 ~49x.
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Bán lẻ xăng dầu biên gộp ~3%, không có lợi thế cạnh tranh; P/B >= 0,5. *(Hiệu đính chuyển từ File 5 sang Bước 3, tiền lệ HFC.)*
+- **Ngày sàng lọc:** 2026-12-24
+
+---
+
+### 39. POB - Công ty Cổ phần Xăng dầu Dầu khí Thái Bình
+- **Mã cổ phiếu:** `POB` (Sàn UPCOM — chỉ 25/285 phiên có khớp lệnh, thường ~100 cp/phiên)
+- **Ngành nghề niêm yết:** Năng lượng / Kinh doanh, vận chuyển xăng dầu, cho thuê kho, pha chế xăng E5 tại Thái Bình, Hưng Yên (PVOIL Hưng Yên). 29 cửa hàng xăng dầu, 01 chi nhánh và 01 kho trung chuyển sức chứa 6.000 m³; sản lượng 2025 đạt 170,47 nghìn m³; 178 lao động. Cổ đông: Tổng công ty Dầu Việt Nam 68%, CTCP Chứng khoán Smartinvest 14,68%, Ngân hàng TM TNHH MTV Việt Nam Hiện đại 11% ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-04/000000015925128_bc_thuong_nien_2025.pdf), trang 2 – 8)
+- **Bước 1 (Vòng tròn năng lực):** ✅ Pass. Phân phối nhiên liệu.
+- **Bước 2 (Lợi nhuận 3 năm):** ✅ Pass. LNST 2023 – 2025 lần lượt 3,4 / 1,4 / 0,4 tỷ VNĐ.
+- **Vị thế chuỗi giá trị:**
+  - **Đại lý phân phối xăng dầu ở khâu cuối chuỗi:** Biên gộp **2,5% – 4,7%** (2021 – 2025); năm 2025 LNTT chỉ 0,6 tỷ VNĐ trên doanh thu 2.641,2 tỷ VNĐ (đạt 15% kế hoạch). Kho trung chuyển 6.000 m³ chỉ phục vụ hệ thống bán lẻ, không phải tổng kho đầu mối như PPY; cùng tiền lệ HFC, COM, CMV.
+- **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC năm qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 978,5 | 4,7% | 2,7 | 111,9 | 2,4% | 4,9 |
+  | 2022 | 2.038,3 | 2,7% | 2,8 | 113,2 | 2,5% | 8,5 |
+  | 2023 | 2.216,5 | 2,7% | 3,4 | 113,6 | 3,0% | 2,7 |
+  | 2024 | 2.410,6 | 2,5% | 1,4 | 112,3 | 1,2% | 0,5 |
+  | 2025 | 2.641,2 | 2,5% | 0,4 | 112,0 | 0,4% | 12,5 |
+
+- **Định giá P/B thực tế:** **~7,7 lần** (Giá 79.200 VNĐ/cp ngày 24/12/2026 so với BVPS ~10.277 VNĐ/cp cuối 2025); vốn hóa ~863 tỷ VNĐ; P/E 2025 hơn 2.000x. Giá tăng từ 30.000 lên 79.200 VNĐ/cp trong tháng 12/2026 với khối lượng ~100 cp/phiên, không phản ánh giá trị doanh nghiệp.
+  - Điều kiện ngoại lệ giữ lại: Định giá phải siêu rẻ với P/B < 0.5.
+  - Thực tế: P/B >= 0.5, **KHÔNG** đáp ứng tiêu chuẩn ngoại lệ.
+- **Lý do bị loại:** Bán lẻ xăng dầu biên gộp ~2,5%, không có lợi thế cạnh tranh; P/B >= 0,5. Cũng rớt Bước 4 (ROE 2021 – 2025 ≤ 3,0%). *(Hiệu đính chuyển từ Bước 4 sang Bước 3.)*
+- **Ngày sàng lọc:** 2026-12-24

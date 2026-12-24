@@ -3644,11 +3644,13 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 325. PNT - Công ty cổ phần Kỹ thuật Xây dựng Phú Nhuận
-- **Mã cổ phiếu:** `PNT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PNT` (Sàn UPCOM — 72/285 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Bất động sản & Xây dựng / Đầu tư, kinh doanh dự án bất động sản (khu dân cư Rạch Miễu, 127 Trần Huy Liệu, Villa Park), thiết kế và thi công xây lắp hạ tầng kỹ thuật (Trung tâm Xây dựng Vĩnh Tiến, Trung tâm thiết kế An Gia, sàn giao dịch bất động sản Phúc Lộc); ~23 lao động ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-25/000000016033985_BAO_CAO_THUONG_NIEN_2025_PNT.pdf))
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Bất động sản nhà ở và xây lắp**, ngoài vòng tròn năng lực.
+  - Kết quả kinh doanh (Tỷ VNĐ): doanh thu 2021 – 2025 lần lượt 29,5 / 16,3 / 15,9 / 45,5 / 26,0; LNST 6,9 / 0,4 / 2,7 / 7,4 / 6,9; ROE 5,0% / 0,3% / 2,1% / 5,6% / 5,1% (cũng rớt Bước 4). Phải thu 93,9 tỷ VNĐ và hàng tồn kho 38,0 tỷ VNĐ chiếm ~63% tổng tài sản.
+  - Định giá: Giá 7.400 VNĐ/cp, vốn hóa ~69 tỷ VNĐ, P/B ~0,50x, P/E 2025 ~9,9x.
+- **Ngày Phân Tích:** 24/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 

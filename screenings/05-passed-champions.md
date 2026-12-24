@@ -15893,3 +15893,74 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - **Chia cổ tức vượt lợi nhuận năm 2025:** Trả 150 tỷ VNĐ so với LNST 119,1 tỷ VNĐ, vốn CSH giảm từ 622,1 xuống 579,3 tỷ VNĐ.
 - **Hành động tiếp theo:** Theo dõi sản lượng nước thương phẩm và tỷ lệ thất thoát năm 2026.
 - **Ngày tốt nghiệp phễu:** 2026-12-24
+
+---
+
+### 488. PNG - Công ty cổ phần Thương mại Phú Nhuận
+- **Mã cổ phiếu:** `PNG` (Sàn UPCOM — 65/285 phiên có khớp lệnh, bình quân ~290 cp/phiên; thanh khoản rất thấp)
+- **Ngành nghề niêm yết:** Dịch vụ nhà hàng & cho thuê bất động sản / Doanh thu 2025 đạt 91,1 tỷ VNĐ, gồm kinh doanh nhà hàng, tiệc cưới 64,0 tỷ VNĐ (Nhà hàng Hoa Viên Trí Kỳ 55,4 tỷ VNĐ, Trung tâm Tiệc cưới Hội nghị Phú Nhuận 8,6 tỷ VNĐ) và cho thuê bất động sản 27,2 tỷ VNĐ (văn phòng Tòa nhà Phú Nhuận Plaza 15,8 tỷ VNĐ, mặt bằng 11,4 tỷ VNĐ). Công ty con CTCP Việt Mỹ (55%, chế biến nông sản tại Đồng Tháp, gần như không hoạt động); 52 lao động ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-08/000000016114903_PNG_BaoCaoThuongNien_Nam_2025.pdf), trang 3, 7 – 13)
+- **Luận điểm cốt lõi:**
+  - **Mảng nhà hàng, tiệc cưới chiếm ~70% doanh thu**, có thương hiệu riêng (Hoa Viên Trí Kỳ); phần cho thuê văn phòng, mặt bằng tạo dòng thu ổn định.
+  - **Tái cấu trúc thành công:** Từ lỗ lũy kế -55,8 tỷ VNĐ (2019) đã xóa hết lỗ năm 2024; biên gộp tăng từ 29,5% (2021) lên 43 – 56% (2022 – 2025); vay nợ gần như bằng 0 đến 2024; chia cổ tức tiền mặt trở lại năm 2025.
+  - **ROE 12,3 – 26,4% suốt 2021 – 2025.**
+  - **Định giá:** P/E ~17,2x, P/B ~2,82x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cổ đông mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 103,0 | 29,5% | 8,0 | 68,7 | 12,3% | -3,7 |
+  | 2022 | 118,6 | 49,4% | 20,8 | 89,0 | 26,4% | 37,2 |
+  | 2023 | 98,5 | 56,3% | 24,2 | 107,6 | 24,6% | 16,1 |
+  | 2024 | 94,2 | 45,6% | 23,6 | 129,9 | 19,8% | 24,4 |
+  | 2025 | 91,1 | 43,4% | 23,4 | 143,2 | 17,2% | 18,5 |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~17,2x** (EPS 2025 ~2.603 VNĐ/cp; Finfo không có BCTC quý 2026).
+  - **P/B:** **~2,82x** (Giá 44.800 VNĐ/cp, phiên khớp gần nhất 11/12/2026, so với BVPS ~15.910 VNĐ/cp cuối 2025); vốn hóa ~403 tỷ VNĐ (9,0 triệu cp).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Mảng chính là dịch vụ nhà hàng, tiệc cưới; cho thuê bất động sản chiếm ~30% doanh thu.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST cổ đông mẹ 2023 – 2025 lần lượt 24,2 / 23,6 / 23,4 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Tự vận hành nhà hàng, trung tâm tiệc cưới mang thương hiệu riêng.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 12,3% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Dịch chuyển sang bất động sản cho thuê:** Công ty đang làm chủ đầu tư dự án Tòa nhà Văn phòng – Thương mại – Dịch vụ 168 Hoàng Văn Thụ (2 hầm + 12 tầng, 6.788 m² sàn, tổng mức đầu tư 119,3 tỷ VNĐ ~83% vốn CSH). Khi đưa vào khai thác, tỷ trọng cho thuê văn phòng sẽ tăng mạnh — cần xét lại Bước 1 (tiền lệ PLA, MA1).
+  - **Doanh thu giảm dần:** 2025 giảm 3,3% và chỉ đạt 86% kế hoạch; mảng nhà hàng chịu cạnh tranh và sức mua yếu.
+  - **Thanh khoản rất thấp**; vay ngắn hạn xuất hiện trở lại (13,4 tỷ VNĐ cuối 2025).
+- **Hành động tiếp theo:** Xét lại phân loại khi dự án 168 Hoàng Văn Thụ hoàn thành.
+- **Ngày tốt nghiệp phễu:** 2026-12-24
+
+---
+
+### 489. PNP - Công ty cổ phần Tân Cảng - Phú Hữu
+- **Mã cổ phiếu:** `PNP` (Sàn UPCOM — 150/285 phiên có khớp lệnh, bình quân ~660 cp/phiên)
+- **Ngành nghề niêm yết:** Cảng biển & logistics / Khai thác cảng Tân Cảng – Phú Hữu (TP. Thủ Đức, TP.HCM): 24 ha, cầu cảng 320 m tiếp nhận tàu 36.000 DWT; bốc xếp, lưu bãi container, kho bãi, phối hợp với Tổng công ty Tân Cảng Sài Gòn khai thác hàng container xuất nhập khẩu. Cổ đông sáng lập gồm Cảng Bến Nghé, Tổng công ty Tân Cảng Sài Gòn và CTCP Đầu tư Container Saigon. Năm 2025 doanh thu kinh doanh cơ sở hạ tầng 130,4 tỷ VNĐ (36,5%), dịch vụ 222,3 tỷ VNĐ (62,2%) ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-25/000000016034328_VI_BaoCaoThuongNien_2025.pdf), trang 5 – 9)
+- **Luận điểm cốt lõi:**
+  - **Sở hữu hạ tầng cảng trong quy hoạch nhóm cảng biển số 5**, "cánh tay nối dài" của Cát Lái; quy hoạch cho phép mở rộng thêm 220 m cầu cảng.
+  - **ROE ổn định 18,4 – 19,1%** giai đoạn 2021 – 2025; vay dài hạn giảm từ 109,6 tỷ VNĐ (2019) xuống 27,5 tỷ VNĐ (2025).
+  - **Cổ tức tiền mặt đều đặn** ~25,8 tỷ VNĐ/năm (16% mệnh giá).
+  - **Định giá rẻ:** P/E ~6,6x, P/B ~1,22x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 328,7 | 24,4% | 40,4 | 211,9 | 19,0% | 83,1 |
+  | 2022 | 339,9 | 24,4% | 41,0 | 218,0 | 19,1% | 78,6 |
+  | 2023 | 345,2 | 22,7% | 41,3 | 223,5 | 18,7% | 88,0 |
+  | 2024 | 356,5 | 22,6% | 42,0 | 230,0 | 18,5% | -21,7 |
+  | 2025 | 352,7 | 25,8% | 43,0 | 236,0 | 18,4% | 176,7 |
+  | 9T/2026 | 264,9 | 24,7% | 33,4 | 237,9 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~6,6x** theo LNST 12 tháng gần nhất (Q4/2025 – Q3/2026: 44,2 tỷ VNĐ); P/E 2025 ~6,7x.
+  - **P/B:** **~1,22x** (Giá 18.000 VNĐ/cp ngày 24/12/2026, so với BVPS ~14.776 VNĐ/cp tại 30/09/2026 — [BCTC Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-22/000000016953330_VI_BaoCaoTaiChinh_Q3_2026.pdf)); vốn hóa ~290 tỷ VNĐ (16,1 triệu cp).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Hạ tầng cảng biển.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 41,3 / 42,0 / 43,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu, khai thác cầu cảng và bãi container.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE > 18% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - **Tăng trưởng gần như bằng 0:** Doanh thu đi ngang ~330 – 357 tỷ VNĐ từ 2019; năm 2025 doanh thu chỉ đạt 97,9% kế hoạch. Cảng nằm sâu trong sông, giới hạn tàu 36.000 DWT, cạnh tranh với Cát Lái và cụm cảng Cái Mép.
+  - **Phụ thuộc Tân Cảng Sài Gòn:** Nguồn hàng container chủ yếu qua hợp tác với Tổng công ty Tân Cảng Sài Gòn; CFO biến động mạnh theo công nợ với đối tác (2024: -21,7 tỷ VNĐ khi phải thu tăng lên 118,8 tỷ VNĐ; 2025: 176,7 tỷ VNĐ).
+- **Hành động tiếp theo:** Theo dõi tiến độ mở rộng 220 m cầu cảng và đường Nguyễn Duy Trinh kết nối cảng.
+- **Ngày tốt nghiệp phễu:** 2026-12-24

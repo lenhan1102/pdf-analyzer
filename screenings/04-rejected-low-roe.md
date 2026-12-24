@@ -6002,15 +6002,6 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 304. POB - Công ty Cổ phần Xăng dầu Dầu khí Thái Bình
-- **Mã cổ phiếu:** `POB` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Năng lượng
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (-0.7%, 2.4%, 3.1%, 1.2%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 305. POM - Công ty Cổ phần Thép Pomina
 - **Mã cổ phiếu:** `POM` (Sàn UPCOM)
 - **Ngành nghề niêm yết:** Nguyên vật liệu
