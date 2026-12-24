@@ -11,17 +11,17 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 427
     "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 44
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 37
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 435
-    "🏆 Đạt Chuẩn File 5" : 698
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 436
+    "🏆 Đạt Chuẩn File 5" : 697
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,227 / 1,641** mã (**74.77%** — Đã rà soát chi tiết đến mã `PLA`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,232 / 1,641** mã (**75.08%** — Đã rà soát chi tiết đến mã `PMW`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **44** mã (2.68%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **37** mã (2.25%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **435** mã (26.51%)
-- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **698** mã (42.54%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **436** mã (26.57%)
+- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **697** mã (42.47%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
 ---
@@ -36,8 +36,8 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **427** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **44** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **37** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **435** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
-| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **698** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **436** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **697** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
 
@@ -1274,6 +1274,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1225 | **PIV** | Công ty Cổ phần PIV | Thương mại & dịch vụ | ✅ Pass | ✅ Pass (LNST -5.6 / -1.0 / 6.9 tỷ) | ❌ Loại (Thương mại biên gộp ~0, P/B 5.6 >= 0.5) | — | Dừng ở Bước 3 | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
 | 1226 | **PJS** | Công ty cổ phần Cấp nước Phú Hòa Tân | Cấp nước | ✅ Pass | ✅ Pass (LNST 19.6 / 21.4 / 21.6 tỷ) | ✅ Pass (Độc quyền mạng lưới cấp nước) | ✅ Pass (ROE > 15% 2023-2025) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1227 | **PLA** | Công ty cổ phần Đầu tư Dịch vụ Hạ tầng Xăng Dầu | BĐS cho thuê & tư vấn xây dựng | ❌ Loại (BĐS cho thuê, tư vấn xây dựng) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1228 | **PLE** | CTCP Tư vấn Xây dựng Petrolimex | Tư vấn xây dựng & EPC | ❌ Loại (Tư vấn thiết kế, giám sát xây dựng, EPC) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1229 | **PLO** | Công ty Cổ phần Kho Vận Petec | Logistics, cho thuê kho | ✅ Pass | ✅ Pass (LNST FY2023-FY2025: 15.0 / 4.4 / 4.7 tỷ) | ✅ Pass (Kho bãi trong KCN) | ✅ Pass (ROE FY2024-FY2025 >= 10%) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1230 | **PMJ** | Công ty cổ phần Vật tư Bưu điện | Thương mại thiết bị viễn thông | ✅ Pass | ✅ Pass (LNST -3.8 / 2.3 / 0.05 tỷ) | ✅ Pass (Ngoại lệ P/B 0.40 < 0.5) | ❌ Loại (ROE 2021-2025 <= 5.8%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1231 | **PMT** | Công ty cổ phần Viễn thông TELVINA Việt Nam | Sản xuất cáp quang | ✅ Pass | ✅ Pass (LNST 0.5 / -3.5 / 2.4 tỷ) | ✅ Pass | ❌ Loại (ROE 2021-2025 <= 3.9%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1232 | **PMW** | Công ty cổ phần Cấp nước Phú Mỹ | Cấp nước | ✅ Pass | ✅ Pass (LNST 97.0 / 98.8 / 119.1 tỷ) | ✅ Pass (Độc quyền cấp nước theo địa bàn) | ✅ Pass (ROE 14.5-19.8% cả 5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 ---
 

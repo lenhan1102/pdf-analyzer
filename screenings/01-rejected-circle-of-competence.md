@@ -3632,11 +3632,14 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 324. PLE - CTCP Tư vấn Xây dựng Petrolimex
-- **Mã cổ phiếu:** `PLE` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PLE` (Sàn UPCOM — **diện cảnh báo** theo quyết định HNX công bố 30/03/2026; chỉ 5/285 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Xây dựng / Tư vấn lập dự án, khảo sát, thiết kế, giám sát công trình xăng dầu, khí (kho xăng dầu, cửa hàng xăng dầu, nhà máy dầu nhờn, nhựa đường); đang mở rộng sang tổng thầu EPC và mua sắm thiết bị. Tổng Công ty Xây lắp và Thương mại Petrolimex (PGCC) sở hữu 51%; vốn điều lệ 12,15 tỷ VNĐ; 76 lao động ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-19/000000016008028_BAO_CAO_THUONG_NIEN_NAM_2025__ban_ky_so.pdf), trang 2 – 5)
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Tư vấn thiết kế, giám sát xây dựng và tổng thầu EPC**, cùng nhóm với PLA, Lilama và các nhà thầu EPC đã rớt Bước 1; doanh thu phụ thuộc kế hoạch đầu tư của Petrolimex, biến động mạnh theo dự án (2023: 27,9 tỷ VNĐ; 2024: 175,1 tỷ VNĐ; 2025: 67,0 tỷ VNĐ).
+  - Kết quả kinh doanh (Tỷ VNĐ): LNST 2021 – 2025 lần lượt 1,2 / 1,6 / 0,2 / 1,4 / 1,9; ROE 5,5% / 7,7% / 1,1% / 6,7% / 9,1% (cũng rớt Bước 4); CFO âm 4 năm liền 2022 – 2025.
+  - Cổ phiếu bị đưa vào diện cảnh báo vì vốn điều lệ 12,15 tỷ VNĐ không đáp ứng mức tối thiểu theo Luật Chứng khoán sửa đổi ([CBTT](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-09/000000016124046_Cong_bo_thong_tin_bat_thuongda_gop_1_ban_ky_so.pdf)).
+  - Định giá: Giá 34.500 VNĐ/cp (phiên khớp gần nhất 26/10/2026), vốn hóa ~42 tỷ VNĐ, P/B ~1,95x, P/E 2025 ~21,9x.
+- **Ngày Phân Tích:** 24/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 

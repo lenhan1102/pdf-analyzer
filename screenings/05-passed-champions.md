@@ -15819,3 +15819,77 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - **Thanh khoản rất thấp:** Nhà nước nắm 70,39%.
 - **Hành động tiếp theo:** Theo dõi CFO năm 2026 và tỷ lệ thất thoát nước.
 - **Ngày tốt nghiệp phễu:** 2026-12-23
+
+---
+
+### 486. PLO - Công ty Cổ phần Kho Vận Petec
+- **Mã cổ phiếu:** `PLO` (Sàn UPCOM — **diện cảnh báo** từ 04/06/2026; 96/285 phiên có khớp lệnh, bình quân ~1.360 cp/phiên)
+- **Ngành nghề niêm yết:** Logistics / Cho thuê kho bãi, dịch vụ hỗ trợ vận tải và kinh doanh xăng dầu, hàng hóa. Hệ thống kho ~150.000 m² tại KCN Nam Tân Uyên (TP.HCM, Bình Dương cũ); khách thuê gồm GRS Logistics, GR8 Logistics, Dass Tech... Năm tài chính kết thúc 31/03. Cổ đông: Tổng Công ty Thương mại Kỹ thuật và Đầu tư - CTCP (Petec) 28,1%, CTCP Bất động sản và Kỹ thuật Xăng dầu (Petec Land) 11,1%, Ngân hàng Vikki 7,5%. Kiểm toán AASCS ([BCTC kiểm toán năm tài chính 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-05-28/000000016409744_Bao_cao_tai_chinh_nam_2025_sign.pdf), trang 3 – 12, 35 – 38)
+- **Luận điểm cốt lõi:**
+  - **Lợi nhuận đến từ cho thuê kho trong KCN:** Năm tài chính 2025 (04/2025 – 03/2026), doanh thu dịch vụ cho thuê kho, phụ trợ kho 20,9 tỷ VNĐ, lợi nhuận gộp 10,5 tỷ VNĐ (biên ~50%); mảng bán hàng hóa 20,8 tỷ VNĐ chỉ lãi gộp 3,4 tỷ VNĐ.
+  - **Đã trả gần hết nợ vay:** Vay ngắn hạn giảm từ 32,8 tỷ VNĐ (03/2020) về 0; vốn CSH từ âm 11,0 tỷ VNĐ trở lại dương 18,6 tỷ VNĐ (31/03/2026).
+  - **ROE cao do vốn CSH nhỏ:** ROE năm tài chính 2024 – 2025 lần lượt 35,5% và 28,8% trên lợi nhuận kinh doanh cốt lõi.
+  - **Định giá:** P/E ~6,2x, P/B ~1,58x.
+- **Số liệu tài chính (Tỷ VNĐ — năm tài chính kết thúc 31/03 năm sau; nguồn: VNDirect Finfo & BCTC kiểm toán):**
+
+  | Năm tài chính | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 (đến 03/2022) | 82,3 | 13,7% | 2,6 | -7,1 | n/a (vốn CSH âm) | 1,5 |
+  | 2022 (đến 03/2023) | 94,0 | 12,5% | 2,4 | -4,7 | n/a (vốn CSH âm) | 3,3 |
+  | 2023 (đến 03/2024) | 66,2 | 18,9% | 15,0 | 10,3 | n/a (*) | -1,4 |
+  | 2024 (đến 03/2025) | 66,2 | 20,9% | 4,4 | 14,2 | 35,5% | 2,7 |
+  | 2025 (đến 03/2026) | 41,7 | 33,5% | 4,7 | 18,6 | 28,8% | 5,9 |
+
+  (*) Năm tài chính 2023 có thu nhập khác 17,5 tỷ VNĐ không thường xuyên, vốn CSH bình quân chỉ ~2,8 tỷ VNĐ nên không tính ROE.
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~6,2x** (EPS năm tài chính 2025: 657 VNĐ/cp).
+  - **P/B:** **~1,58x** (Giá 4.100 VNĐ/cp, phiên khớp gần nhất 25/11/2026, so với BVPS ~2.591 VNĐ/cp tại 31/03/2026); vốn hóa ~29,5 tỷ VNĐ (7,19 triệu cp).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Hạ tầng kho bãi logistics trong KCN.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST năm tài chính 2023 – 2025 lần lượt 15,0 / 4,4 / 4,7 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu, khai thác hệ thống kho trong KCN; lợi nhuận gộp chủ yếu từ cho thuê kho.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE năm tài chính 2024 – 2025 ≥ 10% (2/5 năm).
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Vốn CSH bị bào mòn, cổ phiếu trong diện cảnh báo:** Lỗ lũy kế 55,2 tỷ VNĐ trên vốn góp 71,9 tỷ VNĐ; vốn CSH 18,6 tỷ VNĐ. HNX đưa PLO vào diện cảnh báo từ 04/06/2026 vì vốn chủ sở hữu trên BCTC kiểm toán năm tài chính 2025 không đáp ứng điều kiện của Luật Chứng khoán sửa đổi ([Quyết định HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-06-02/000000016429419_719qd_0001.pdf)). ROE cao chủ yếu do mẫu số nhỏ, không phản ánh lợi thế cạnh tranh; lợi nhuận tuyệt đối chỉ ~4,7 tỷ VNĐ/năm.
+  - **Quy mô rất nhỏ, doanh thu giảm:** Doanh thu năm tài chính 2025 giảm 37% do mảng bán hàng hóa giảm từ 45,9 xuống 20,8 tỷ VNĐ.
+  - **Thu nhập không thường xuyên năm tài chính 2023:** 17,5 tỷ VNĐ thu nhập khác giúp vốn CSH chuyển dương; không tính vào đánh giá ROE.
+- **Hành động tiếp theo:** Theo dõi phương án khắc phục diện cảnh báo, tỷ lệ lấp đầy kho và giá thuê.
+- **Ngày tốt nghiệp phễu:** 2026-12-24
+
+---
+
+### 487. PMW - Công ty cổ phần Cấp nước Phú Mỹ
+- **Mã cổ phiếu:** `PMW` (Sàn UPCOM — 129/285 phiên có khớp lệnh, bình quân ~1.670 cp/phiên)
+- **Ngành nghề niêm yết:** Tiện ích / Khai thác, xử lý và cung cấp nước sạch cho khu vực Phú Mỹ (Bà Rịa - Vũng Tàu cũ, nay TP.HCM), phục vụ sinh hoạt và các khu công nghiệp. Năm 2025 sản xuất 29,87 triệu m³, nước thương phẩm 29,10 triệu m³; 68 lao động. Sở hữu chéo trong nhóm cấp nước Bà Rịa - Vũng Tàu: CTCP Cấp nước Châu Đức nắm 40,48% PMW (PMW nắm 19,73% Châu Đức), CTCP Cấp nước Bà Rịa - Vũng Tàu nắm 16,69% (PMW nắm 5,07%) ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-25/000000015897982_Vi_BaoCaoThuongNien_2025.pdf), trang 1, 6 – 9)
+- **Luận điểm cốt lõi:**
+  - **Độc quyền cấp nước theo địa bàn khu công nghiệp Phú Mỹ:** Biên gộp ổn định 31 – 35%; CFO 2025 đạt 127,8 tỷ VNĐ, cao hơn LNST.
+  - **ROE 14,5 – 19,8% suốt 2021 – 2025:** Kể cả khi loại doanh thu tài chính (55,6 tỷ VNĐ năm 2025, nhiều khả năng chủ yếu là cổ tức từ khoản đầu tư vào Châu Đức, BWS), lợi nhuận từ bán nước vẫn đạt ROE ~11%.
+  - **Chia cổ tức tiền mặt cao:** 150 tỷ VNĐ năm 2025 (30% mệnh giá).
+  - **Định giá:** P/E ~14,1x (12 tháng gần nhất), P/B ~2,42x.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 333,5 | 32,7% | 77,6 | 506,2 | 15,8% | 110,6 |
+  | 2022 | 345,4 | 31,2% | 78,3 | 575,0 | 14,5% | 51,0 |
+  | 2023 | 341,8 | 31,9% | 97,0 | 585,1 | 16,7% | 85,5 |
+  | 2024 | 363,8 | 35,0% | 98,8 | 622,1 | 16,4% | 93,6 |
+  | 2025 | 355,5 | 33,9% | 119,1 | 579,3 | 19,8% | 127,8 |
+  | 9T/2026 | 294,1 | 36,5% | 75,0 | 649,7 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~14,1x** theo LNST 12 tháng gần nhất (Q4/2025 – Q3/2026: 111,1 tỷ VNĐ); P/E 2025 ~13,2x.
+  - **P/B:** **~2,42x** (Giá 31.400 VNĐ/cp ngày 24/12/2026, so với BVPS ~12.994 VNĐ/cp tại 30/09/2026 — [BCTC Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-10-22/000000016953923_VI_BaoCaoTaiChinh_Q3_2026.pdf)); vốn hóa ~1.570 tỷ VNĐ (50,0 triệu cp).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Tiện ích cấp nước.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 97,0 / 98,8 / 119,1 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Tự khai thác, xử lý và phân phối nước theo địa bàn.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 14,5% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - **Lợi nhuận 2025 phụ thuộc thu nhập tài chính:** Doanh thu tài chính 55,6 tỷ VNĐ (2024: 27,8 tỷ VNĐ). 9T/2026 LNST 75,0 tỷ VNĐ, thấp hơn cùng kỳ 2025 (83,0 tỷ VNĐ); kế hoạch 2026 LNST 101,6 tỷ VNĐ, sản lượng 28,84 triệu m³ (giảm so với 2025).
+  - **Sở hữu chéo trong nhóm cấp nước Bà Rịa - Vũng Tàu:** PMW và Châu Đức, BWS nắm cổ phần của nhau, cổ tức chảy vòng giữa các công ty; cần theo dõi giao dịch bên liên quan.
+  - **Chia cổ tức vượt lợi nhuận năm 2025:** Trả 150 tỷ VNĐ so với LNST 119,1 tỷ VNĐ, vốn CSH giảm từ 622,1 xuống 579,3 tỷ VNĐ.
+- **Hành động tiếp theo:** Theo dõi sản lượng nước thương phẩm và tỷ lệ thất thoát năm 2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-24

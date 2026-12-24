@@ -5978,11 +5978,27 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 303. PMT - Công ty cổ phần Viễn thông TELVINA Việt Nam
-- **Mã cổ phiếu:** `PMT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Công nghệ
+- **Mã cổ phiếu:** `PMT` (Sàn UPCOM — 44/285 phiên có khớp lệnh, phiên khớp gần nhất 01/10/2026)
+- **Ngành nghề niêm yết:** Công nghệ / Sản xuất cáp sợi quang, dây thông tin và vật liệu chuyên ngành viễn thông (nhà máy tại chi nhánh Bắc Ninh); khách hàng là VNPT, Viettel, Mobifone, FPT, SCTV. Tiền thân Nhà máy Vật liệu Bưu điện (1970); vốn điều lệ 50 tỷ VNĐ; 51 lao động bình quân ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-03-05/000000015939558_BC_va_CBTT_Bao_cao_thuong_nien_nam_2025.pdf), trang 4 – 12)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 0,5 / -3,5 / 2,4 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Tự sản xuất cáp quang.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 208,9 | 14,4% | 3,2 | 82,2 | 3,9% | 20,9 |
+  | 2022 | 192,0 | 11,9% | 1,2 | 80,2 | 1,4% | -14,0 |
+  | 2023 | 175,7 | 7,5% | 0,5 | 79,5 | 0,6% | 12,1 |
+  | 2024 | 176,1 | 6,4% | -3,5 | 75,5 | -4,5% | -11,9 |
+  | 2025 | 191,0 | 14,1% | 2,4 | 77,9 | 3,1% | -3,3 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (3.5%, 3.9%, 0.6%, -4.6%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ -4,5% đến 3,9%; biên gộp 6 – 14% do cạnh tranh giá trong đấu thầu của các nhà mạng và giá nguyên liệu sợi quang nhập khẩu.
+  - Q2 – Q3/2026 doanh thu tăng mạnh (108,1 và 99,3 tỷ VNĐ/quý) nhưng LNST chỉ 1,5 và 0,9 tỷ VNĐ; vay ngắn hạn tăng lên 41,4 tỷ VNĐ tại 30/09/2026.
+  - Định giá: Giá 8.500 VNĐ/cp, vốn hóa ~42,5 tỷ VNĐ (5 triệu cp), P/B ~0,54x (BVPS 30/09/2026 ~15.800 VNĐ/cp), P/E 2025 ~17,7x.
+- **Ngày Phân Tích:** 24/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
@@ -7344,3 +7360,29 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - 5 cổ đông lớn nắm 88,47% (28/10/2025), free-float rất thấp.
   - Định giá: Giá 11.700 VNĐ/cp, vốn hóa ~59 tỷ VNĐ, P/B ~1,06x, P/E ~13,9x (2025).
 - **Ngày Phân Tích:** 04/12/2026 (Hiệu đính phân loại lại từ File 5)
+
+---
+
+### 424. PMJ - Công ty cổ phần Vật tư Bưu điện
+- **Mã cổ phiếu:** `PMJ` (Sàn UPCOM — **diện cảnh báo** từ 10/04/2026; 92/285 phiên có khớp lệnh, bình quân ~770 cp/phiên)
+- **Ngành nghề niêm yết:** Thương mại / Kinh doanh, xuất nhập khẩu vật tư, thiết bị viễn thông (thiết bị nguồn, cáp quang, thiết bị FTTx, hầm cáp, máy phát điện), dịch vụ lắp đặt, bảo dưỡng; khách hàng chính là các đơn vị VNPT. Tiền thân Chi cục Vật tư thuộc Tổng cục Bưu điện (1976); vốn điều lệ 18 tỷ VNĐ; không có công ty con, liên kết ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-17/000000016165243_BAO_CAO_THUONG_NIEN_2025.pdf), trang 3 – 10)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Thương mại thiết bị viễn thông.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt -3,8 / 2,3 / 0,05 tỷ VNĐ (chỉ lỗ 1 năm).
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ. Phân phối thiết bị là khâu thấp trong chuỗi giá trị, nhưng P/B ~0,40 < 0,5.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 84,5 | 19,2% | 1,8 | 44,8 | 3,8% | 3,1 |
+  | 2022 | 125,9 | 17,8% | 1,9 | 43,8 | 4,2% | -5,4 |
+  | 2023 | 123,8 | 7,6% | -3,8 | 38,1 | -9,2% | -2,9 |
+  | 2024 | 181,0 | 12,3% | 2,3 | 40,3 | 5,8% | 1,9 |
+  | 2025 | 100,6 | 18,0% | 0,05 | 38,1 | 0,1% | -16,4 |
+
+- **Lý do loại trừ tại Bước 4:**
+  - ROE 2021 – 2025 từ -9,2% đến 5,8%, không năm nào đạt 10% (năm 2020 đạt 10,6% nhưng đã ra khỏi cửa sổ 5 năm). Chi phí bán hàng và quản lý (~17 tỷ VNĐ/năm) ăn gần hết lợi nhuận gộp; năm 2025 LNST chỉ 48,7 triệu VNĐ, đạt 1,9% kế hoạch.
+  - Năm 2025 hàng tồn kho tăng từ 4,0 lên 25,1 tỷ VNĐ, vay ngắn hạn tăng lên 25,0 tỷ VNĐ, CFO âm 16,4 tỷ VNĐ.
+  - HNX đưa cổ phiếu vào diện cảnh báo từ 10/04/2026 vì vốn điều lệ đã góp (18 tỷ VNĐ) không đáp ứng mức tối thiểu theo Luật Chứng khoán sửa đổi ([QĐ 352/QĐ-SGDHN](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-08/000000016107340_PMJ_Dua_vao_canh_bao.pdf)).
+  - Định giá: Giá 8.500 VNĐ/cp (phiên khớp gần nhất 18/12/2026), vốn hóa ~15,3 tỷ VNĐ (1,8 triệu cp), P/B ~0,40x (BVPS cuối 2025 ~21.172 VNĐ/cp), P/E 2025 ~314x.
+- **Ngày Phân Tích:** 24/12/2026 (Hiệu đính phân loại lại từ File 5)
