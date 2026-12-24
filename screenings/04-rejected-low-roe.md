@@ -6002,15 +6002,6 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 
 ---
 
-### 305. POM - Công ty Cổ phần Thép Pomina
-- **Mã cổ phiếu:** `POM` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
-- **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.4%, 4.9%, -376.4%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 306. PRO - Công ty Cổ phần Procimex Việt Nam
 - **Mã cổ phiếu:** `PRO` (Sàn UPCOM)
 - **Ngành nghề niêm yết:** Nông nghiệp

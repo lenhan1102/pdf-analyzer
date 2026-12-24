@@ -3655,20 +3655,25 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 ---
 
 ### 326. POS - Công ty Cổ phần Vận hành và Xây lắp PTSC
-- **Mã cổ phiếu:** `POS` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Năng lượng
+- **Mã cổ phiếu:** `POS` (Sàn UPCOM — 284/285 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Dịch vụ kỹ thuật dầu khí / Công ty con của Tổng công ty Dịch vụ Kỹ thuật Dầu khí (PTSC). Doanh thu 2025 đạt 2.519,96 tỷ VNĐ gồm xây lắp hàng hải 1.642,04 tỷ VNĐ (63,3% — lắp đặt, đấu nối, hủy giàn ngoài khơi), xây lắp công nghiệp 435,92 tỷ VNĐ (16,8%) và vận hành, bảo dưỡng (O&M) 442,01 tỷ VNĐ (17,1%) ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-07/000000016110681_VI_BaoCaoThuongNien_2025.pdf))
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Năng lượng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Doanh nghiệp xây lắp theo dự án:** ~80% doanh thu từ hợp đồng xây lắp hàng hải và công nghiệp; cùng nhóm tổng thầu EPC/xây lắp (Lilama, PCC, PFL, PHH...).
+  - Kết quả kinh doanh (Tỷ VNĐ): doanh thu 2021 – 2025 lần lượt 2.094,1 / 1.699,1 / 1.676,6 / 2.110,0 / 2.520,0; biên gộp 1,3 – 5,4%; LNST 25,7 / 33,0 / 52,6 / 86,6 / 103,5; ROE 3,2% / 4,3% / 6,9% / 11,1% / 12,3% (nếu được miễn Bước 1 thì qua Bước 4 nhờ 2024 – 2025). 9T/2026 doanh thu 3.918,2 tỷ VNĐ, LNST 119,4 tỷ VNĐ; không vay nợ, tiền và tiền gửi ~1.170 tỷ VNĐ cuối 2025.
+  - Định giá: Giá 13.100 VNĐ/cp, vốn hóa ~603 tỷ VNĐ, P/B ~0,61x, P/E ~3,7x (12 tháng gần nhất).
+- **Ngày Phân Tích:** 24/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
 ### 327. PPI - Công ty Cổ phần Đầu tư và Phát triển Dự án Hạ tầng Thái Bình Dương
-- **Mã cổ phiếu:** `PPI` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PPI` (Sàn UPCOM — đình chỉ giao dịch từ 23/05/2025; không có phiên khớp lệnh nào trong 285 phiên gần nhất)
+- **Ngành nghề niêm yết:** Bất động sản & Xây dựng / Đầu tư, phát triển dự án hạ tầng, bất động sản và xây lắp
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Đầu tư dự án hạ tầng, bất động sản và xây lắp**, ngoài vòng tròn năng lực.
+  - Kết quả kinh doanh (Tỷ VNĐ — dữ liệu Finfo chỉ đến 2022): lỗ 2019 – 2022 lần lượt -197,7 / -180,3 / -24,5 / -3,4; vốn CSH âm từ 2020 (-143,7 tỷ VNĐ cuối 2022) trên vốn điều lệ 482,9 tỷ VNĐ; lỗ lũy kế -633,7 tỷ VNĐ.
+  - Sở GDCK Hà Nội đình chỉ giao dịch từ 23/05/2025 do chậm nộp BCTC kiểm toán 2024, duy trì hạn chế giao dịch vì chậm nộp BCTC bán niên 2025, không họp ĐHĐCĐ thường niên 2 năm và vốn CSH âm, đưa vào diện cảnh báo từ 14/07/2026 do không công bố nghị quyết ĐHĐCĐ 2026 ([Quyết định & thông báo của HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-07-10/000000016577018_ppi.pdf)).
+  - Định giá: Giá tham chiếu 400 VNĐ/cp, vốn hóa ~19 tỷ VNĐ; vốn CSH âm nên P/B không có ý nghĩa.
+- **Ngày Phân Tích:** 24/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 

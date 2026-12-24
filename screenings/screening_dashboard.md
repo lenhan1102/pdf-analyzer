@@ -9,18 +9,18 @@ Tài liệu này theo dõi toàn bộ trạng thái của các mã cổ phiếu 
 ```mermaid
 pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị Trường)
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 427
-    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 44
+    "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 45
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 39
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 435
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 434
     "🏆 Đạt Chuẩn File 5" : 696
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,237 / 1,641** mã (**75.38%** — Đã rà soát chi tiết đến mã `POB`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,242 / 1,641** mã (**75.69%** — Đã rà soát chi tiết đến mã `PPI`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
-- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **44** mã (2.68%)
+- **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **45** mã (2.74%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **39** mã (2.38%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **435** mã (26.51%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **434** mã (26.45%)
 - **Số mã đạt chuẩn lọt vào File 5 (Champions):** **696** mã (42.41%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
@@ -34,9 +34,9 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | :---: | :--- | :--- | :--- | :--- |
 | ⚡ | [00-quick-summary-all.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/00-quick-summary-all.md) | **Bảng Tổng Hợp Siêu Tốc Toàn Bộ Cổ Phiếu** (Cheat-sheet tra cứu) | **1,641** mã | Xem chi tiết từng mã |
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **427** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
-| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **44** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **45** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **39** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **435** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **434** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
 | 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **696** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
@@ -1284,6 +1284,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1235 | **PNP** | Công ty cổ phần Tân Cảng - Phú Hữu | Cảng biển | ✅ Pass | ✅ Pass (LNST 41.3 / 42.0 / 43.0 tỷ) | ✅ Pass (Hạ tầng cảng) | ✅ Pass (ROE > 18% cả 5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1236 | **PNT** | Công ty cổ phần Kỹ thuật Xây dựng Phú Nhuận | BĐS & xây lắp | ❌ Loại (BĐS nhà ở & xây lắp) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 1237 | **POB** | Công ty Cổ phần Xăng dầu Dầu khí Thái Bình | Bán lẻ xăng dầu | ✅ Pass | ✅ Pass (LNST 3.4 / 1.4 / 0.4 tỷ) | ❌ Loại (Đại lý xăng dầu cuối chuỗi, P/B 7.7 >= 0.5) | — | Dừng ở Bước 3 | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
+| 1238 | **POM** | Công ty Cổ phần Thép Pomina | Thép xây dựng | ✅ Pass | ❌ Loại (Lỗ -1,392.3 / -1,009.8 / -835.7 tỷ) | — | — | Dừng ở Bước 2 | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
+| 1239 | **POS** | Công ty Cổ phần Vận hành và Xây lắp PTSC | Xây lắp dầu khí | ❌ Loại (Xây lắp theo dự án ~80% doanh thu) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1240 | **POV** | Công ty Cổ phần Xăng dầu Dầu khí Vũng Áng | Xăng dầu & kho cảng | ✅ Pass | ✅ Pass (LNST 14.1 / 10.0 / 10.4 tỷ) | ✅ Pass (Sở hữu tổng kho & cảng; P/B 0.45 < 0.5) | ✅ Pass tối thiểu (ROE 14.2% 2021, 11.2% 2022) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1241 | **PPH** | Tổng Công ty Cổ phần Phong Phú | Dệt may | ✅ Pass | ✅ Pass (LNST mẹ 311.4 / 373.8 / 467.0 tỷ) | ✅ Pass (Dệt may tích hợp, thương hiệu Mollis) | ✅ Pass (ROE 17.8-27.7% cả 5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 1242 | **PPI** | Công ty Cổ phần Đầu tư và Phát triển Dự án Hạ tầng Thái Bình Dương | BĐS & hạ tầng | ❌ Loại (Dự án hạ tầng, BĐS) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 
 ---
 

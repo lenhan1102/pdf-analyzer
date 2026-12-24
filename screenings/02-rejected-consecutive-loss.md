@@ -53,6 +53,7 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
 | 41 | **NOS** | Công ty Cổ phần Vận tải biển và Thương mại Phương Đông | Vận tải biển | Lỗ liên tục từ 2011 (2023-2025: -299,2 / -289,2 / -204,9 tỷ), vốn CSH âm -5.304,5 tỷ, kiểm toán từ chối ý kiến BCTC 2025 | 2026-12-18 |
 | 42 | **NSG** | Công ty Cổ phần Nhựa Sài Gòn | Sản phẩm nhựa kỹ thuật | Lỗ 7 năm liên tiếp 2019-2025 (2023-2025: -3,7 / -9,8 / -10,1 tỷ), vốn CSH âm -32,3 tỷ, kiểm toán ngoại trừ BCTC 2025 | 2026-12-18 |
 | 43 | **PAP** | Công ty cổ phần Dầu khí Đầu tư Khai thác Cảng Phước An | Cảng biển & hậu cần cảng (Đồng Nai) | Lỗ 5 năm liên tiếp 2021-2025 (2023-2025: -6,8 / -17,3 / -504,7 tỷ), 9T/2026 lỗ tiếp -359,0 tỷ; vay dài hạn 9.176 tỷ | 2026-12-22 |
+| 44 | **POM** | Công ty Cổ phần Thép Pomina | Sản xuất phôi & thép xây dựng (lò điện) | Lỗ 4 năm liên tiếp 2022-2025 (2023-2025: -1.392,3 / -1.009,8 / -835,7 tỷ), 9T/2026 lỗ tiếp -477,7 tỷ; vốn CSH âm -1.096,5 tỷ; kiểm toán ngoại trừ về hoạt động liên tục | 2026-12-24 |
 
 ---
 
@@ -910,3 +911,26 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ hai 
   - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025). *(Hiệu đính chuyển từ Bước 4 sang Bước 2 — Bước 2 là bước loại sớm hơn.)*
   - Định giá: Giá 27.200 VNĐ/cp, vốn hóa ~9.710 tỷ VNĐ, P/B ~2,95x (vốn CSH 30/09/2026 trên 357 triệu cp).
 - **Ngày Phân Tích:** 22/12/2026 (Hiệu đính phân loại lại từ Bước 4)
+
+---
+
+### 45. POM - Công ty Cổ phần Thép Pomina
+- **Mã cổ phiếu:** `POM` (Sàn UPCOM — diện hạn chế giao dịch và cảnh báo; 56/285 phiên có khớp lệnh)
+- **Ngành nghề niêm yết:** Nguyên vật liệu / Sản xuất phôi thép (lò điện) và thép xây dựng thương hiệu Pomina (trụ sở KCN Sóng Thần 2, Dĩ An; các nhà máy Pomina 1, Pomina 3); tháng 10/2026 HĐQT thông qua hợp đồng khung hợp tác, hỗ trợ với CTCP Vinhomes
+- **Lý do loại trừ tại Bước 2 (Lỗ 3 năm liên tiếp 2023 – 2025):**
+  - **Kết quả kinh doanh (Tỷ VNĐ — nguồn: BCTC hợp nhất năm & quý qua VNDirect Finfo):**
+
+    | Năm | Doanh thu thuần | Lợi nhuận gộp | LNST cổ đông mẹ | Vốn CSH cuối kỳ | Trạng thái |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | 2021 | 14.000,2 | 805,5 | 182,2 | 3.692,9 | Lãi |
+    | 2022 | 13.017,4 | -424,1 | **-1.078,4** | 2.611,3 | **Lỗ** |
+    | 2023 | 3.068,1 | -285,4 | **-1.392,3** | 1.216,5 | **Lỗ** |
+    | 2024 | 2.377,9 | -26,3 | **-1.009,8** | 205,7 | **Lỗ** |
+    | 2025 | 2.206,5 | 132,9 | **-835,7** | -630,7 | **Lỗ** |
+    | 9T/2026 | 3.433,6 | 285,9 | **-477,7** | -1.096,5 | **Lỗ** |
+
+  - **Mất khả năng hoạt động liên tục:** Kiểm toán AFC Việt Nam đưa ý kiến ngoại trừ BCTC hợp nhất 2025 với cơ sở hoạt động liên tục — lỗ lũy kế 3.492,4 tỷ VNĐ, nợ ngắn hạn vượt tài sản ngắn hạn 7.478,3 tỷ VNĐ ([BCTC hợp nhất kiểm toán 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-06-09/000000016449988_20260607_POM_BCTC_HOP_NHAT_2025.pdf)). Vay ngắn hạn 5.956,0 tỷ VNĐ; chi phí lãi vay 710,8 tỷ VNĐ năm 2025, cao hơn lợi nhuận gộp.
+  - Doanh thu năm 2026 phục hồi (Q2 – Q3/2026 ~1.480 tỷ VNĐ/quý) nhưng vẫn lỗ ~150 tỷ VNĐ mỗi quý; vốn CSH âm 1.096,5 tỷ VNĐ tại 30/09/2026 ([BCTC Q3/2026](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-11-13/000000017032037_20261110_POM_BCTC_Hop_Nhat_Quy_3_2026_EN.pdf)).
+  - **Quy chuẩn loại trừ:** LNST âm cả 3 năm tài chính gần nhất (2023, 2024, 2025); thực tế lỗ 4 năm liên tiếp 2022 – 2025. *(Hiệu đính chuyển từ Bước 4 sang Bước 2 — Bước 2 là bước loại sớm hơn.)*
+  - Định giá: Giá 2.200 VNĐ/cp, vốn hóa ~615 tỷ VNĐ (279,7 triệu cp); vốn CSH âm nên P/B không có ý nghĩa, P/E âm.
+- **Ngày Phân Tích:** 24/12/2026 (Hiệu đính phân loại lại từ Bước 4)

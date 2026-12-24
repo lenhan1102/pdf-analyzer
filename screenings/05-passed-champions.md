@@ -15964,3 +15964,75 @@ ightarrow$ Thỏa mãn vượt qua Bước 4.*
   - **Phụ thuộc Tân Cảng Sài Gòn:** Nguồn hàng container chủ yếu qua hợp tác với Tổng công ty Tân Cảng Sài Gòn; CFO biến động mạnh theo công nợ với đối tác (2024: -21,7 tỷ VNĐ khi phải thu tăng lên 118,8 tỷ VNĐ; 2025: 176,7 tỷ VNĐ).
 - **Hành động tiếp theo:** Theo dõi tiến độ mở rộng 220 m cầu cảng và đường Nguyễn Duy Trinh kết nối cảng.
 - **Ngày tốt nghiệp phễu:** 2026-12-24
+
+---
+
+### 490. POV - Công ty Cổ phần Xăng dầu Dầu khí Vũng Áng
+- **Mã cổ phiếu:** `POV` (Sàn UPCOM — 261/285 phiên có khớp lệnh, bình quân ~7.700 cp/phiên)
+- **Ngành nghề niêm yết:** Năng lượng / Kinh doanh xăng dầu thương hiệu PVOIL tại Hà Tĩnh, Quảng Trị, Nghệ An; tồn trữ, vận chuyển xăng dầu, cho thuê kho và cảng xăng dầu. Sở hữu **Tổng kho xăng dầu Vũng Áng** (Khu Kinh tế Vũng Áng, Hà Tĩnh; thiết kế 110.000 m³, giai đoạn 1 đạt 60.000 m³) kèm cảng xuất nhập xăng dầu, khí hóa lỏng cho tàu 15.000 DWT, tổng vốn đầu tư 260 tỷ VNĐ; sản lượng 2025 đạt 283,95 nghìn m³; Tổng công ty Dầu Việt Nam nắm tối thiểu 39,3% vốn ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-12/000000015871555_EN_ANNUALREPORT_2025.pdf))
+- **Luận điểm cốt lõi:**
+  - **Sở hữu tổng kho đầu mối có cảng biển** — cùng tiền lệ PPY (kho cảng Vũng Rô), khác các đại lý chỉ có cửa hàng bán lẻ như HFC, PND, POB.
+  - **Định giá siêu rẻ:** P/B ~0,45x (dưới ngưỡng 0,5), P/E ~4,1x theo LNST 12 tháng gần nhất.
+  - **Vay nợ gần như bằng 0** (vay ngắn và dài hạn chỉ 1,1 tỷ VNĐ tại 30/09/2026); duy trì cổ tức tiền mặt.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.726,9 | 4,7% | 24,2 | 182,6 | 14,2% | 17,1 |
+  | 2022 | 3.443,3 | 3,0% | 20,3 | 179,5 | 11,2% | 33,1 |
+  | 2023 | 3.893,8 | 2,7% | 14,1 | 181,4 | 7,8% | 16,7 |
+  | 2024 | 4.478,1 | 3,0% | 10,0 | 183,4 | 5,5% | 25,8 |
+  | 2025 | 4.410,4 | 3,5% | 10,4 | 186,9 | 5,6% | 10,3 |
+  | 9T/2026 | 5.557,0 | 3,7% | 20,0 | 200,0 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~4,1x** theo LNST 12 tháng gần nhất (Q4/2025 – Q3/2026: 22,2 tỷ VNĐ); P/E 2025 ~8,7x.
+  - **P/B:** **~0,45x** (Giá 7.200 VNĐ/cp ngày 24/12/2026, so với BVPS ~16.000 VNĐ/cp tại 30/09/2026); vốn hóa ~90 tỷ VNĐ (12,5 triệu cp).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Phân phối nhiên liệu, có hạ tầng kho cảng.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST 2023 – 2025 lần lượt 14,1 / 10,0 / 10,4 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Sở hữu tổng kho 60.000 m³ và cảng 15.000 DWT (tiền lệ PPY); đồng thời P/B ~0,45 < 0,5 nên cũng thỏa ngoại lệ định giá.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn ở mức tối thiểu: ROE 2021 đạt 14,2% và 2022 đạt 11,2%; 2023 – 2025 chỉ 5,5 – 7,8%.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Kiểm toán ngoại trừ BCTC 2025 (VACO):** Cơ quan có thẩm quyền đang làm việc với Công ty và các bên liên quan về vi phạm của một nhân viên (ông Hà Ngọc Vinh) trong quản lý hàng hóa, bán hàng; kiểm toán không thu thập được đủ bằng chứng về số dư phải thu một bên liên quan 9,4 tỷ VNĐ (31/12/2025) và 1,4 tỷ VNĐ (31/12/2024) ([Giải trình ý kiến ngoại trừ](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-02-13/000000015871401_VI_Giai_trinh_y_kien_ngoai_tru_cua_kiem_toan_tai_bao_cao_tai_chinh_nam_2025_0001.pdf)). Khoản 9,4 tỷ VNĐ tương đương ~90% LNST 2025.
+  - **Biên mỏng, ROE suy giảm:** Biên gộp chỉ 2,7 – 4,7%; ROE giảm từ 14,2% (2021) xuống 5,6% (2025) dù doanh thu tăng gấp 2,5 lần. Phải thu tăng từ 124,1 lên 173,6 tỷ VNĐ năm 2025 khiến CFO giảm còn 10,3 tỷ VNĐ.
+  - **Phụ thuộc PVOIL** về nguồn hàng và cơ chế chiết khấu; giá bán do Nhà nước điều hành.
+- **Hành động tiếp theo:** Theo dõi kết luận của cơ quan chức năng về vụ việc nhân viên và việc gỡ ý kiến ngoại trừ trên BCTC 2026.
+- **Ngày tốt nghiệp phễu:** 2026-12-24
+
+---
+
+### 491. PPH - Tổng Công ty Cổ phần Phong Phú
+- **Mã cổ phiếu:** `PPH` (Sàn UPCOM — 285/285 phiên có khớp lệnh, bình quân ~17.000 cp/phiên)
+- **Ngành nghề niêm yết:** Dệt may / Sợi (nhà máy sợi Chi Mây, Ninh Phú) và hàng dệt gia dụng (khăn bông thương hiệu Mollis, xuất khẩu Nhật, EU, Hàn Quốc, Mỹ) qua công ty con Dệt gia dụng Phong Phú (90%) và Nam Dương Phú (94,73%). Hệ thống công ty liên kết: Coats Phong Phú (chỉ may, 35,65%), Dệt Đông Nam (35,65%), Dệt may Nha Trang (23,89%), May Đà Lạt (40%), cùng hai doanh nghiệp bất động sản Phát triển Nhà Phong Phú – Daewon Thủ Đức (47,64%) và Đầu tư Phát triển Nhà và Đô thị HUD Sài Gòn (21,51%) ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-20/000000016169406_VI_Baocaothuongnien2025.pdf.pdf))
+- **Luận điểm cốt lõi:**
+  - **Chuỗi dệt may tích hợp sợi – dệt – sản phẩm gia dụng**, cùng tiền lệ dệt may tích hợp đã qua Bước 3.
+  - **ROE 17,8 – 27,7% suốt 2021 – 2025**; năm 2025 LNST đạt 472,6 tỷ VNĐ, vượt 35% kế hoạch.
+  - **Định giá rẻ:** P/E ~3,8x, P/B ~0,87x; cổ tức tiền mặt 156 – 307 tỷ VNĐ/năm.
+- **Số liệu tài chính (Tỷ VNĐ — nguồn: BCTC hợp nhất năm & quý qua VNDirect Finfo):**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cổ đông mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.652,1 | 17,5% | 340,8 | 1.641,6 | 21,0% | 213,2 |
+  | 2022 | 1.743,4 | 20,1% | 471,9 | 1.759,7 | 27,7% | 295,3 |
+  | 2023 | 1.749,4 | 19,9% | 311,4 | 1.748,0 | 17,8% | 156,1 |
+  | 2024 | 2.232,7 | 19,2% | 373,8 | 1.846,4 | 20,8% | 7,2 |
+  | 2025 | 2.452,6 | 19,6% | 467,0 | 2.067,5 | 23,9% | 15,5 |
+  | 9T/2026 | 2.084,5 | 20,4% | 367,9 | 2.344,3 | — | — |
+
+- **Chỉ số định giá & Tài chính:**
+  - **P/E:** **~3,8x** theo LNST cổ đông mẹ 12 tháng gần nhất (Q4/2025 – Q3/2026: 528,5 tỷ VNĐ); P/E 2025 ~4,3x.
+  - **P/B:** **~0,87x** (Giá 25.900 VNĐ/cp ngày 24/12/2026, so với BVPS ~29.900 VNĐ/cp tại 30/09/2026); vốn hóa ~2.031 tỷ VNĐ (78,4 triệu cp sau đợt phát hành cổ phiếu tháng 09/2026).
+- **Kết quả kiểm tra 4 bước:**
+  - 1. **Bước 1 (Vòng tròn năng lực & Ngành nghề):** ✅ Đạt chuẩn: Sản xuất sợi, dệt gia dụng.
+  - 2. **Bước 2 (Lợi nhuận 3 năm gần nhất):** ✅ Đạt chuẩn: LNST cổ đông mẹ 2023 – 2025 lần lượt 311,4 / 373,8 / 467,0 tỷ VNĐ.
+  - 3. **Bước 3 (Chuỗi giá trị gia tăng & P/B):** ✅ Đạt chuẩn: Dệt may tích hợp có thương hiệu riêng (Mollis); P/B ~0,87.
+  - 4. **Bước 4 (Hiệu quả sử dụng vốn ROE):** ✅ Đạt chuẩn: ROE ≥ 17,8% cả 5 năm.
+- **Rủi ro cần theo dõi:**
+  - > [!WARNING]
+    > **Lợi nhuận chủ yếu đến từ công ty liên kết:** Lãi từ công ty liên doanh, liên kết đạt 364,31 tỷ VNĐ năm 2025 (~77% LNTT 475,77 tỷ VNĐ) và 352,01 tỷ VNĐ năm 2024 (~92% LNTT 384,02 tỷ VNĐ). Phần sản xuất tự vận hành chỉ đóng góp ~110 tỷ VNĐ LNTT năm 2025 — nếu loại lãi liên kết, ROE chỉ ~5%. Báo cáo thường niên không bóc tách đóng góp của từng công ty liên kết, trong đó có hai doanh nghiệp bất động sản.
+  - **CFO thấp hơn nhiều so với lợi nhuận:** CFO 2024 – 2025 chỉ 7,2 / 15,5 tỷ VNĐ vì lãi liên kết ghi nhận theo phương pháp vốn chủ sở hữu, không phải tiền; cổ tức nhận từ liên kết nằm ở dòng tiền đầu tư.
+  - **Nợ vay** ~737 tỷ VNĐ tại 30/09/2026 (ngắn hạn 469,3 tỷ VNĐ, dài hạn 267,9 tỷ VNĐ).
+- **Hành động tiếp theo:** Tìm thuyết minh BCTC hợp nhất 2025 để bóc tách lãi của từng công ty liên kết (đặc biệt Coats Phong Phú và hai công ty bất động sản).
+- **Ngày tốt nghiệp phễu:** 2026-12-24
