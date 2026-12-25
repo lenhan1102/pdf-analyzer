@@ -11,17 +11,17 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
     "Rớt Bước 1 (Ngành & Vòng tròn năng lực)" : 427
     "Rớt Bước 2 (Lỗ 3 năm liên tiếp)" : 45
     "Rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5)" : 39
-    "Rớt Bước 4 (ROE 5 năm < 10%)" : 434
-    "🏆 Đạt Chuẩn File 5" : 696
+    "Rớt Bước 4 (ROE 5 năm < 10%)" : 435
+    "🏆 Đạt Chuẩn File 5" : 695
 ```
 
 - **Quy mô toàn bộ vũ trụ cổ phiếu:** **1,641** doanh nghiệp (Toàn bộ 3 sàn HOSE, HNX, UPCoM)
-- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,242 / 1,641** mã (**75.69%** — Đã rà soát chi tiết đến mã `PPI`)
+- **Tiến độ thẩm định & phân tích chuyên sâu (Deep-dive Audit):** **1,247 / 1,641** mã (**75.99%** — Đã rà soát chi tiết đến mã `PSG`)
 - **Số mã rớt tại Bước 1 (Ngành & VTNL):** **427** mã (26.02%)
 - **Số mã rớt tại Bước 2 (Lỗ 3 năm liên tiếp):** **45** mã (2.74%)
 - **Số mã rớt tại Bước 3 (Chuỗi GT thấp & P/B ≥ 0.5):** **39** mã (2.38%)
-- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **434** mã (26.45%)
-- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **696** mã (42.41%)
+- **Số mã rớt tại Bước 4 (ROE 5 năm < 10%):** **435** mã (26.51%)
+- **Số mã đạt chuẩn lọt vào File 5 (Champions):** **695** mã (42.35%)
 - **Tổng số mã trong hệ sinh thái:** **1,641 / 1,641 mã (100.0%)**
 
 ---
@@ -36,8 +36,8 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1 | [summary-01-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-01-circle-of-competence.md) | Bảng tóm tắt các công ty rớt Bước 1 (Ngành nghề ngoài VTNL) | **427** mã | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 | 2 | [summary-02-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-02-consecutive-loss.md) | Bảng tóm tắt các công ty rớt Bước 2 (Lỗ 3 năm liên tiếp) | **45** mã | [02-rejected-consecutive-loss.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/02-rejected-consecutive-loss.md) |
 | 3 | [summary-03-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-03-low-value-chain.md) | Bảng tóm tắt các công ty rớt Bước 3 (Chuỗi GT thấp & P/B >= 0.5) | **39** mã | [03-rejected-low-value-chain.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/03-rejected-low-value-chain.md) |
-| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **434** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
-| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **696** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
+| 4 | [summary-04-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-04-low-roe.md) | Bảng tóm tắt các công ty rớt Bước 4 (ROE 5 năm < 10%) | **435** mã | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 5 | [summary-05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/summary-05-passed-champions.md) | 🏆 **Bảng tóm tắt Doanh Nghiệp Đạt Chuẩn (File 5)** | **695** mã | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 
 
 
@@ -1289,6 +1289,11 @@ pie title Tỷ Lệ Phân Bổ Qua Các Vòng Sàng Lọc (1,641 Mã Toàn Thị
 | 1240 | **POV** | Công ty Cổ phần Xăng dầu Dầu khí Vũng Áng | Xăng dầu & kho cảng | ✅ Pass | ✅ Pass (LNST 14.1 / 10.0 / 10.4 tỷ) | ✅ Pass (Sở hữu tổng kho & cảng; P/B 0.45 < 0.5) | ✅ Pass tối thiểu (ROE 14.2% 2021, 11.2% 2022) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1241 | **PPH** | Tổng Công ty Cổ phần Phong Phú | Dệt may | ✅ Pass | ✅ Pass (LNST mẹ 311.4 / 373.8 / 467.0 tỷ) | ✅ Pass (Dệt may tích hợp, thương hiệu Mollis) | ✅ Pass (ROE 17.8-27.7% cả 5 năm) | 🏆 **Lọt vào File 5** | [05-passed-champions.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/05-passed-champions.md) |
 | 1242 | **PPI** | Công ty Cổ phần Đầu tư và Phát triển Dự án Hạ tầng Thái Bình Dương | BĐS & hạ tầng | ❌ Loại (Dự án hạ tầng, BĐS) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1243 | **PQN** | Công ty cổ phần Dịch vụ Dầu khí Quảng Ngãi PTSC | Xây lắp & dịch vụ dầu khí | ❌ Loại (Xây lắp & chế tạo theo dự án ~70% doanh thu) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
+| 1244 | **PRO** | Công ty Cổ phần Procimex Việt Nam | Dịch vụ giết mổ | ✅ Pass | ✅ Pass (LNST 1.2 / -3.5 / 1.1 tỷ) | ✅ Pass (Ngoại lệ P/B 0.25 < 0.5) | ❌ Loại (ROE <= 4.1%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1245 | **PRT** | Tổng công ty Sản xuất - Xuất nhập khẩu Bình Dương - CTCP | Đa ngành (cao su, golf, KCN) | ✅ Pass | ✅ Pass (LNST mẹ 103.6 / 79.3 / 91.1 tỷ) | ✅ Pass (Sở hữu vườn cao su, sân golf, KCN) | ❌ Loại (ROE mẹ 2.2-7.8%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1246 | **PSB** | Công ty cổ phần Đầu tư Dầu khí Sao Mai – Bến Đình | Căn cứ cảng dầu khí | ✅ Pass | ✅ Pass (LNST 4.6 / 0.8 / 1.6 tỷ) | ✅ Pass (Hạ tầng cảng; P/B 0.38) | ❌ Loại (ROE <= 0.8%) | Dừng ở Bước 4 | [04-rejected-low-roe.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/04-rejected-low-roe.md) |
+| 1247 | **PSG** | Công ty Cổ phần Đầu tư và Xây lắp Dầu khí Sài Gòn | Xây lắp & BĐS | ❌ Loại (Xây lắp & BĐS) | — | — | — | Dừng ở Bước 1 | [01-rejected-circle-of-competence.md](file:///Users/nhan/Personal/code/pdf-analyzer/screenings/01-rejected-circle-of-competence.md) |
 
 ---
 

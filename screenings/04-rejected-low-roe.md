@@ -6003,20 +6003,51 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
 ---
 
 ### 306. PRO - Công ty Cổ phần Procimex Việt Nam
-- **Mã cổ phiếu:** `PRO` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nông nghiệp
+- **Mã cổ phiếu:** `PRO` (Sàn UPCOM — 77/286 phiên có khớp lệnh, bình quân ~1.900 cp/phiên)
+- **Ngành nghề niêm yết:** Nông nghiệp / Dịch vụ giết mổ, chế biến gia súc gia cầm tại Đà Nẵng qua công ty con Chế biến Thực phẩm Đà Nẵng (100%): năm 2025 giết mổ 408.501 con heo và 200.121 con gia cầm, doanh thu dịch vụ 38,9 tỷ VNĐ; góp 48% vốn CTCP Nông nghiệp Công nghệ cao Kenai (Đắk Nông); 77 lao động; vốn điều lệ 30 tỷ VNĐ ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-17/000000016165105_BCTN_NAM_2025__da_ky.pdf))
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 1,2 / -3,5 / 1,1 tỷ VNĐ (chỉ lỗ 1 năm).
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass theo ngoại lệ. Gia công giết mổ là khâu thấp trong chuỗi giá trị, nhưng P/B ~0,25 < 0,5.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 12,9 | 34,3% | 1,9 | 47,5 | 4,1% | 6,8 |
+  | 2022 | 17,1 | 28,0% | 1,2 | 48,1 | 2,5% | 1,2 |
+  | 2023 | 23,3 | 20,0% | 1,2 | 49,3 | 2,4% | 3,7 |
+  | 2024 | 30,5 | 5,9% | -3,5 | 45,8 | -7,4% | 4,3 |
+  | 2025 | 38,9 | 12,0% | 1,1 | 46,9 | 2,4% | 5,4 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (1.4%, 4.0%, 2.4%, -7.6%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 từ -7,4% đến 4,1%, không năm nào đạt 10%. Doanh thu tăng gấp 3 lần nhưng biên gộp giảm từ 34,3% xuống 12,0% do chi phí điện, nước, nhiên liệu tăng mạnh; khoản góp vốn Kenai (20,0 tỷ VNĐ, ~43% vốn CSH) gần như không sinh lời.
+  - Định giá: Giá 3.900 VNĐ/cp (phiên khớp gần nhất 18/12/2026), vốn hóa ~11,7 tỷ VNĐ (3,0 triệu cp), P/B ~0,25x, P/E 2025 ~10,6x. Không có BCTC quý trên VNDirect.
+- **Ngày Phân Tích:** 25/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
 ### 307. PSB - Công ty cổ phần Đầu tư Dầu khí Sao Mai – Bến Đình
-- **Mã cổ phiếu:** `PSB` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Nguyên vật liệu
+- **Mã cổ phiếu:** `PSB` (Sàn UPCOM — 286/286 phiên có khớp lệnh, bình quân ~53.700 cp/phiên)
+- **Ngành nghề niêm yết:** Dịch vụ kỹ thuật dầu khí / Công ty con của PTSC, đầu tư và quản lý Tổ hợp Cảng – Căn cứ Dịch vụ Dầu khí Sao Mai – Bến Đình (Vũng Tàu). Doanh thu cốt lõi 2025 đạt 208,81 tỷ VNĐ gồm chế tạo, xây lắp cơ khí 89,69 tỷ VNĐ (43%), cung cấp vật tư thiết bị 44,77 tỷ VNĐ (21%), cung cấp điện nước tại cảng 34,96 tỷ VNĐ (17%), dịch vụ căn cứ cảng 25,15 tỷ VNĐ (12%), cung cấp nhân lực 8,82 tỷ VNĐ ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-13/000000016130860_EN_AnnualReport_2025.pdf), trang 4 – 8)
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Hạ tầng căn cứ cảng dầu khí; mảng chế tạo, xây lắp chưa chiếm đa số doanh thu.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST 2023 – 2025 lần lượt 4,6 / 0,8 / 1,6 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Sở hữu, khai thác hạ tầng cảng; P/B ~0,38.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 156,1 | 3,8% | 0,9 | 553,8 | 0,2% | -8,6 |
+  | 2022 | 167,8 | 3,4% | 1,0 | 554,7 | 0,2% | -30,5 |
+  | 2023 | 160,9 | 4,7% | 4,6 | 559,2 | 0,8% | -95,8 |
+  | 2024 | 115,3 | 9,2% | 0,8 | 559,5 | 0,1% | -32,5 |
+  | 2025 | 208,8 | 12,5% | 1,6 | 561,0 | 0,3% | 5,4 |
+
 - **Lý do loại trừ tại Bước 4:**
-  - ROE trong suốt 5 năm gần nhất (0.5%, 0.1%, 0.8%, 0.1%) đều nằm dưới ngưỡng tối thiểu 10%.
-- **Ngày Phân Tích:** 13/09/2026
+  - ROE 2021 – 2025 chỉ 0,1 – 0,8%. Lợi nhuận phần lớn đến từ lãi tiền gửi (12,2 – 31,4 tỷ VNĐ/năm) bù cho chi phí quản lý ~25 tỷ VNĐ/năm; CFO âm 4 năm liền 2021 – 2024.
+  - Năm 2025 rút tiền gửi (từ 307 tỷ VNĐ xuống 37 tỷ VNĐ) để chi 147,2 tỷ VNĐ đầu tư, chủ yếu san lấp 21,5 ha trong dự án 35 ha; vay ngắn hạn xuất hiện năm 2026 (30,0 tỷ VNĐ tại 30/09/2026).
+  - Định giá: Giá 4.300 VNĐ/cp, vốn hóa ~215 tỷ VNĐ (50 triệu cp), P/B ~0,38x, P/E 2025 ~134x.
+- **Ngày Phân Tích:** 25/12/2026 (Thẩm định lại, giữ Bước 4)
 
 ---
 
@@ -7368,3 +7399,28 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ở vòng thứ tư 
   - HNX đưa cổ phiếu vào diện cảnh báo từ 10/04/2026 vì vốn điều lệ đã góp (18 tỷ VNĐ) không đáp ứng mức tối thiểu theo Luật Chứng khoán sửa đổi ([QĐ 352/QĐ-SGDHN](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-08/000000016107340_PMJ_Dua_vao_canh_bao.pdf)).
   - Định giá: Giá 8.500 VNĐ/cp (phiên khớp gần nhất 18/12/2026), vốn hóa ~15,3 tỷ VNĐ (1,8 triệu cp), P/B ~0,40x (BVPS cuối 2025 ~21.172 VNĐ/cp), P/E 2025 ~314x.
 - **Ngày Phân Tích:** 24/12/2026 (Hiệu đính phân loại lại từ File 5)
+
+---
+
+### 425. PRT - Tổng công ty Sản xuất - Xuất nhập khẩu Bình Dương - CTCP
+- **Mã cổ phiếu:** `PRT` (Sàn UPCOM — 252/286 phiên có khớp lệnh, bình quân ~7.000 cp/phiên)
+- **Ngành nghề niêm yết:** Đa ngành / Doanh thu 2025 đạt 1.047,9 tỷ VNĐ gồm bán hàng hóa, thành phẩm 624,2 tỷ VNĐ (xăng dầu qua CTCP Thương mại Tổng hợp Thuận An, mủ cao su qua CTCP Cao su Dầu Tiếng Việt Lào với 10.000 ha cao su tại Lào), dịch vụ 302,5 tỷ VNĐ (sân golf Sông Bé, Twin Doves, Harmonie) và kinh doanh hạ tầng KCN Quốc tế Protrade 121,3 tỷ VNĐ (500 ha, lấp đầy ~90%); ngoài ra chế biến gỗ xuất khẩu Nhật Bản, may mặc, bao bì ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-20/000000016148560_VI_BaoCaoThuongNien_2025.pdf))
+- **Kết quả kiểm tra 4 bước:**
+  - *Bước 1 (Vòng tròn năng lực):* ✅ Pass. Cao su, sân golf, KCN và thương mại; không phải BĐS dân dụng hay xây lắp như hồ sơ cũ xếp.
+  - *Bước 2 (Lợi nhuận 3 năm liên tiếp):* ✅ Pass. LNST cổ đông mẹ 2023 – 2025 lần lượt 103,6 / 79,3 / 91,1 tỷ VNĐ.
+  - *Bước 3 (Chuỗi giá trị & P/B):* ✅ Pass. Sở hữu vườn cao su, sân golf và quỹ đất KCN.
+  - *Bước 4 (Hiệu quả sử dụng vốn - ROE 5 năm):* ❌ **Loại tại Bước 4.**
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST cổ đông mẹ | Vốn CSH mẹ cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 1.488,2 | 24,2% | 236,7 | 3.546,8 | 6,7% | 67,8 |
+  | 2022 | 1.605,4 | 27,6% | 284,0 | 3.708,3 | 7,8% | 277,8 |
+  | 2023 | 1.156,5 | 31,0% | 103,6 | 3.589,6 | 2,8% | -121,5 |
+  | 2024 | 987,2 | 30,4% | 79,3 | 3.541,9 | 2,2% | 302,9 |
+  | 2025 | 1.046,4 | 33,1% | 91,1 | 3.517,6 | 2,6% | 199,3 |
+
+- **Lý do loại trừ tại Bước 4:**
+  - ROE cổ đông mẹ 2021 – 2025 chỉ 2,2 – 7,8%, không năm nào đạt 10%. Chi phí quản lý tăng từ 138,3 tỷ VNĐ (2021) lên 254,4 tỷ VNĐ (2025), ăn ~74% lợi nhuận gộp; vốn điều lệ 3.000 tỷ VNĐ lớn so với lợi nhuận.
+  - 9T/2026 doanh thu 1.623,7 tỷ VNĐ nhưng LNST cổ đông mẹ chỉ 56,7 tỷ VNĐ (Q3/2026 lỗ -6,1 tỷ VNĐ). *(Hiệu đính chuyển từ Bước 1 sang Bước 4.)*
+  - Định giá: Giá 7.300 VNĐ/cp, vốn hóa ~2.190 tỷ VNĐ (300 triệu cp), P/B ~0,62x (BVPS ~11.698 VNĐ/cp tại 30/09/2026), P/E ~22x (12 tháng gần nhất).
+- **Ngày Phân Tích:** 25/12/2026 (Hiệu đính phân loại lại từ Bước 1)

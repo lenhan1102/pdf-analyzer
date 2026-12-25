@@ -3677,21 +3677,14 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
 
 ---
 
-### 328. PRT - Tổng công ty Sản xuất - Xuất nhập khẩu Bình Dương - CTCP
-- **Mã cổ phiếu:** `PRT` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
-- **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
-
----
-
 ### 329. PSG - Công ty Cổ phần Đầu tư và Xây lắp Dầu khí Sài Gòn
-- **Mã cổ phiếu:** `PSG` (Sàn UPCOM)
-- **Ngành nghề niêm yết:** Bất động sản và Xây dựng
+- **Mã cổ phiếu:** `PSG` (Đã hủy đăng ký giao dịch trên UPCOM từ 05/05/2026 — [Thông báo của HNX](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-24/000000016210245_PSG_TB.pdf))
+- **Ngành nghề niêm yết:** Bất động sản & Xây dựng / Xây lắp công trình dân dụng, công nghiệp (PetroVietnam Landmark, chung cư B4 Kim Liên...) và đầu tư bất động sản; thành lập 2009
 - **Lý do loại trừ tại Bước 1:**
-  - Thuộc nhóm Bất động sản dân dụng, phân lô bán nền hoặc xây lắp hạ tầng đại trà (Bất động sản và Xây dựng), ngoài Vòng tròn năng lực.
-- **Ngày Phân Tích:** 13/09/2026
+  - **Xây lắp và bất động sản**, ngoài vòng tròn năng lực.
+  - Kết quả kinh doanh (Tỷ VNĐ — dữ liệu Finfo chỉ đến 2020): lỗ 2019 – 2020 lần lượt -11,9 / -17,5; vốn CSH âm -430,4 tỷ VNĐ trên vốn điều lệ 350 tỷ VNĐ, nợ ngắn hạn 782,1 tỷ VNĐ; cổ phiếu bị đình chỉ, hạn chế giao dịch nhiều năm trước khi hủy đăng ký.
+  - Định giá: Giá tham chiếu cuối cùng 500 VNĐ/cp (04/05/2026); vốn CSH âm nên P/B không có ý nghĩa.
+- **Ngày Phân Tích:** 25/12/2026 (Thẩm định lại, giữ Bước 1)
 
 ---
 
@@ -4849,3 +4842,23 @@ Tài liệu này lưu trữ các doanh nghiệp bị loại ngay từ vòng đ�
   - > [!NOTE]
     > **Hiệu quả tài chính rất tốt nếu được miễn Bước 1:** ROE 22,6% – 28,3% (2022 – 2025), biên gộp ~60%, đã trả hết nợ vay từ 2024, CFO 67 – 73 tỷ VNĐ/năm, tiền gửi 117,5 tỷ VNĐ. Định giá: Giá 32.200 VNĐ/cp, vốn hóa ~324 tỷ VNĐ, P/E ~5,4x (2025), P/B ~1,22x. Không có BCTC quý trên VNDirect.
 - **Ngày Phân Tích:** 07/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 1)
+
+---
+
+### 448. PQN - Công ty cổ phần Dịch vụ Dầu khí Quảng Ngãi PTSC
+- **Mã cổ phiếu:** `PQN` (Sàn UPCOM — không có phiên khớp lệnh nào trong 286 phiên gần nhất; 2 cổ đông tổ chức nắm 98,53% vốn)
+- **Ngành nghề niêm yết:** Dịch vụ kỹ thuật dầu khí / Thành viên Tổng công ty Dịch vụ Kỹ thuật Dầu khí (PTSC) tại Dung Quất. Doanh thu 2025 đạt 1.562,66 tỷ VNĐ gồm xây lắp công trình công nghiệp 819,85 tỷ VNĐ (52,5%), chế tạo cơ khí 276,38 tỷ VNĐ (17,7%), tàu lai dắt và tàu chuyên ngành dầu khí 199,07 tỷ VNĐ (12,7%), bảo dưỡng sửa chữa và cung cấp vật tư thiết bị 142,90 tỷ VNĐ (9,1%), căn cứ cảng và logistics 124,46 tỷ VNĐ (8,0%) ([Báo cáo thường niên 2025](https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2026-04-13/000000016132751_VI_BaoCaoThuongNien_2025.pdf))
+- **Lý do loại trừ tại Bước 1:**
+  - **Doanh nghiệp xây lắp, chế tạo theo dự án:** Xây lắp công nghiệp và chế tạo cơ khí chiếm ~70% doanh thu 2025 (năm 2024 mảng bảo dưỡng sửa chữa chiếm 46,6% nhưng giảm còn 142,90 tỷ VNĐ năm 2025). Cùng tiền lệ POS và nhóm tổng thầu EPC/xây lắp tại Bước 1 — *(Hiệu đính chuyển từ File 5 sang Bước 1.)*
+
+  | Năm | Doanh thu thuần | Biên gộp | LNST | Vốn CSH cuối kỳ | ROE (bình quân) | CFO |
+  | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | 2021 | 847,7 | 7,1% | 19,8 | 104,4 | 20,9% | -33,5 |
+  | 2022 | 1.050,3 | 6,0% | 21,1 | 125,5 | 18,3% | 16,6 |
+  | 2023 | 1.076,8 | 6,1% | 21,9 | 147,4 | 16,1% | 143,2 |
+  | 2024 | 1.603,3 | 5,4% | 28,3 | 175,7 | 17,5% | 5,9 |
+  | 2025 | 1.562,7 | 5,7% | 32,3 | 208,0 | 16,8% | 48,1 |
+
+  - > [!NOTE]
+    > **Nếu được miễn Bước 1 thì qua Bước 4:** ROE 16,1 – 20,9% cả 5 năm, nhưng cao chủ yếu vì vốn CSH nhỏ (lỗ lũy kế còn 96,7 tỷ VNĐ trên vốn điều lệ 300 tỷ VNĐ cuối 2025); biên gộp chỉ 5,4 – 7,1%, chưa chia cổ tức. 9T/2026 LNST 29,8 tỷ VNĐ; vay tăng lên 131,5 tỷ VNĐ tại 30/09/2026. Kiểm toán chấp nhận toàn phần BCTC 2025. Định giá: Giá tham chiếu 4.000 VNĐ/cp (không có giao dịch), vốn hóa ~120 tỷ VNĐ, P/B ~0,50x (BVPS ~7.927 VNĐ/cp tại 30/09/2026), P/E ~3,2x (12 tháng gần nhất).
+- **Ngày Phân Tích:** 25/12/2026 (Hiệu đính chuyển từ File 5 sang Bước 1)
